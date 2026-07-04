@@ -1,0 +1,14 @@
+{
+  "model_name": "cnn_transformer",
+  "t_out": 90,
+  "seed": 43,
+  "best_epoch": 9,
+  "best_val_mse": 146973.78125,
+  "best_val_mae": 302.4593505859375,
+  "best_test_mse": 141396.65625,
+  "best_test_mae": 278.9964294433594,
+  "n_params": 1199873,
+  "epochs_run": 24,
+  "dropout": 0.2,
+  "weight_decay": 0.0001
+}

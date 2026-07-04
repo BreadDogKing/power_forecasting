@@ -1,0 +1,38 @@
+# 原始数据(130MB+ 分钟级 txt, 不上传, 由 data_preprocessing.py 解压生成)
+data/raw/
+data/*.zip
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志 & 临时
+*.log
+tmp/
+.tmp/
+
+# Jupyter
+.ipynb_checkpoints/

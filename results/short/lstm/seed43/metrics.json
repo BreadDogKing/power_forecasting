@@ -1,0 +1,14 @@
+{
+  "model_name": "lstm",
+  "t_out": 90,
+  "seed": 43,
+  "best_epoch": 11,
+  "best_val_mse": 146925.90625,
+  "best_val_mae": 297.7067565917969,
+  "best_test_mse": 154633.109375,
+  "best_test_mae": 302.8341369628906,
+  "n_params": 782209,
+  "epochs_run": 26,
+  "dropout": 0.2,
+  "weight_decay": 0.0001
+}

@@ -1,0 +1,14 @@
+{
+  "model_name": "transformer",
+  "t_out": 365,
+  "seed": 44,
+  "best_epoch": 1,
+  "best_val_mse": 135126.796875,
+  "best_val_mae": 280.9061279296875,
+  "best_test_mse": 146810.859375,
+  "best_test_mae": 295.0580139160156,
+  "n_params": 1190273,
+  "epochs_run": 16,
+  "dropout": 0.2,
+  "weight_decay": 0.0001
+}
