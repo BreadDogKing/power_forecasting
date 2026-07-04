@@ -8,7 +8,7 @@
   "best_test_mse": 154633.109375,
   "best_test_mae": 302.8341369628906,
   "n_params": 782209,
-  "epochs_run": 26,
+  "epochs_run": 60,
   "dropout": 0.2,
   "weight_decay": 0.0001
 }

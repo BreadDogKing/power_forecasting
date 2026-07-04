@@ -3,12 +3,12 @@
   "t_out": 365,
   "seed": 42,
   "best_epoch": 3,
-  "best_val_mse": 136335.71875,
-  "best_val_mae": 288.59075927734375,
-  "best_test_mse": 144554.484375,
-  "best_test_mae": 292.7875671386719,
+  "best_val_mse": 136335.296875,
+  "best_val_mae": 288.5902404785156,
+  "best_test_mse": 144554.78125,
+  "best_test_mae": 292.7880554199219,
   "n_params": 817409,
-  "epochs_run": 18,
+  "epochs_run": 60,
   "dropout": 0.2,
   "weight_decay": 0.0001
 }

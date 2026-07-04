@@ -28,13 +28,14 @@ def train_one_run(
     batch_size: int = 32,
     lr: float = 1e-3,
     weight_decay: float = 1e-4,
-    patience: int = 15,
+    patience: int = 100000,  # 禁用早停: 跑满 epochs
     dropout: float = 0.2,
     device: torch.device | None = None,
 ):
     """训练一次 (单模型, 单任务, 单 seed).
 
-    重要: 用 val MSE 早停, test 仅在 best-val epoch 推理一次.
+    重要: 用 val MSE 选最佳 epoch, test 仅在 best-val epoch 推理一次.
+    默认禁用早停 (patience 极大), 跑满全部 epochs.
     """
     set_seed(seed)
     device = device or get_device()
@@ -151,7 +152,7 @@ def main():
     parser.add_argument("--lr", type=float, default=1e-3)
     parser.add_argument("--weight_decay", type=float, default=1e-4)
     parser.add_argument("--dropout", type=float, default=0.2)
-    parser.add_argument("--patience", type=int, default=15)
+    parser.add_argument("--patience", type=int, default=100000)
     parser.add_argument("--csv", default="data/daily_full.csv")
     parser.add_argument("--results_dir", default="results")
     args = parser.parse_args()

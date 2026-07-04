@@ -220,6 +220,114 @@ def plot_overlay_curve(results_dir: Path, figures_dir: Path, seed_for_plot: int 
         print(f"  saved {out_path}")
 
 
+def plot_scatter_and_residual(results_dir: Path, figures_dir: Path, seed_for_plot: int = 42):
+    """散点图 (Pred vs True) + 残差分布直方图, 每个任务一张."""
+    figures_dir.mkdir(parents=True, exist_ok=True)
+    colors = {"lstm": "#4C72B0", "transformer": "#55A868", "cnn_transformer": "#C44E52"}
+    labels = {"lstm": "LSTM", "transformer": "Transformer", "cnn_transformer": "CNN+Transformer"}
+
+    for task in ["short", "long"]:
+        task_dir = results_dir / task
+        if not task_dir.exists():
+            continue
+
+        # 收集各模型在指定 seed 的 pred/true
+        per_model = {}
+        for model_dir in sorted(task_dir.iterdir()):
+            if not model_dir.is_dir():
+                continue
+            seed_dir = model_dir / f"seed{seed_for_plot}"
+            if not seed_dir.exists():
+                seed_dirs = [d for d in model_dir.iterdir() if d.is_dir()]
+                if not seed_dirs:
+                    continue
+                seed_dir = seed_dirs[0]
+            pred_path = seed_dir / "pred.npy"
+            true_path = seed_dir / "true.npy"
+            if not pred_path.exists() or not true_path.exists():
+                continue
+            per_model[model_dir.name] = {
+                "pred": np.load(pred_path).flatten(),
+                "true": np.load(true_path).flatten(),
+            }
+        if not per_model:
+            continue
+
+        # ---- 散点图 ----
+        fig, ax = plt.subplots(figsize=(6.5, 5.5))
+        ax.plot([0, 5000], [0, 5000], "--", color="#888", linewidth=1, label="y = x (理想)")
+        for name, d in per_model.items():
+            ax.scatter(
+                d["true"], d["pred"], s=8, alpha=0.45,
+                color=colors.get(name, None),
+                label=labels.get(name, name),
+            )
+        ax.set_xlabel("Ground Truth (kWh/天)")
+        ax.set_ylabel("Prediction (kWh/天)")
+        ax.set_title(f"预测 vs 真实 散点图 - {TASK_NAMES[task]}")
+        ax.set_xlim(0, max(d["true"].max() for d in per_model.values()) * 1.02)
+        ax.set_ylim(0, max(d["pred"].max() for d in per_model.values()) * 1.02)
+        ax.legend(loc="lower right")
+        ax.grid(alpha=0.3)
+        plt.tight_layout()
+        out_path = figures_dir / f"scatter_{task}.png"
+        plt.savefig(out_path, dpi=120)
+        plt.close()
+        print(f"  saved {out_path}")
+
+        # ---- 残差分布图 ----
+        plt.figure(figsize=(7.5, 4.5))
+        for name, d in per_model.items():
+            resid = d["pred"] - d["true"]
+            plt.hist(resid, bins=40, alpha=0.55, color=colors.get(name, None),
+                     label=labels.get(name, name), density=True)
+        plt.axvline(0, color="#222", linestyle="--", linewidth=1)
+        plt.xlabel("残差 (Pred − True, kWh/天)")
+        plt.ylabel("密度")
+        plt.title(f"预测残差分布 - {TASK_NAMES[task]}")
+        plt.legend()
+        plt.grid(alpha=0.3)
+        plt.tight_layout()
+        out_path = figures_dir / f"residual_{task}.png"
+        plt.savefig(out_path, dpi=120)
+        plt.close()
+        print(f"  saved {out_path}")
+
+        # ---- 误差随预测步长的变化 ----
+        plt.figure(figsize=(8, 4))
+        for name, d in per_model.items():
+            t_out = d["pred"].shape[0] // len(d["true"]) if d["pred"].shape[0] != d["true"].shape[0] else None
+            # pred 和 true 都是 (N*T_out, ) flatten, 需要还原成 (N, T_out) 计算每个步长的 MAE
+            # 推断 n_samples
+            # 直接用 reshape 失败时 fallback 到按位置平均
+            try:
+                # 优先用 ensemble 的形状推断
+                ens_path = results_dir / task / name / "ensemble_pred.npy"
+                if ens_path.exists():
+                    ens = np.load(ens_path)
+                    n_samples, t_out_val = ens.shape
+                    pred_2d = d["pred"][: n_samples * t_out_val].reshape(n_samples, t_out_val)
+                    true_2d = d["true"][: n_samples * t_out_val].reshape(n_samples, t_out_val)
+                else:
+                    continue
+                mae_per_step = np.mean(np.abs(pred_2d - true_2d), axis=0)
+                plt.plot(np.arange(1, t_out_val + 1), mae_per_step,
+                         color=colors.get(name, None),
+                         label=labels.get(name, name), linewidth=1.5)
+            except Exception:
+                continue
+        plt.xlabel("预测步长 (天)")
+        plt.ylabel("MAE (kWh/天)")
+        plt.title(f"各步长 MAE - {TASK_NAMES[task]}")
+        plt.legend()
+        plt.grid(alpha=0.3)
+        plt.tight_layout()
+        out_path = figures_dir / f"mae_per_step_{task}.png"
+        plt.savefig(out_path, dpi=120)
+        plt.close()
+        print(f"  saved {out_path}")
+
+
 def write_summary_md(summary: dict, out_path: Path):
     """写一个 markdown 表汇总 (含 ensemble 行)."""
     lines = ["# 实验结果汇总\n"]
@@ -273,6 +381,8 @@ def main():
     plot_model_comparison(results_dir, figures_dir, summary)
     print("\n绘制叠加曲线...")
     plot_overlay_curve(results_dir, figures_dir, args.seed_for_plot)
+    print("\n绘制散点图与残差分布...")
+    plot_scatter_and_residual(results_dir, figures_dir, args.seed_for_plot)
     print("\n完成.")
 
 

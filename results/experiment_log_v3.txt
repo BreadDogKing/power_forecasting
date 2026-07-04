@@ -1,0 +1,2083 @@
+将运行 30 个实验 (models=['lstm', 'transformer', 'cnn_transformer'], t_outs=[90, 365], seeds=[42, 43, 44, 45, 46])
+
+>>> 进度 1/30, 累计 0.0 分钟
+
+=== lstm | t_out=90 | seed=42 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 782,209
+epoch   1/60 | train_loss(z)=0.7965 | val_mse=156210.62 val_mae=318.83 | 0.6s *
+epoch   2/60 | train_loss(z)=0.5885 | val_mse=170935.78 val_mae=337.16 | 0.2s
+epoch   3/60 | train_loss(z)=0.5431 | val_mse=158904.62 val_mae=319.18 | 0.2s
+epoch   4/60 | train_loss(z)=0.5226 | val_mse=176286.88 val_mae=336.77 | 0.2s
+epoch   5/60 | train_loss(z)=0.5185 | val_mse=170075.28 val_mae=336.52 | 0.2s
+epoch   6/60 | train_loss(z)=0.5146 | val_mse=166003.86 val_mae=322.34 | 0.2s
+epoch   7/60 | train_loss(z)=0.5002 | val_mse=155164.31 val_mae=308.01 | 0.2s *
+epoch   8/60 | train_loss(z)=0.4967 | val_mse=153260.16 val_mae=310.01 | 0.2s *
+epoch   9/60 | train_loss(z)=0.4869 | val_mse=161214.95 val_mae=320.92 | 0.2s
+epoch  10/60 | train_loss(z)=0.4850 | val_mse=156293.36 val_mae=315.76 | 0.2s
+epoch  11/60 | train_loss(z)=0.4864 | val_mse=164618.03 val_mae=325.26 | 0.2s
+epoch  12/60 | train_loss(z)=0.4806 | val_mse=169964.25 val_mae=331.31 | 0.2s
+epoch  13/60 | train_loss(z)=0.4774 | val_mse=164006.09 val_mae=319.38 | 0.2s
+epoch  14/60 | train_loss(z)=0.4712 | val_mse=156238.12 val_mae=311.00 | 0.2s
+epoch  15/60 | train_loss(z)=0.4700 | val_mse=162238.77 val_mae=318.08 | 0.2s
+epoch  16/60 | train_loss(z)=0.4678 | val_mse=155554.52 val_mae=309.68 | 0.2s
+epoch  17/60 | train_loss(z)=0.4606 | val_mse=156248.28 val_mae=313.56 | 0.2s
+epoch  18/60 | train_loss(z)=0.4558 | val_mse=161728.94 val_mae=319.64 | 0.2s
+epoch  19/60 | train_loss(z)=0.4529 | val_mse=176921.03 val_mae=329.52 | 0.2s
+epoch  20/60 | train_loss(z)=0.4617 | val_mse=168439.83 val_mae=324.98 | 0.2s
+epoch  21/60 | train_loss(z)=0.4439 | val_mse=176444.30 val_mae=334.32 | 0.2s
+epoch  22/60 | train_loss(z)=0.4527 | val_mse=171684.19 val_mae=330.39 | 0.2s
+epoch  23/60 | train_loss(z)=0.4460 | val_mse=178781.42 val_mae=335.09 | 0.2s
+epoch  24/60 | train_loss(z)=0.4378 | val_mse=181847.59 val_mae=340.58 | 0.2s
+epoch  25/60 | train_loss(z)=0.4315 | val_mse=170256.36 val_mae=326.27 | 0.2s
+epoch  26/60 | train_loss(z)=0.4277 | val_mse=180553.22 val_mae=338.97 | 0.2s
+epoch  27/60 | train_loss(z)=0.4262 | val_mse=175937.20 val_mae=336.69 | 0.2s
+epoch  28/60 | train_loss(z)=0.4207 | val_mse=178313.62 val_mae=333.08 | 0.2s
+epoch  29/60 | train_loss(z)=0.4239 | val_mse=186219.55 val_mae=340.15 | 0.2s
+epoch  30/60 | train_loss(z)=0.4176 | val_mse=184384.11 val_mae=342.26 | 0.2s
+epoch  31/60 | train_loss(z)=0.4154 | val_mse=188075.80 val_mae=341.01 | 0.2s
+epoch  32/60 | train_loss(z)=0.4061 | val_mse=182697.73 val_mae=338.72 | 0.2s
+epoch  33/60 | train_loss(z)=0.4075 | val_mse=175913.73 val_mae=333.20 | 0.2s
+epoch  34/60 | train_loss(z)=0.4103 | val_mse=196427.98 val_mae=354.19 | 0.2s
+epoch  35/60 | train_loss(z)=0.4026 | val_mse=187199.73 val_mae=342.39 | 0.2s
+epoch  36/60 | train_loss(z)=0.4003 | val_mse=189688.36 val_mae=346.12 | 0.2s
+epoch  37/60 | train_loss(z)=0.3964 | val_mse=189133.73 val_mae=344.64 | 0.2s
+epoch  38/60 | train_loss(z)=0.3953 | val_mse=195606.08 val_mae=347.82 | 0.2s
+epoch  39/60 | train_loss(z)=0.3904 | val_mse=196625.70 val_mae=350.29 | 0.2s
+epoch  40/60 | train_loss(z)=0.3899 | val_mse=196270.23 val_mae=350.26 | 0.2s
+epoch  41/60 | train_loss(z)=0.3868 | val_mse=193154.05 val_mae=346.21 | 0.2s
+epoch  42/60 | train_loss(z)=0.3851 | val_mse=193257.66 val_mae=346.90 | 0.2s
+epoch  43/60 | train_loss(z)=0.3838 | val_mse=197845.19 val_mae=351.89 | 0.2s
+epoch  44/60 | train_loss(z)=0.3835 | val_mse=192321.39 val_mae=346.48 | 0.2s
+epoch  45/60 | train_loss(z)=0.3849 | val_mse=189595.62 val_mae=344.50 | 0.2s
+epoch  46/60 | train_loss(z)=0.3816 | val_mse=200920.44 val_mae=353.29 | 0.2s
+epoch  47/60 | train_loss(z)=0.3802 | val_mse=195191.73 val_mae=348.40 | 0.2s
+epoch  48/60 | train_loss(z)=0.3777 | val_mse=190347.28 val_mae=343.60 | 0.2s
+epoch  49/60 | train_loss(z)=0.3766 | val_mse=195141.77 val_mae=348.96 | 0.2s
+epoch  50/60 | train_loss(z)=0.3762 | val_mse=195230.50 val_mae=348.39 | 0.2s
+epoch  51/60 | train_loss(z)=0.3755 | val_mse=196311.98 val_mae=350.33 | 0.2s
+epoch  52/60 | train_loss(z)=0.3742 | val_mse=196313.66 val_mae=349.39 | 0.2s
+epoch  53/60 | train_loss(z)=0.3743 | val_mse=193996.28 val_mae=347.60 | 0.2s
+epoch  54/60 | train_loss(z)=0.3749 | val_mse=193686.23 val_mae=347.25 | 0.2s
+epoch  55/60 | train_loss(z)=0.3736 | val_mse=194281.95 val_mae=347.88 | 0.2s
+epoch  56/60 | train_loss(z)=0.3727 | val_mse=195842.58 val_mae=348.90 | 0.2s
+epoch  57/60 | train_loss(z)=0.3731 | val_mse=195776.94 val_mae=349.02 | 0.2s
+epoch  58/60 | train_loss(z)=0.3736 | val_mse=194754.67 val_mae=348.27 | 0.2s
+epoch  59/60 | train_loss(z)=0.3723 | val_mse=195393.42 val_mae=349.06 | 0.2s
+epoch  60/60 | train_loss(z)=0.3731 | val_mse=195286.56 val_mae=348.76 | 0.2s
+best epoch=8 | val_mse=153260.16 val_mae=310.01 | test_mse=155966.44 test_mae=295.97
+
+>>> 进度 2/30, 累计 0.2 分钟
+
+=== lstm | t_out=90 | seed=43 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 782,209
+epoch   1/60 | train_loss(z)=0.7769 | val_mse=147362.48 val_mae=307.14 | 0.2s *
+epoch   2/60 | train_loss(z)=0.5515 | val_mse=154572.48 val_mae=313.57 | 0.2s
+epoch   3/60 | train_loss(z)=0.5317 | val_mse=155704.34 val_mae=309.29 | 0.2s
+epoch   4/60 | train_loss(z)=0.5190 | val_mse=171789.41 val_mae=331.35 | 0.2s
+epoch   5/60 | train_loss(z)=0.5095 | val_mse=159075.05 val_mae=317.31 | 0.2s
+epoch   6/60 | train_loss(z)=0.4997 | val_mse=156166.98 val_mae=310.95 | 0.2s
+epoch   7/60 | train_loss(z)=0.4937 | val_mse=170767.83 val_mae=327.50 | 0.2s
+epoch   8/60 | train_loss(z)=0.4915 | val_mse=155949.73 val_mae=312.60 | 0.2s
+epoch   9/60 | train_loss(z)=0.4884 | val_mse=160252.58 val_mae=318.11 | 0.2s
+epoch  10/60 | train_loss(z)=0.4848 | val_mse=159122.41 val_mae=313.57 | 0.2s
+epoch  11/60 | train_loss(z)=0.4847 | val_mse=146925.91 val_mae=297.71 | 0.2s *
+epoch  12/60 | train_loss(z)=0.4874 | val_mse=162115.30 val_mae=321.10 | 0.2s
+epoch  13/60 | train_loss(z)=0.4784 | val_mse=151858.53 val_mae=306.75 | 0.2s
+epoch  14/60 | train_loss(z)=0.4707 | val_mse=156889.75 val_mae=309.87 | 0.2s
+epoch  15/60 | train_loss(z)=0.4718 | val_mse=163596.98 val_mae=322.88 | 0.2s
+epoch  16/60 | train_loss(z)=0.4692 | val_mse=169745.67 val_mae=319.46 | 0.2s
+epoch  17/60 | train_loss(z)=0.4633 | val_mse=162661.33 val_mae=312.19 | 0.2s
+epoch  18/60 | train_loss(z)=0.4548 | val_mse=164692.70 val_mae=319.15 | 0.2s
+epoch  19/60 | train_loss(z)=0.4559 | val_mse=160822.64 val_mae=310.35 | 0.2s
+epoch  20/60 | train_loss(z)=0.4487 | val_mse=162700.23 val_mae=318.70 | 0.2s
+epoch  21/60 | train_loss(z)=0.4468 | val_mse=160337.48 val_mae=310.92 | 0.2s
+epoch  22/60 | train_loss(z)=0.4407 | val_mse=170464.08 val_mae=320.82 | 0.2s
+epoch  23/60 | train_loss(z)=0.4384 | val_mse=169939.33 val_mae=316.71 | 0.2s
+epoch  24/60 | train_loss(z)=0.4520 | val_mse=164133.39 val_mae=319.72 | 0.2s
+epoch  25/60 | train_loss(z)=0.4362 | val_mse=158978.27 val_mae=310.51 | 0.2s
+epoch  26/60 | train_loss(z)=0.4279 | val_mse=165624.02 val_mae=317.82 | 0.2s
+epoch  27/60 | train_loss(z)=0.4355 | val_mse=164492.34 val_mae=315.77 | 0.2s
+epoch  28/60 | train_loss(z)=0.4205 | val_mse=171317.08 val_mae=322.10 | 0.2s
+epoch  29/60 | train_loss(z)=0.4157 | val_mse=163520.16 val_mae=315.14 | 0.2s
+epoch  30/60 | train_loss(z)=0.4159 | val_mse=166898.45 val_mae=321.43 | 0.2s
+epoch  31/60 | train_loss(z)=0.4151 | val_mse=164604.75 val_mae=319.36 | 0.2s
+epoch  32/60 | train_loss(z)=0.4095 | val_mse=177833.78 val_mae=327.29 | 0.2s
+epoch  33/60 | train_loss(z)=0.4093 | val_mse=178379.23 val_mae=328.90 | 0.2s
+epoch  34/60 | train_loss(z)=0.4089 | val_mse=179628.44 val_mae=330.77 | 0.2s
+epoch  35/60 | train_loss(z)=0.4034 | val_mse=189616.98 val_mae=338.28 | 0.2s
+epoch  36/60 | train_loss(z)=0.3981 | val_mse=192239.66 val_mae=340.52 | 0.2s
+epoch  37/60 | train_loss(z)=0.4001 | val_mse=187647.80 val_mae=336.55 | 0.2s
+epoch  38/60 | train_loss(z)=0.3995 | val_mse=186701.22 val_mae=337.00 | 0.2s
+epoch  39/60 | train_loss(z)=0.3929 | val_mse=187822.33 val_mae=335.52 | 0.2s
+epoch  40/60 | train_loss(z)=0.3903 | val_mse=188877.47 val_mae=338.66 | 0.2s
+epoch  41/60 | train_loss(z)=0.3913 | val_mse=186566.47 val_mae=335.90 | 0.2s
+epoch  42/60 | train_loss(z)=0.3864 | val_mse=188610.25 val_mae=337.36 | 0.2s
+epoch  43/60 | train_loss(z)=0.3841 | val_mse=191308.91 val_mae=340.22 | 0.2s
+epoch  44/60 | train_loss(z)=0.3857 | val_mse=190082.25 val_mae=340.97 | 0.2s
+epoch  45/60 | train_loss(z)=0.3848 | val_mse=194569.45 val_mae=342.57 | 0.2s
+epoch  46/60 | train_loss(z)=0.3847 | val_mse=195314.11 val_mae=341.96 | 0.2s
+epoch  47/60 | train_loss(z)=0.3833 | val_mse=195570.83 val_mae=341.96 | 0.2s
+epoch  48/60 | train_loss(z)=0.3813 | val_mse=197103.05 val_mae=343.30 | 0.2s
+epoch  49/60 | train_loss(z)=0.3800 | val_mse=199184.84 val_mae=344.87 | 0.2s
+epoch  50/60 | train_loss(z)=0.3777 | val_mse=196390.23 val_mae=343.14 | 0.2s
+epoch  51/60 | train_loss(z)=0.3777 | val_mse=198208.19 val_mae=344.48 | 0.2s
+epoch  52/60 | train_loss(z)=0.3772 | val_mse=202279.48 val_mae=347.58 | 0.2s
+epoch  53/60 | train_loss(z)=0.3774 | val_mse=200356.34 val_mae=346.46 | 0.2s
+epoch  54/60 | train_loss(z)=0.3762 | val_mse=204250.69 val_mae=348.98 | 0.2s
+epoch  55/60 | train_loss(z)=0.3763 | val_mse=203651.56 val_mae=348.69 | 0.2s
+epoch  56/60 | train_loss(z)=0.3753 | val_mse=202730.70 val_mae=348.01 | 0.2s
+epoch  57/60 | train_loss(z)=0.3753 | val_mse=203360.22 val_mae=348.73 | 0.2s
+epoch  58/60 | train_loss(z)=0.3755 | val_mse=203600.84 val_mae=348.86 | 0.2s
+epoch  59/60 | train_loss(z)=0.3752 | val_mse=202821.42 val_mae=348.20 | 0.2s
+epoch  60/60 | train_loss(z)=0.3738 | val_mse=202712.92 val_mae=348.21 | 0.2s
+best epoch=11 | val_mse=146925.91 val_mae=297.71 | test_mse=154633.11 test_mae=302.83
+
+>>> 进度 3/30, 累计 0.4 分钟
+
+=== lstm | t_out=90 | seed=44 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 782,209
+epoch   1/60 | train_loss(z)=0.8080 | val_mse=153675.16 val_mae=313.13 | 0.2s *
+epoch   2/60 | train_loss(z)=0.5899 | val_mse=149468.14 val_mae=305.57 | 0.2s *
+epoch   3/60 | train_loss(z)=0.5390 | val_mse=157167.91 val_mae=316.63 | 0.2s
+epoch   4/60 | train_loss(z)=0.5256 | val_mse=153164.19 val_mae=311.74 | 0.2s
+epoch   5/60 | train_loss(z)=0.5138 | val_mse=161290.44 val_mae=316.88 | 0.2s
+epoch   6/60 | train_loss(z)=0.5069 | val_mse=172901.14 val_mae=332.75 | 0.2s
+epoch   7/60 | train_loss(z)=0.4988 | val_mse=172748.34 val_mae=330.01 | 0.2s
+epoch   8/60 | train_loss(z)=0.4880 | val_mse=158486.34 val_mae=316.18 | 0.2s
+epoch   9/60 | train_loss(z)=0.4817 | val_mse=163565.16 val_mae=320.79 | 0.2s
+epoch  10/60 | train_loss(z)=0.4797 | val_mse=163360.83 val_mae=318.70 | 0.2s
+epoch  11/60 | train_loss(z)=0.4795 | val_mse=164339.12 val_mae=318.09 | 0.2s
+epoch  12/60 | train_loss(z)=0.4749 | val_mse=171667.16 val_mae=323.60 | 0.2s
+epoch  13/60 | train_loss(z)=0.4776 | val_mse=168367.52 val_mae=319.19 | 0.2s
+epoch  14/60 | train_loss(z)=0.4710 | val_mse=170999.56 val_mae=330.01 | 0.2s
+epoch  15/60 | train_loss(z)=0.4740 | val_mse=172046.12 val_mae=328.53 | 0.2s
+epoch  16/60 | train_loss(z)=0.4678 | val_mse=176817.53 val_mae=333.73 | 0.2s
+epoch  17/60 | train_loss(z)=0.4604 | val_mse=173450.39 val_mae=326.39 | 0.2s
+epoch  18/60 | train_loss(z)=0.4473 | val_mse=182577.73 val_mae=337.90 | 0.2s
+epoch  19/60 | train_loss(z)=0.4469 | val_mse=177990.70 val_mae=332.55 | 0.2s
+epoch  20/60 | train_loss(z)=0.4460 | val_mse=175703.80 val_mae=330.78 | 0.2s
+epoch  21/60 | train_loss(z)=0.4405 | val_mse=179585.89 val_mae=336.53 | 0.2s
+epoch  22/60 | train_loss(z)=0.4330 | val_mse=174939.25 val_mae=326.76 | 0.2s
+epoch  23/60 | train_loss(z)=0.4323 | val_mse=195914.12 val_mae=350.01 | 0.2s
+epoch  24/60 | train_loss(z)=0.4389 | val_mse=178309.91 val_mae=330.79 | 0.2s
+epoch  25/60 | train_loss(z)=0.4323 | val_mse=187563.34 val_mae=339.47 | 0.2s
+epoch  26/60 | train_loss(z)=0.4204 | val_mse=198575.45 val_mae=347.29 | 0.2s
+epoch  27/60 | train_loss(z)=0.4196 | val_mse=183735.27 val_mae=339.84 | 0.2s
+epoch  28/60 | train_loss(z)=0.4172 | val_mse=189659.16 val_mae=342.28 | 0.2s
+epoch  29/60 | train_loss(z)=0.4152 | val_mse=188295.33 val_mae=341.33 | 0.2s
+epoch  30/60 | train_loss(z)=0.4142 | val_mse=174407.59 val_mae=330.36 | 0.2s
+epoch  31/60 | train_loss(z)=0.4099 | val_mse=188665.59 val_mae=339.69 | 0.2s
+epoch  32/60 | train_loss(z)=0.4119 | val_mse=196375.16 val_mae=348.25 | 0.2s
+epoch  33/60 | train_loss(z)=0.4061 | val_mse=193696.66 val_mae=348.69 | 0.2s
+epoch  34/60 | train_loss(z)=0.4018 | val_mse=176951.08 val_mae=328.90 | 0.2s
+epoch  35/60 | train_loss(z)=0.4045 | val_mse=187852.69 val_mae=344.74 | 0.2s
+epoch  36/60 | train_loss(z)=0.3998 | val_mse=191834.42 val_mae=344.24 | 0.2s
+epoch  37/60 | train_loss(z)=0.3938 | val_mse=192690.27 val_mae=344.09 | 0.2s
+epoch  38/60 | train_loss(z)=0.3913 | val_mse=193389.95 val_mae=345.94 | 0.2s
+epoch  39/60 | train_loss(z)=0.3921 | val_mse=194678.34 val_mae=345.46 | 0.2s
+epoch  40/60 | train_loss(z)=0.3883 | val_mse=197088.53 val_mae=348.28 | 0.2s
+epoch  41/60 | train_loss(z)=0.3918 | val_mse=186086.42 val_mae=340.91 | 0.2s
+epoch  42/60 | train_loss(z)=0.3866 | val_mse=204325.27 val_mae=355.15 | 0.2s
+epoch  43/60 | train_loss(z)=0.3858 | val_mse=201276.12 val_mae=353.30 | 0.2s
+epoch  44/60 | train_loss(z)=0.3826 | val_mse=205071.23 val_mae=355.58 | 0.2s
+epoch  45/60 | train_loss(z)=0.3834 | val_mse=199376.17 val_mae=349.91 | 0.2s
+epoch  46/60 | train_loss(z)=0.3816 | val_mse=199005.36 val_mae=349.21 | 0.2s
+epoch  47/60 | train_loss(z)=0.3801 | val_mse=201688.55 val_mae=352.04 | 0.2s
+epoch  48/60 | train_loss(z)=0.3783 | val_mse=204672.11 val_mae=355.65 | 0.2s
+epoch  49/60 | train_loss(z)=0.3788 | val_mse=204716.50 val_mae=354.42 | 0.2s
+epoch  50/60 | train_loss(z)=0.3778 | val_mse=205466.16 val_mae=355.09 | 0.2s
+epoch  51/60 | train_loss(z)=0.3774 | val_mse=207576.67 val_mae=357.50 | 0.2s
+epoch  52/60 | train_loss(z)=0.3756 | val_mse=206794.97 val_mae=357.26 | 0.2s
+epoch  53/60 | train_loss(z)=0.3751 | val_mse=207563.19 val_mae=357.33 | 0.2s
+epoch  54/60 | train_loss(z)=0.3746 | val_mse=209885.53 val_mae=358.97 | 0.2s
+epoch  55/60 | train_loss(z)=0.3751 | val_mse=209287.56 val_mae=358.74 | 0.2s
+epoch  56/60 | train_loss(z)=0.3740 | val_mse=209803.23 val_mae=359.24 | 0.2s
+epoch  57/60 | train_loss(z)=0.3751 | val_mse=207722.78 val_mae=357.34 | 0.2s
+epoch  58/60 | train_loss(z)=0.3731 | val_mse=208922.95 val_mae=358.42 | 0.2s
+epoch  59/60 | train_loss(z)=0.3742 | val_mse=207117.42 val_mae=357.06 | 0.2s
+epoch  60/60 | train_loss(z)=0.3737 | val_mse=208693.00 val_mae=358.11 | 0.2s
+best epoch=2 | val_mse=149468.14 val_mae=305.57 | test_mse=156159.86 test_mae=293.48
+
+>>> 进度 4/30, 累计 0.5 分钟
+
+=== lstm | t_out=90 | seed=45 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 782,209
+epoch   1/60 | train_loss(z)=0.8624 | val_mse=153397.81 val_mae=307.77 | 0.2s *
+epoch   2/60 | train_loss(z)=0.5895 | val_mse=150142.27 val_mae=311.40 | 0.2s *
+epoch   3/60 | train_loss(z)=0.5403 | val_mse=162078.98 val_mae=321.12 | 0.2s
+epoch   4/60 | train_loss(z)=0.5299 | val_mse=154820.19 val_mae=310.66 | 0.2s
+epoch   5/60 | train_loss(z)=0.5114 | val_mse=154924.80 val_mae=311.55 | 0.2s
+epoch   6/60 | train_loss(z)=0.4980 | val_mse=146114.64 val_mae=302.17 | 0.2s *
+epoch   7/60 | train_loss(z)=0.4937 | val_mse=175188.77 val_mae=329.55 | 0.2s
+epoch   8/60 | train_loss(z)=0.4886 | val_mse=164521.20 val_mae=319.71 | 0.2s
+epoch   9/60 | train_loss(z)=0.4848 | val_mse=163545.86 val_mae=321.64 | 0.2s
+epoch  10/60 | train_loss(z)=0.4815 | val_mse=179314.00 val_mae=333.37 | 0.2s
+epoch  11/60 | train_loss(z)=0.4831 | val_mse=154088.27 val_mae=305.70 | 0.2s
+epoch  12/60 | train_loss(z)=0.4844 | val_mse=153402.78 val_mae=310.94 | 0.2s
+epoch  13/60 | train_loss(z)=0.4777 | val_mse=166308.91 val_mae=323.45 | 0.2s
+epoch  14/60 | train_loss(z)=0.4727 | val_mse=170544.73 val_mae=330.67 | 0.2s
+epoch  15/60 | train_loss(z)=0.4678 | val_mse=171206.14 val_mae=327.80 | 0.2s
+epoch  16/60 | train_loss(z)=0.4648 | val_mse=173142.61 val_mae=328.90 | 0.2s
+epoch  17/60 | train_loss(z)=0.4647 | val_mse=170340.23 val_mae=329.04 | 0.2s
+epoch  18/60 | train_loss(z)=0.4535 | val_mse=190590.36 val_mae=339.82 | 0.2s
+epoch  19/60 | train_loss(z)=0.4585 | val_mse=185099.36 val_mae=341.31 | 0.2s
+epoch  20/60 | train_loss(z)=0.4488 | val_mse=179635.98 val_mae=333.91 | 0.2s
+epoch  21/60 | train_loss(z)=0.4473 | val_mse=192355.50 val_mae=345.62 | 0.2s
+epoch  22/60 | train_loss(z)=0.4442 | val_mse=180641.02 val_mae=337.02 | 0.2s
+epoch  23/60 | train_loss(z)=0.4368 | val_mse=196167.78 val_mae=349.28 | 0.2s
+epoch  24/60 | train_loss(z)=0.4353 | val_mse=180580.48 val_mae=333.60 | 0.2s
+epoch  25/60 | train_loss(z)=0.4287 | val_mse=201410.48 val_mae=351.92 | 0.2s
+epoch  26/60 | train_loss(z)=0.4249 | val_mse=208958.69 val_mae=357.58 | 0.2s
+epoch  27/60 | train_loss(z)=0.4258 | val_mse=205059.97 val_mae=359.41 | 0.2s
+epoch  28/60 | train_loss(z)=0.4240 | val_mse=201293.52 val_mae=356.13 | 0.2s
+epoch  29/60 | train_loss(z)=0.4232 | val_mse=213091.75 val_mae=368.22 | 0.2s
+epoch  30/60 | train_loss(z)=0.4202 | val_mse=199259.84 val_mae=351.07 | 0.2s
+epoch  31/60 | train_loss(z)=0.4165 | val_mse=200740.17 val_mae=349.07 | 0.2s
+epoch  32/60 | train_loss(z)=0.4159 | val_mse=197389.52 val_mae=351.49 | 0.2s
+epoch  33/60 | train_loss(z)=0.4139 | val_mse=203827.61 val_mae=356.30 | 0.2s
+epoch  34/60 | train_loss(z)=0.4116 | val_mse=199107.81 val_mae=349.55 | 0.2s
+epoch  35/60 | train_loss(z)=0.4059 | val_mse=206656.53 val_mae=356.71 | 0.2s
+epoch  36/60 | train_loss(z)=0.4021 | val_mse=208302.48 val_mae=356.42 | 0.2s
+epoch  37/60 | train_loss(z)=0.4018 | val_mse=205810.23 val_mae=356.10 | 0.2s
+epoch  38/60 | train_loss(z)=0.3956 | val_mse=195858.05 val_mae=345.33 | 0.2s
+epoch  39/60 | train_loss(z)=0.3994 | val_mse=191325.98 val_mae=344.11 | 0.2s
+epoch  40/60 | train_loss(z)=0.3973 | val_mse=209680.94 val_mae=358.55 | 0.2s
+epoch  41/60 | train_loss(z)=0.3955 | val_mse=207824.36 val_mae=357.80 | 0.2s
+epoch  42/60 | train_loss(z)=0.3921 | val_mse=212630.52 val_mae=362.90 | 0.2s
+epoch  43/60 | train_loss(z)=0.3919 | val_mse=207446.45 val_mae=357.16 | 0.2s
+epoch  44/60 | train_loss(z)=0.3881 | val_mse=208866.53 val_mae=358.13 | 0.2s
+epoch  45/60 | train_loss(z)=0.3872 | val_mse=213223.20 val_mae=361.83 | 0.2s
+epoch  46/60 | train_loss(z)=0.3854 | val_mse=215283.94 val_mae=362.08 | 0.2s
+epoch  47/60 | train_loss(z)=0.3857 | val_mse=213702.25 val_mae=362.10 | 0.2s
+epoch  48/60 | train_loss(z)=0.3849 | val_mse=218849.72 val_mae=366.41 | 0.2s
+epoch  49/60 | train_loss(z)=0.3839 | val_mse=213624.30 val_mae=361.75 | 0.2s
+epoch  50/60 | train_loss(z)=0.3840 | val_mse=217357.44 val_mae=365.45 | 0.2s
+epoch  51/60 | train_loss(z)=0.3834 | val_mse=215345.22 val_mae=362.82 | 0.2s
+epoch  52/60 | train_loss(z)=0.3835 | val_mse=219652.89 val_mae=367.91 | 0.2s
+epoch  53/60 | train_loss(z)=0.3815 | val_mse=218563.95 val_mae=367.09 | 0.2s
+epoch  54/60 | train_loss(z)=0.3815 | val_mse=220195.11 val_mae=367.84 | 0.2s
+epoch  55/60 | train_loss(z)=0.3801 | val_mse=220126.28 val_mae=368.24 | 0.2s
+epoch  56/60 | train_loss(z)=0.3806 | val_mse=219682.08 val_mae=367.05 | 0.2s
+epoch  57/60 | train_loss(z)=0.3799 | val_mse=220235.72 val_mae=368.54 | 0.2s
+epoch  58/60 | train_loss(z)=0.3790 | val_mse=220695.61 val_mae=368.04 | 0.2s
+epoch  59/60 | train_loss(z)=0.3795 | val_mse=220052.81 val_mae=367.65 | 0.2s
+epoch  60/60 | train_loss(z)=0.3799 | val_mse=219353.45 val_mae=367.00 | 0.2s
+best epoch=6 | val_mse=146114.64 val_mae=302.17 | test_mse=150111.55 test_mae=290.12
+
+>>> 进度 5/30, 累计 0.7 分钟
+
+=== lstm | t_out=90 | seed=46 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 782,209
+epoch   1/60 | train_loss(z)=0.7432 | val_mse=155342.56 val_mae=319.29 | 0.2s *
+epoch   2/60 | train_loss(z)=0.5755 | val_mse=157499.52 val_mae=313.88 | 0.2s
+epoch   3/60 | train_loss(z)=0.5335 | val_mse=157284.56 val_mae=312.37 | 0.2s
+epoch   4/60 | train_loss(z)=0.5308 | val_mse=155780.89 val_mae=310.80 | 0.2s
+epoch   5/60 | train_loss(z)=0.5136 | val_mse=168869.95 val_mae=326.73 | 0.2s
+epoch   6/60 | train_loss(z)=0.5046 | val_mse=156677.44 val_mae=314.23 | 0.2s
+epoch   7/60 | train_loss(z)=0.4968 | val_mse=160152.12 val_mae=312.38 | 0.2s
+epoch   8/60 | train_loss(z)=0.4970 | val_mse=160273.36 val_mae=318.44 | 0.2s
+epoch   9/60 | train_loss(z)=0.4913 | val_mse=162884.61 val_mae=316.18 | 0.2s
+epoch  10/60 | train_loss(z)=0.4849 | val_mse=147408.20 val_mae=301.42 | 0.2s *
+epoch  11/60 | train_loss(z)=0.4819 | val_mse=155901.70 val_mae=310.65 | 0.2s
+epoch  12/60 | train_loss(z)=0.4847 | val_mse=168091.77 val_mae=328.06 | 0.2s
+epoch  13/60 | train_loss(z)=0.4789 | val_mse=152639.73 val_mae=308.86 | 0.2s
+epoch  14/60 | train_loss(z)=0.4764 | val_mse=158092.89 val_mae=313.35 | 0.2s
+epoch  15/60 | train_loss(z)=0.4703 | val_mse=161416.39 val_mae=315.12 | 0.2s
+epoch  16/60 | train_loss(z)=0.4648 | val_mse=164110.11 val_mae=322.00 | 0.2s
+epoch  17/60 | train_loss(z)=0.4600 | val_mse=168866.56 val_mae=325.22 | 0.2s
+epoch  18/60 | train_loss(z)=0.4574 | val_mse=166105.34 val_mae=328.51 | 0.2s
+epoch  19/60 | train_loss(z)=0.4515 | val_mse=172802.14 val_mae=327.43 | 0.2s
+epoch  20/60 | train_loss(z)=0.4456 | val_mse=169669.78 val_mae=327.51 | 0.2s
+epoch  21/60 | train_loss(z)=0.4434 | val_mse=182032.75 val_mae=342.36 | 0.2s
+epoch  22/60 | train_loss(z)=0.4365 | val_mse=174584.31 val_mae=337.37 | 0.2s
+epoch  23/60 | train_loss(z)=0.4421 | val_mse=178335.89 val_mae=334.30 | 0.2s
+epoch  24/60 | train_loss(z)=0.4340 | val_mse=172910.69 val_mae=331.56 | 0.2s
+epoch  25/60 | train_loss(z)=0.4247 | val_mse=174748.48 val_mae=335.97 | 0.2s
+epoch  26/60 | train_loss(z)=0.4293 | val_mse=171484.06 val_mae=332.85 | 0.2s
+epoch  27/60 | train_loss(z)=0.4190 | val_mse=188192.44 val_mae=346.59 | 0.2s
+epoch  28/60 | train_loss(z)=0.4174 | val_mse=170382.11 val_mae=330.67 | 0.2s
+epoch  29/60 | train_loss(z)=0.4158 | val_mse=181610.33 val_mae=341.53 | 0.2s
+epoch  30/60 | train_loss(z)=0.4120 | val_mse=190306.75 val_mae=351.22 | 0.2s
+epoch  31/60 | train_loss(z)=0.4114 | val_mse=185736.83 val_mae=345.65 | 0.2s
+epoch  32/60 | train_loss(z)=0.4085 | val_mse=181748.86 val_mae=342.65 | 0.2s
+epoch  33/60 | train_loss(z)=0.4094 | val_mse=186610.81 val_mae=345.40 | 0.2s
+epoch  34/60 | train_loss(z)=0.4006 | val_mse=189187.44 val_mae=347.49 | 0.2s
+epoch  35/60 | train_loss(z)=0.3967 | val_mse=191853.70 val_mae=351.42 | 0.2s
+epoch  36/60 | train_loss(z)=0.3952 | val_mse=195878.09 val_mae=355.19 | 0.2s
+epoch  37/60 | train_loss(z)=0.3948 | val_mse=193407.02 val_mae=353.71 | 0.2s
+epoch  38/60 | train_loss(z)=0.3931 | val_mse=190196.52 val_mae=350.22 | 0.2s
+epoch  39/60 | train_loss(z)=0.3946 | val_mse=196036.45 val_mae=355.49 | 0.2s
+epoch  40/60 | train_loss(z)=0.3891 | val_mse=193433.53 val_mae=354.08 | 0.2s
+epoch  41/60 | train_loss(z)=0.3873 | val_mse=199470.09 val_mae=360.50 | 0.2s
+epoch  42/60 | train_loss(z)=0.3854 | val_mse=195533.56 val_mae=355.20 | 0.2s
+epoch  43/60 | train_loss(z)=0.3848 | val_mse=198253.83 val_mae=359.11 | 0.2s
+epoch  44/60 | train_loss(z)=0.3848 | val_mse=193732.39 val_mae=354.78 | 0.2s
+epoch  45/60 | train_loss(z)=0.3829 | val_mse=195860.48 val_mae=356.00 | 0.2s
+epoch  46/60 | train_loss(z)=0.3823 | val_mse=202948.08 val_mae=361.06 | 0.2s
+epoch  47/60 | train_loss(z)=0.3794 | val_mse=200753.48 val_mae=360.37 | 0.2s
+epoch  48/60 | train_loss(z)=0.3781 | val_mse=197976.97 val_mae=358.20 | 0.2s
+epoch  49/60 | train_loss(z)=0.3772 | val_mse=201500.58 val_mae=359.74 | 0.2s
+epoch  50/60 | train_loss(z)=0.3764 | val_mse=199947.45 val_mae=359.52 | 0.2s
+epoch  51/60 | train_loss(z)=0.3757 | val_mse=201655.12 val_mae=360.97 | 0.2s
+epoch  52/60 | train_loss(z)=0.3739 | val_mse=200131.69 val_mae=359.66 | 0.2s
+epoch  53/60 | train_loss(z)=0.3739 | val_mse=202035.38 val_mae=361.10 | 0.2s
+epoch  54/60 | train_loss(z)=0.3742 | val_mse=201557.50 val_mae=361.98 | 0.2s
+epoch  55/60 | train_loss(z)=0.3741 | val_mse=201943.31 val_mae=361.74 | 0.2s
+epoch  56/60 | train_loss(z)=0.3735 | val_mse=201150.80 val_mae=360.90 | 0.2s
+epoch  57/60 | train_loss(z)=0.3724 | val_mse=201605.30 val_mae=360.95 | 0.2s
+epoch  58/60 | train_loss(z)=0.3721 | val_mse=202739.23 val_mae=362.08 | 0.2s
+epoch  59/60 | train_loss(z)=0.3730 | val_mse=201730.02 val_mae=361.18 | 0.2s
+epoch  60/60 | train_loss(z)=0.3728 | val_mse=202038.88 val_mae=361.62 | 0.2s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=10 | val_mse=147408.20 val_mae=301.42 | test_mse=164490.59 test_mae=304.75
+
+>>> 进度 6/30, 累计 0.8 分钟
+
+=== transformer | t_out=90 | seed=42 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,155,073
+epoch   1/60 | train_loss(z)=0.7328 | val_mse=175466.78 val_mae=323.46 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5593 | val_mse=150256.16 val_mae=304.62 | 0.2s *
+epoch   3/60 | train_loss(z)=0.5272 | val_mse=152433.55 val_mae=303.67 | 0.2s
+epoch   4/60 | train_loss(z)=0.5265 | val_mse=172581.50 val_mae=338.08 | 0.2s
+epoch   5/60 | train_loss(z)=0.5117 | val_mse=171571.67 val_mae=334.07 | 0.2s
+epoch   6/60 | train_loss(z)=0.5019 | val_mse=174553.02 val_mae=331.32 | 0.2s
+epoch   7/60 | train_loss(z)=0.4952 | val_mse=171198.23 val_mae=327.38 | 0.2s
+epoch   8/60 | train_loss(z)=0.4946 | val_mse=173596.41 val_mae=330.61 | 0.2s
+epoch   9/60 | train_loss(z)=0.4881 | val_mse=167008.22 val_mae=319.51 | 0.2s
+epoch  10/60 | train_loss(z)=0.4804 | val_mse=164245.77 val_mae=318.69 | 0.2s
+epoch  11/60 | train_loss(z)=0.4818 | val_mse=164386.92 val_mae=321.66 | 0.2s
+epoch  12/60 | train_loss(z)=0.4714 | val_mse=171931.44 val_mae=329.05 | 0.2s
+epoch  13/60 | train_loss(z)=0.4607 | val_mse=180835.30 val_mae=336.39 | 0.2s
+epoch  14/60 | train_loss(z)=0.4583 | val_mse=172523.16 val_mae=324.11 | 0.2s
+epoch  15/60 | train_loss(z)=0.4637 | val_mse=165030.42 val_mae=321.26 | 0.2s
+epoch  16/60 | train_loss(z)=0.4466 | val_mse=168880.77 val_mae=318.56 | 0.2s
+epoch  17/60 | train_loss(z)=0.4469 | val_mse=175459.97 val_mae=328.03 | 0.2s
+epoch  18/60 | train_loss(z)=0.4339 | val_mse=178427.25 val_mae=331.77 | 0.2s
+epoch  19/60 | train_loss(z)=0.4323 | val_mse=181461.11 val_mae=337.98 | 0.2s
+epoch  20/60 | train_loss(z)=0.4250 | val_mse=205462.34 val_mae=354.17 | 0.2s
+epoch  21/60 | train_loss(z)=0.4298 | val_mse=194271.94 val_mae=347.01 | 0.2s
+epoch  22/60 | train_loss(z)=0.4131 | val_mse=202155.11 val_mae=354.20 | 0.2s
+epoch  23/60 | train_loss(z)=0.4064 | val_mse=198274.36 val_mae=352.52 | 0.2s
+epoch  24/60 | train_loss(z)=0.4009 | val_mse=171858.14 val_mae=325.73 | 0.2s
+epoch  25/60 | train_loss(z)=0.4092 | val_mse=185854.89 val_mae=342.59 | 0.2s
+epoch  26/60 | train_loss(z)=0.3958 | val_mse=188287.03 val_mae=340.66 | 0.2s
+epoch  27/60 | train_loss(z)=0.3917 | val_mse=182830.98 val_mae=335.20 | 0.2s
+epoch  28/60 | train_loss(z)=0.3895 | val_mse=174886.03 val_mae=329.23 | 0.2s
+epoch  29/60 | train_loss(z)=0.3927 | val_mse=191145.03 val_mae=346.08 | 0.2s
+epoch  30/60 | train_loss(z)=0.3891 | val_mse=177104.08 val_mae=333.97 | 0.2s
+epoch  31/60 | train_loss(z)=0.3827 | val_mse=182442.20 val_mae=335.43 | 0.2s
+epoch  32/60 | train_loss(z)=0.3833 | val_mse=182305.53 val_mae=336.97 | 0.2s
+epoch  33/60 | train_loss(z)=0.3793 | val_mse=171225.44 val_mae=324.35 | 0.2s
+epoch  34/60 | train_loss(z)=0.3808 | val_mse=183285.77 val_mae=337.37 | 0.2s
+epoch  35/60 | train_loss(z)=0.3780 | val_mse=185176.41 val_mae=340.77 | 0.2s
+epoch  36/60 | train_loss(z)=0.3696 | val_mse=192219.70 val_mae=347.67 | 0.2s
+epoch  37/60 | train_loss(z)=0.3735 | val_mse=198933.27 val_mae=353.15 | 0.2s
+epoch  38/60 | train_loss(z)=0.3676 | val_mse=194383.64 val_mae=349.97 | 0.2s
+epoch  39/60 | train_loss(z)=0.3684 | val_mse=186997.00 val_mae=343.29 | 0.2s
+epoch  40/60 | train_loss(z)=0.3657 | val_mse=185103.20 val_mae=339.93 | 0.2s
+epoch  41/60 | train_loss(z)=0.3651 | val_mse=185321.44 val_mae=341.06 | 0.2s
+epoch  42/60 | train_loss(z)=0.3664 | val_mse=185755.17 val_mae=339.75 | 0.2s
+epoch  43/60 | train_loss(z)=0.3626 | val_mse=190827.42 val_mae=346.00 | 0.2s
+epoch  44/60 | train_loss(z)=0.3631 | val_mse=192393.11 val_mae=346.54 | 0.2s
+epoch  45/60 | train_loss(z)=0.3611 | val_mse=197431.00 val_mae=352.45 | 0.2s
+epoch  46/60 | train_loss(z)=0.3603 | val_mse=196157.08 val_mae=352.28 | 0.2s
+epoch  47/60 | train_loss(z)=0.3600 | val_mse=193531.11 val_mae=349.04 | 0.2s
+epoch  48/60 | train_loss(z)=0.3589 | val_mse=193957.62 val_mae=349.42 | 0.2s
+epoch  49/60 | train_loss(z)=0.3581 | val_mse=199144.53 val_mae=354.54 | 0.2s
+epoch  50/60 | train_loss(z)=0.3575 | val_mse=201288.84 val_mae=355.07 | 0.2s
+epoch  51/60 | train_loss(z)=0.3568 | val_mse=201752.67 val_mae=356.55 | 0.2s
+epoch  52/60 | train_loss(z)=0.3574 | val_mse=200600.55 val_mae=354.93 | 0.2s
+epoch  53/60 | train_loss(z)=0.3564 | val_mse=200085.23 val_mae=355.57 | 0.2s
+epoch  54/60 | train_loss(z)=0.3566 | val_mse=200788.20 val_mae=356.42 | 0.2s
+epoch  55/60 | train_loss(z)=0.3561 | val_mse=199264.97 val_mae=353.96 | 0.2s
+epoch  56/60 | train_loss(z)=0.3551 | val_mse=201811.88 val_mae=356.83 | 0.2s
+epoch  57/60 | train_loss(z)=0.3550 | val_mse=200499.86 val_mae=356.03 | 0.2s
+epoch  58/60 | train_loss(z)=0.3549 | val_mse=200872.83 val_mae=356.42 | 0.2s
+epoch  59/60 | train_loss(z)=0.3544 | val_mse=200052.09 val_mae=355.06 | 0.2s
+epoch  60/60 | train_loss(z)=0.3545 | val_mse=201603.53 val_mae=356.55 | 0.2s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=2 | val_mse=150256.16 val_mae=304.62 | test_mse=145618.28 test_mae=277.16
+
+>>> 进度 7/30, 累计 1.1 分钟
+
+=== transformer | t_out=90 | seed=43 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,155,073
+epoch   1/60 | train_loss(z)=0.6995 | val_mse=167020.50 val_mae=314.08 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5657 | val_mse=168649.30 val_mae=318.10 | 0.2s
+epoch   3/60 | train_loss(z)=0.5360 | val_mse=156830.56 val_mae=312.95 | 0.2s *
+epoch   4/60 | train_loss(z)=0.5192 | val_mse=155727.02 val_mae=313.13 | 0.2s *
+epoch   5/60 | train_loss(z)=0.5106 | val_mse=154839.19 val_mae=312.65 | 0.2s *
+epoch   6/60 | train_loss(z)=0.5021 | val_mse=155837.64 val_mae=311.53 | 0.2s
+epoch   7/60 | train_loss(z)=0.4912 | val_mse=154890.64 val_mae=311.11 | 0.2s
+epoch   8/60 | train_loss(z)=0.4911 | val_mse=160084.30 val_mae=319.64 | 0.2s
+epoch   9/60 | train_loss(z)=0.4831 | val_mse=170953.39 val_mae=326.97 | 0.2s
+epoch  10/60 | train_loss(z)=0.4715 | val_mse=161227.19 val_mae=318.39 | 0.2s
+epoch  11/60 | train_loss(z)=0.4636 | val_mse=164604.30 val_mae=316.80 | 0.2s
+epoch  12/60 | train_loss(z)=0.4601 | val_mse=162359.03 val_mae=313.99 | 0.2s
+epoch  13/60 | train_loss(z)=0.4570 | val_mse=151073.33 val_mae=302.77 | 0.2s *
+epoch  14/60 | train_loss(z)=0.4564 | val_mse=169995.72 val_mae=324.54 | 0.2s
+epoch  15/60 | train_loss(z)=0.4414 | val_mse=157469.95 val_mae=312.88 | 0.2s
+epoch  16/60 | train_loss(z)=0.4376 | val_mse=156724.42 val_mae=315.60 | 0.2s
+epoch  17/60 | train_loss(z)=0.4255 | val_mse=180873.58 val_mae=333.76 | 0.2s
+epoch  18/60 | train_loss(z)=0.4230 | val_mse=175139.44 val_mae=336.56 | 0.2s
+epoch  19/60 | train_loss(z)=0.4117 | val_mse=163312.50 val_mae=322.21 | 0.2s
+epoch  20/60 | train_loss(z)=0.4099 | val_mse=174424.20 val_mae=332.24 | 0.2s
+epoch  21/60 | train_loss(z)=0.4053 | val_mse=165274.16 val_mae=320.55 | 0.2s
+epoch  22/60 | train_loss(z)=0.3989 | val_mse=168980.47 val_mae=329.26 | 0.2s
+epoch  23/60 | train_loss(z)=0.3974 | val_mse=162373.80 val_mae=317.98 | 0.2s
+epoch  24/60 | train_loss(z)=0.3914 | val_mse=162741.77 val_mae=318.31 | 0.2s
+epoch  25/60 | train_loss(z)=0.3910 | val_mse=167713.23 val_mae=324.35 | 0.2s
+epoch  26/60 | train_loss(z)=0.3894 | val_mse=179297.83 val_mae=337.92 | 0.2s
+epoch  27/60 | train_loss(z)=0.3880 | val_mse=171726.30 val_mae=330.62 | 0.2s
+epoch  28/60 | train_loss(z)=0.3808 | val_mse=174057.19 val_mae=332.40 | 0.2s
+epoch  29/60 | train_loss(z)=0.3758 | val_mse=174722.19 val_mae=333.00 | 0.2s
+epoch  30/60 | train_loss(z)=0.3718 | val_mse=178967.80 val_mae=336.41 | 0.2s
+epoch  31/60 | train_loss(z)=0.3727 | val_mse=191249.83 val_mae=348.41 | 0.2s
+epoch  32/60 | train_loss(z)=0.3700 | val_mse=184004.05 val_mae=343.63 | 0.2s
+epoch  33/60 | train_loss(z)=0.3693 | val_mse=168005.80 val_mae=323.20 | 0.2s
+epoch  34/60 | train_loss(z)=0.3679 | val_mse=180866.08 val_mae=337.19 | 0.2s
+epoch  35/60 | train_loss(z)=0.3647 | val_mse=187112.30 val_mae=343.16 | 0.2s
+epoch  36/60 | train_loss(z)=0.3630 | val_mse=191949.75 val_mae=348.74 | 0.2s
+epoch  37/60 | train_loss(z)=0.3640 | val_mse=207414.42 val_mae=364.00 | 0.2s
+epoch  38/60 | train_loss(z)=0.3606 | val_mse=189068.77 val_mae=346.77 | 0.2s
+epoch  39/60 | train_loss(z)=0.3600 | val_mse=182957.75 val_mae=339.87 | 0.2s
+epoch  40/60 | train_loss(z)=0.3595 | val_mse=187107.44 val_mae=343.54 | 0.2s
+epoch  41/60 | train_loss(z)=0.3584 | val_mse=186816.22 val_mae=343.55 | 0.2s
+epoch  42/60 | train_loss(z)=0.3567 | val_mse=201226.11 val_mae=356.66 | 0.2s
+epoch  43/60 | train_loss(z)=0.3539 | val_mse=197342.17 val_mae=353.25 | 0.2s
+epoch  44/60 | train_loss(z)=0.3560 | val_mse=190045.16 val_mae=346.89 | 0.2s
+epoch  45/60 | train_loss(z)=0.3543 | val_mse=196417.72 val_mae=351.94 | 0.2s
+epoch  46/60 | train_loss(z)=0.3523 | val_mse=191620.30 val_mae=348.30 | 0.2s
+epoch  47/60 | train_loss(z)=0.3517 | val_mse=202251.80 val_mae=358.03 | 0.2s
+epoch  48/60 | train_loss(z)=0.3500 | val_mse=208579.39 val_mae=363.34 | 0.2s
+epoch  49/60 | train_loss(z)=0.3492 | val_mse=211052.56 val_mae=365.01 | 0.2s
+epoch  50/60 | train_loss(z)=0.3482 | val_mse=214538.81 val_mae=368.91 | 0.2s
+epoch  51/60 | train_loss(z)=0.3476 | val_mse=211693.81 val_mae=366.06 | 0.2s
+epoch  52/60 | train_loss(z)=0.3463 | val_mse=206400.98 val_mae=360.86 | 0.2s
+epoch  53/60 | train_loss(z)=0.3452 | val_mse=208097.14 val_mae=363.23 | 0.2s
+epoch  54/60 | train_loss(z)=0.3465 | val_mse=210686.28 val_mae=364.69 | 0.2s
+epoch  55/60 | train_loss(z)=0.3449 | val_mse=211808.94 val_mae=365.29 | 0.2s
+epoch  56/60 | train_loss(z)=0.3451 | val_mse=220530.86 val_mae=373.11 | 0.2s
+epoch  57/60 | train_loss(z)=0.3456 | val_mse=222313.22 val_mae=374.72 | 0.2s
+epoch  58/60 | train_loss(z)=0.3447 | val_mse=217353.81 val_mae=370.46 | 0.2s
+epoch  59/60 | train_loss(z)=0.3441 | val_mse=216160.16 val_mae=369.23 | 0.2s
+epoch  60/60 | train_loss(z)=0.3437 | val_mse=219190.47 val_mae=371.81 | 0.2s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=13 | val_mse=151073.33 val_mae=302.77 | test_mse=158735.89 test_mae=300.33
+
+>>> 进度 8/30, 累计 1.3 分钟
+
+=== transformer | t_out=90 | seed=44 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,155,073
+epoch   1/60 | train_loss(z)=0.6911 | val_mse=157789.36 val_mae=313.03 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5584 | val_mse=170232.48 val_mae=340.36 | 0.2s
+epoch   3/60 | train_loss(z)=0.5326 | val_mse=162621.67 val_mae=323.43 | 0.2s
+epoch   4/60 | train_loss(z)=0.5202 | val_mse=173084.94 val_mae=332.15 | 0.2s
+epoch   5/60 | train_loss(z)=0.5134 | val_mse=160907.98 val_mae=320.70 | 0.2s
+epoch   6/60 | train_loss(z)=0.5044 | val_mse=171456.00 val_mae=332.69 | 0.2s
+epoch   7/60 | train_loss(z)=0.4960 | val_mse=153684.66 val_mae=313.74 | 0.2s *
+epoch   8/60 | train_loss(z)=0.4849 | val_mse=152374.31 val_mae=310.72 | 0.2s *
+epoch   9/60 | train_loss(z)=0.4836 | val_mse=152991.36 val_mae=311.96 | 0.2s
+epoch  10/60 | train_loss(z)=0.4892 | val_mse=148091.17 val_mae=299.04 | 0.2s *
+epoch  11/60 | train_loss(z)=0.4820 | val_mse=157852.12 val_mae=309.49 | 0.2s
+epoch  12/60 | train_loss(z)=0.4667 | val_mse=156074.59 val_mae=311.91 | 0.2s
+epoch  13/60 | train_loss(z)=0.4608 | val_mse=149291.62 val_mae=307.34 | 0.2s
+epoch  14/60 | train_loss(z)=0.4537 | val_mse=150695.36 val_mae=306.31 | 0.2s
+epoch  15/60 | train_loss(z)=0.4495 | val_mse=154078.00 val_mae=304.32 | 0.2s
+epoch  16/60 | train_loss(z)=0.4403 | val_mse=154358.94 val_mae=307.89 | 0.2s
+epoch  17/60 | train_loss(z)=0.4353 | val_mse=152252.20 val_mae=306.53 | 0.2s
+epoch  18/60 | train_loss(z)=0.4373 | val_mse=155626.25 val_mae=309.27 | 0.2s
+epoch  19/60 | train_loss(z)=0.4224 | val_mse=181096.92 val_mae=340.77 | 0.2s
+epoch  20/60 | train_loss(z)=0.4205 | val_mse=177635.67 val_mae=322.30 | 0.2s
+epoch  21/60 | train_loss(z)=0.4107 | val_mse=173376.25 val_mae=330.63 | 0.2s
+epoch  22/60 | train_loss(z)=0.4068 | val_mse=169370.45 val_mae=324.45 | 0.2s
+epoch  23/60 | train_loss(z)=0.4014 | val_mse=170926.83 val_mae=326.45 | 0.2s
+epoch  24/60 | train_loss(z)=0.3986 | val_mse=188155.44 val_mae=345.67 | 0.2s
+epoch  25/60 | train_loss(z)=0.3906 | val_mse=160834.45 val_mae=314.01 | 0.2s
+epoch  26/60 | train_loss(z)=0.3902 | val_mse=163718.38 val_mae=318.05 | 0.2s
+epoch  27/60 | train_loss(z)=0.3865 | val_mse=163945.09 val_mae=322.39 | 0.2s
+epoch  28/60 | train_loss(z)=0.3837 | val_mse=162254.64 val_mae=315.50 | 0.2s
+epoch  29/60 | train_loss(z)=0.3746 | val_mse=185047.42 val_mae=339.39 | 0.2s
+epoch  30/60 | train_loss(z)=0.3742 | val_mse=175064.11 val_mae=330.44 | 0.2s
+epoch  31/60 | train_loss(z)=0.3741 | val_mse=183033.78 val_mae=336.98 | 0.2s
+epoch  32/60 | train_loss(z)=0.3707 | val_mse=185065.95 val_mae=344.58 | 0.2s
+epoch  33/60 | train_loss(z)=0.3699 | val_mse=183197.62 val_mae=336.65 | 0.2s
+epoch  34/60 | train_loss(z)=0.3659 | val_mse=183095.33 val_mae=338.77 | 0.2s
+epoch  35/60 | train_loss(z)=0.3643 | val_mse=188032.89 val_mae=344.19 | 0.2s
+epoch  36/60 | train_loss(z)=0.3650 | val_mse=184738.67 val_mae=340.92 | 0.2s
+epoch  37/60 | train_loss(z)=0.3629 | val_mse=182770.16 val_mae=340.72 | 0.2s
+epoch  38/60 | train_loss(z)=0.3602 | val_mse=172937.20 val_mae=329.43 | 0.2s
+epoch  39/60 | train_loss(z)=0.3577 | val_mse=176781.61 val_mae=335.25 | 0.2s
+epoch  40/60 | train_loss(z)=0.3557 | val_mse=188432.53 val_mae=346.20 | 0.2s
+epoch  41/60 | train_loss(z)=0.3553 | val_mse=188215.94 val_mae=345.29 | 0.2s
+epoch  42/60 | train_loss(z)=0.3561 | val_mse=183323.42 val_mae=341.59 | 0.2s
+epoch  43/60 | train_loss(z)=0.3556 | val_mse=184750.92 val_mae=338.25 | 0.2s
+epoch  44/60 | train_loss(z)=0.3538 | val_mse=199907.59 val_mae=355.67 | 0.2s
+epoch  45/60 | train_loss(z)=0.3506 | val_mse=192522.77 val_mae=348.59 | 0.2s
+epoch  46/60 | train_loss(z)=0.3528 | val_mse=196791.06 val_mae=351.17 | 0.2s
+epoch  47/60 | train_loss(z)=0.3499 | val_mse=201296.69 val_mae=354.68 | 0.2s
+epoch  48/60 | train_loss(z)=0.3482 | val_mse=196337.03 val_mae=351.52 | 0.2s
+epoch  49/60 | train_loss(z)=0.3487 | val_mse=200883.34 val_mae=354.75 | 0.2s
+epoch  50/60 | train_loss(z)=0.3473 | val_mse=207809.06 val_mae=363.00 | 0.2s
+epoch  51/60 | train_loss(z)=0.3469 | val_mse=207446.97 val_mae=361.87 | 0.2s
+epoch  52/60 | train_loss(z)=0.3459 | val_mse=211976.88 val_mae=366.62 | 0.2s
+epoch  53/60 | train_loss(z)=0.3457 | val_mse=208457.69 val_mae=363.38 | 0.2s
+epoch  54/60 | train_loss(z)=0.3457 | val_mse=211077.33 val_mae=364.50 | 0.2s
+epoch  55/60 | train_loss(z)=0.3457 | val_mse=209868.56 val_mae=364.86 | 0.2s
+epoch  56/60 | train_loss(z)=0.3456 | val_mse=209482.11 val_mae=363.53 | 0.2s
+epoch  57/60 | train_loss(z)=0.3442 | val_mse=212296.34 val_mae=366.16 | 0.2s
+epoch  58/60 | train_loss(z)=0.3443 | val_mse=212153.50 val_mae=366.17 | 0.2s
+epoch  59/60 | train_loss(z)=0.3443 | val_mse=209858.66 val_mae=364.04 | 0.2s
+epoch  60/60 | train_loss(z)=0.3445 | val_mse=211609.48 val_mae=364.96 | 0.2s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=10 | val_mse=148091.17 val_mae=299.04 | test_mse=138760.16 test_mae=280.17
+
+>>> 进度 9/30, 累计 1.5 分钟
+
+=== transformer | t_out=90 | seed=45 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,155,073
+epoch   1/60 | train_loss(z)=0.6457 | val_mse=146667.17 val_mae=306.94 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5445 | val_mse=157598.17 val_mae=318.40 | 0.2s
+epoch   3/60 | train_loss(z)=0.5298 | val_mse=154028.67 val_mae=295.22 | 0.2s
+epoch   4/60 | train_loss(z)=0.5277 | val_mse=164084.52 val_mae=321.68 | 0.2s
+epoch   5/60 | train_loss(z)=0.5079 | val_mse=174998.70 val_mae=338.14 | 0.2s
+epoch   6/60 | train_loss(z)=0.5138 | val_mse=175358.97 val_mae=339.95 | 0.2s
+epoch   7/60 | train_loss(z)=0.5007 | val_mse=170605.73 val_mae=327.27 | 0.2s
+epoch   8/60 | train_loss(z)=0.4949 | val_mse=176493.27 val_mae=337.47 | 0.2s
+epoch   9/60 | train_loss(z)=0.4935 | val_mse=176480.27 val_mae=333.68 | 0.2s
+epoch  10/60 | train_loss(z)=0.4844 | val_mse=169961.83 val_mae=327.22 | 0.2s
+epoch  11/60 | train_loss(z)=0.4744 | val_mse=170598.52 val_mae=330.17 | 0.2s
+epoch  12/60 | train_loss(z)=0.4660 | val_mse=173581.03 val_mae=332.12 | 0.2s
+epoch  13/60 | train_loss(z)=0.4647 | val_mse=176020.30 val_mae=332.54 | 0.2s
+epoch  14/60 | train_loss(z)=0.4530 | val_mse=184655.92 val_mae=338.18 | 0.2s
+epoch  15/60 | train_loss(z)=0.4548 | val_mse=176277.70 val_mae=336.85 | 0.2s
+epoch  16/60 | train_loss(z)=0.4397 | val_mse=175767.27 val_mae=330.05 | 0.2s
+epoch  17/60 | train_loss(z)=0.4382 | val_mse=199048.98 val_mae=356.36 | 0.2s
+epoch  18/60 | train_loss(z)=0.4375 | val_mse=185236.83 val_mae=338.53 | 0.2s
+epoch  19/60 | train_loss(z)=0.4199 | val_mse=178384.03 val_mae=335.19 | 0.2s
+epoch  20/60 | train_loss(z)=0.4139 | val_mse=176396.03 val_mae=331.75 | 0.2s
+epoch  21/60 | train_loss(z)=0.4146 | val_mse=192143.84 val_mae=346.80 | 0.2s
+epoch  22/60 | train_loss(z)=0.4070 | val_mse=196000.88 val_mae=354.51 | 0.2s
+epoch  23/60 | train_loss(z)=0.4006 | val_mse=169150.75 val_mae=323.28 | 0.2s
+epoch  24/60 | train_loss(z)=0.4005 | val_mse=178575.55 val_mae=339.16 | 0.2s
+epoch  25/60 | train_loss(z)=0.3952 | val_mse=190930.62 val_mae=346.90 | 0.2s
+epoch  26/60 | train_loss(z)=0.3906 | val_mse=200786.77 val_mae=352.58 | 0.2s
+epoch  27/60 | train_loss(z)=0.3840 | val_mse=204002.92 val_mae=357.92 | 0.2s
+epoch  28/60 | train_loss(z)=0.3837 | val_mse=185816.52 val_mae=343.61 | 0.2s
+epoch  29/60 | train_loss(z)=0.3785 | val_mse=191778.44 val_mae=344.83 | 0.2s
+epoch  30/60 | train_loss(z)=0.3791 | val_mse=172872.83 val_mae=331.11 | 0.2s
+epoch  31/60 | train_loss(z)=0.3780 | val_mse=175140.11 val_mae=332.76 | 0.2s
+epoch  32/60 | train_loss(z)=0.3756 | val_mse=196977.58 val_mae=352.26 | 0.2s
+epoch  33/60 | train_loss(z)=0.3764 | val_mse=195324.30 val_mae=349.62 | 0.2s
+epoch  34/60 | train_loss(z)=0.3719 | val_mse=184323.62 val_mae=338.75 | 0.2s
+epoch  35/60 | train_loss(z)=0.3677 | val_mse=183153.86 val_mae=341.38 | 0.2s
+epoch  36/60 | train_loss(z)=0.3694 | val_mse=184742.70 val_mae=343.49 | 0.2s
+epoch  37/60 | train_loss(z)=0.3700 | val_mse=175818.09 val_mae=333.12 | 0.2s
+epoch  38/60 | train_loss(z)=0.3667 | val_mse=181553.86 val_mae=339.46 | 0.2s
+epoch  39/60 | train_loss(z)=0.3634 | val_mse=180065.20 val_mae=337.43 | 0.2s
+epoch  40/60 | train_loss(z)=0.3613 | val_mse=176728.81 val_mae=335.25 | 0.2s
+epoch  41/60 | train_loss(z)=0.3602 | val_mse=183457.27 val_mae=341.56 | 0.2s
+epoch  42/60 | train_loss(z)=0.3596 | val_mse=184053.72 val_mae=342.46 | 0.2s
+epoch  43/60 | train_loss(z)=0.3587 | val_mse=188355.25 val_mae=346.94 | 0.2s
+epoch  44/60 | train_loss(z)=0.3585 | val_mse=185562.83 val_mae=343.16 | 0.2s
+epoch  45/60 | train_loss(z)=0.3572 | val_mse=188989.73 val_mae=345.53 | 0.2s
+epoch  46/60 | train_loss(z)=0.3554 | val_mse=186993.92 val_mae=345.71 | 0.2s
+epoch  47/60 | train_loss(z)=0.3545 | val_mse=180367.84 val_mae=339.23 | 0.2s
+epoch  48/60 | train_loss(z)=0.3540 | val_mse=182119.64 val_mae=340.14 | 0.2s
+epoch  49/60 | train_loss(z)=0.3537 | val_mse=185243.02 val_mae=342.24 | 0.2s
+epoch  50/60 | train_loss(z)=0.3536 | val_mse=184998.17 val_mae=342.53 | 0.2s
+epoch  51/60 | train_loss(z)=0.3525 | val_mse=187318.19 val_mae=344.50 | 0.2s
+epoch  52/60 | train_loss(z)=0.3516 | val_mse=190323.02 val_mae=347.79 | 0.2s
+epoch  53/60 | train_loss(z)=0.3511 | val_mse=189378.95 val_mae=346.93 | 0.2s
+epoch  54/60 | train_loss(z)=0.3516 | val_mse=190891.61 val_mae=347.87 | 0.2s
+epoch  55/60 | train_loss(z)=0.3517 | val_mse=189846.64 val_mae=346.96 | 0.2s
+epoch  56/60 | train_loss(z)=0.3501 | val_mse=190089.77 val_mae=347.50 | 0.2s
+epoch  57/60 | train_loss(z)=0.3491 | val_mse=189486.05 val_mae=346.69 | 0.2s
+epoch  58/60 | train_loss(z)=0.3500 | val_mse=188606.23 val_mae=346.33 | 0.2s
+epoch  59/60 | train_loss(z)=0.3495 | val_mse=188882.73 val_mae=346.13 | 0.2s
+epoch  60/60 | train_loss(z)=0.3503 | val_mse=189059.38 val_mae=346.39 | 0.2s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=1 | val_mse=146667.17 val_mae=306.94 | test_mse=125727.64 test_mae=264.81
+
+>>> 进度 10/30, 累计 1.8 分钟
+
+=== transformer | t_out=90 | seed=46 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,155,073
+epoch   1/60 | train_loss(z)=0.6768 | val_mse=152815.34 val_mae=315.22 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5597 | val_mse=149166.56 val_mae=310.39 | 0.2s *
+epoch   3/60 | train_loss(z)=0.5420 | val_mse=159170.47 val_mae=319.29 | 0.2s
+epoch   4/60 | train_loss(z)=0.5161 | val_mse=170312.36 val_mae=331.06 | 0.2s
+epoch   5/60 | train_loss(z)=0.5075 | val_mse=175393.39 val_mae=342.23 | 0.2s
+epoch   6/60 | train_loss(z)=0.5033 | val_mse=179000.72 val_mae=339.64 | 0.2s
+epoch   7/60 | train_loss(z)=0.4953 | val_mse=177027.59 val_mae=336.16 | 0.2s
+epoch   8/60 | train_loss(z)=0.4870 | val_mse=167456.56 val_mae=327.64 | 0.2s
+epoch   9/60 | train_loss(z)=0.4835 | val_mse=175851.30 val_mae=335.16 | 0.2s
+epoch  10/60 | train_loss(z)=0.4806 | val_mse=144315.89 val_mae=296.16 | 0.2s *
+epoch  11/60 | train_loss(z)=0.4720 | val_mse=182066.33 val_mae=342.84 | 0.2s
+epoch  12/60 | train_loss(z)=0.4811 | val_mse=168346.58 val_mae=328.73 | 0.2s
+epoch  13/60 | train_loss(z)=0.4658 | val_mse=181449.53 val_mae=340.63 | 0.2s
+epoch  14/60 | train_loss(z)=0.4586 | val_mse=170146.23 val_mae=327.18 | 0.2s
+epoch  15/60 | train_loss(z)=0.4509 | val_mse=208140.91 val_mae=367.67 | 0.2s
+epoch  16/60 | train_loss(z)=0.4441 | val_mse=187496.77 val_mae=345.94 | 0.2s
+epoch  17/60 | train_loss(z)=0.4497 | val_mse=167289.27 val_mae=325.35 | 0.2s
+epoch  18/60 | train_loss(z)=0.4301 | val_mse=201281.98 val_mae=358.36 | 0.2s
+epoch  19/60 | train_loss(z)=0.4198 | val_mse=216748.39 val_mae=380.49 | 0.2s
+epoch  20/60 | train_loss(z)=0.4187 | val_mse=219679.66 val_mae=380.52 | 0.2s
+epoch  21/60 | train_loss(z)=0.4162 | val_mse=205073.73 val_mae=369.29 | 0.2s
+epoch  22/60 | train_loss(z)=0.4099 | val_mse=198626.45 val_mae=357.52 | 0.2s
+epoch  23/60 | train_loss(z)=0.4065 | val_mse=195368.59 val_mae=355.54 | 0.2s
+epoch  24/60 | train_loss(z)=0.4030 | val_mse=201486.22 val_mae=363.09 | 0.2s
+epoch  25/60 | train_loss(z)=0.3961 | val_mse=217808.30 val_mae=377.35 | 0.2s
+epoch  26/60 | train_loss(z)=0.3941 | val_mse=204120.53 val_mae=364.04 | 0.2s
+epoch  27/60 | train_loss(z)=0.3930 | val_mse=209317.61 val_mae=371.29 | 0.2s
+epoch  28/60 | train_loss(z)=0.3899 | val_mse=231111.67 val_mae=392.15 | 0.2s
+epoch  29/60 | train_loss(z)=0.3848 | val_mse=219730.94 val_mae=379.69 | 0.2s
+epoch  30/60 | train_loss(z)=0.3836 | val_mse=222578.86 val_mae=381.01 | 0.2s
+epoch  31/60 | train_loss(z)=0.3850 | val_mse=228595.03 val_mae=388.55 | 0.2s
+epoch  32/60 | train_loss(z)=0.3798 | val_mse=228951.11 val_mae=387.70 | 0.2s
+epoch  33/60 | train_loss(z)=0.3798 | val_mse=242729.62 val_mae=398.90 | 0.2s
+epoch  34/60 | train_loss(z)=0.3776 | val_mse=233546.38 val_mae=391.40 | 0.2s
+epoch  35/60 | train_loss(z)=0.3730 | val_mse=249519.36 val_mae=407.43 | 0.2s
+epoch  36/60 | train_loss(z)=0.3730 | val_mse=243084.69 val_mae=403.92 | 0.2s
+epoch  37/60 | train_loss(z)=0.3722 | val_mse=249757.08 val_mae=407.70 | 0.2s
+epoch  38/60 | train_loss(z)=0.3725 | val_mse=252743.58 val_mae=409.54 | 0.2s
+epoch  39/60 | train_loss(z)=0.3702 | val_mse=231367.52 val_mae=391.09 | 0.2s
+epoch  40/60 | train_loss(z)=0.3678 | val_mse=226725.55 val_mae=387.86 | 0.2s
+epoch  41/60 | train_loss(z)=0.3680 | val_mse=267060.31 val_mae=421.79 | 0.2s
+epoch  42/60 | train_loss(z)=0.3646 | val_mse=250816.09 val_mae=405.82 | 0.2s
+epoch  43/60 | train_loss(z)=0.3639 | val_mse=253123.53 val_mae=408.79 | 0.2s
+epoch  44/60 | train_loss(z)=0.3630 | val_mse=270867.44 val_mae=422.26 | 0.2s
+epoch  45/60 | train_loss(z)=0.3627 | val_mse=262418.94 val_mae=414.71 | 0.2s
+epoch  46/60 | train_loss(z)=0.3614 | val_mse=280284.91 val_mae=428.28 | 0.2s
+epoch  47/60 | train_loss(z)=0.3608 | val_mse=269976.00 val_mae=420.18 | 0.2s
+epoch  48/60 | train_loss(z)=0.3598 | val_mse=277013.56 val_mae=426.45 | 0.2s
+epoch  49/60 | train_loss(z)=0.3583 | val_mse=281937.84 val_mae=431.11 | 0.2s
+epoch  50/60 | train_loss(z)=0.3578 | val_mse=285738.56 val_mae=432.08 | 0.2s
+epoch  51/60 | train_loss(z)=0.3575 | val_mse=292442.44 val_mae=438.02 | 0.2s
+epoch  52/60 | train_loss(z)=0.3568 | val_mse=283303.88 val_mae=429.92 | 0.2s
+epoch  53/60 | train_loss(z)=0.3567 | val_mse=290912.91 val_mae=435.69 | 0.2s
+epoch  54/60 | train_loss(z)=0.3553 | val_mse=294301.66 val_mae=438.82 | 0.2s
+epoch  55/60 | train_loss(z)=0.3557 | val_mse=293235.31 val_mae=437.99 | 0.2s
+epoch  56/60 | train_loss(z)=0.3555 | val_mse=295744.59 val_mae=439.53 | 0.2s
+epoch  57/60 | train_loss(z)=0.3548 | val_mse=294043.12 val_mae=438.44 | 0.2s
+epoch  58/60 | train_loss(z)=0.3550 | val_mse=294162.28 val_mae=438.67 | 0.2s
+epoch  59/60 | train_loss(z)=0.3536 | val_mse=294845.00 val_mae=438.91 | 0.2s
+epoch  60/60 | train_loss(z)=0.3539 | val_mse=293750.38 val_mae=438.25 | 0.2s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=10 | val_mse=144315.89 val_mae=296.16 | test_mse=139517.14 test_mae=281.22
+
+>>> 进度 11/30, 累计 2.0 分钟
+
+=== cnn_transformer | t_out=90 | seed=42 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,199,873
+epoch   1/60 | train_loss(z)=0.7939 | val_mse=157067.56 val_mae=316.30 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6005 | val_mse=155885.62 val_mae=308.95 | 0.3s *
+epoch   3/60 | train_loss(z)=0.5468 | val_mse=172108.91 val_mae=337.05 | 0.3s
+epoch   4/60 | train_loss(z)=0.5373 | val_mse=162008.53 val_mae=316.05 | 0.3s
+epoch   5/60 | train_loss(z)=0.5165 | val_mse=156842.30 val_mae=317.98 | 0.3s
+epoch   6/60 | train_loss(z)=0.5084 | val_mse=149263.16 val_mae=305.45 | 0.2s *
+epoch   7/60 | train_loss(z)=0.4995 | val_mse=158196.02 val_mae=320.03 | 0.3s
+epoch   8/60 | train_loss(z)=0.4875 | val_mse=187517.67 val_mae=351.20 | 0.3s
+epoch   9/60 | train_loss(z)=0.4840 | val_mse=174021.72 val_mae=336.53 | 0.3s
+epoch  10/60 | train_loss(z)=0.4757 | val_mse=169960.08 val_mae=327.26 | 0.2s
+epoch  11/60 | train_loss(z)=0.4758 | val_mse=183750.75 val_mae=353.67 | 0.2s
+epoch  12/60 | train_loss(z)=0.4642 | val_mse=157419.45 val_mae=314.51 | 0.3s
+epoch  13/60 | train_loss(z)=0.4436 | val_mse=159923.31 val_mae=316.24 | 0.3s
+epoch  14/60 | train_loss(z)=0.4405 | val_mse=170192.92 val_mae=332.42 | 0.2s
+epoch  15/60 | train_loss(z)=0.4344 | val_mse=153487.91 val_mae=311.21 | 0.3s
+epoch  16/60 | train_loss(z)=0.4364 | val_mse=160820.98 val_mae=317.75 | 0.2s
+epoch  17/60 | train_loss(z)=0.4168 | val_mse=157535.28 val_mae=313.29 | 0.3s
+epoch  18/60 | train_loss(z)=0.4167 | val_mse=153141.67 val_mae=311.40 | 0.3s
+epoch  19/60 | train_loss(z)=0.4079 | val_mse=148534.22 val_mae=307.61 | 0.3s *
+epoch  20/60 | train_loss(z)=0.4095 | val_mse=150998.44 val_mae=312.38 | 0.3s
+epoch  21/60 | train_loss(z)=0.4019 | val_mse=149511.20 val_mae=310.81 | 0.3s
+epoch  22/60 | train_loss(z)=0.4011 | val_mse=146576.45 val_mae=306.56 | 0.2s *
+epoch  23/60 | train_loss(z)=0.3908 | val_mse=148001.77 val_mae=308.01 | 0.3s
+epoch  24/60 | train_loss(z)=0.3833 | val_mse=146584.05 val_mae=309.41 | 0.3s
+epoch  25/60 | train_loss(z)=0.3821 | val_mse=146486.86 val_mae=307.34 | 0.3s *
+epoch  26/60 | train_loss(z)=0.3771 | val_mse=150960.73 val_mae=315.46 | 0.2s
+epoch  27/60 | train_loss(z)=0.3737 | val_mse=146639.58 val_mae=308.32 | 0.3s
+epoch  28/60 | train_loss(z)=0.3741 | val_mse=153463.69 val_mae=317.44 | 0.3s
+epoch  29/60 | train_loss(z)=0.3678 | val_mse=151180.11 val_mae=315.05 | 0.3s
+epoch  30/60 | train_loss(z)=0.3661 | val_mse=153030.80 val_mae=316.92 | 0.3s
+epoch  31/60 | train_loss(z)=0.3613 | val_mse=152816.53 val_mae=315.60 | 0.3s
+epoch  32/60 | train_loss(z)=0.3599 | val_mse=158816.59 val_mae=322.57 | 0.3s
+epoch  33/60 | train_loss(z)=0.3571 | val_mse=164281.19 val_mae=328.24 | 0.3s
+epoch  34/60 | train_loss(z)=0.3562 | val_mse=167530.12 val_mae=332.26 | 0.3s
+epoch  35/60 | train_loss(z)=0.3523 | val_mse=164474.72 val_mae=327.63 | 0.3s
+epoch  36/60 | train_loss(z)=0.3511 | val_mse=182603.83 val_mae=341.65 | 0.3s
+epoch  37/60 | train_loss(z)=0.3485 | val_mse=173662.12 val_mae=334.05 | 0.2s
+epoch  38/60 | train_loss(z)=0.3466 | val_mse=191047.22 val_mae=348.38 | 0.2s
+epoch  39/60 | train_loss(z)=0.3445 | val_mse=197521.86 val_mae=353.55 | 0.3s
+epoch  40/60 | train_loss(z)=0.3479 | val_mse=187019.08 val_mae=344.27 | 0.2s
+epoch  41/60 | train_loss(z)=0.3402 | val_mse=220725.28 val_mae=369.22 | 0.3s
+epoch  42/60 | train_loss(z)=0.3382 | val_mse=196594.88 val_mae=351.44 | 0.3s
+epoch  43/60 | train_loss(z)=0.3372 | val_mse=185181.61 val_mae=342.88 | 0.2s
+epoch  44/60 | train_loss(z)=0.3352 | val_mse=205707.19 val_mae=359.74 | 0.3s
+epoch  45/60 | train_loss(z)=0.3332 | val_mse=217910.52 val_mae=366.03 | 0.2s
+epoch  46/60 | train_loss(z)=0.3322 | val_mse=212113.73 val_mae=361.26 | 0.3s
+epoch  47/60 | train_loss(z)=0.3306 | val_mse=195639.66 val_mae=350.12 | 0.3s
+epoch  48/60 | train_loss(z)=0.3294 | val_mse=204520.05 val_mae=357.49 | 0.3s
+epoch  49/60 | train_loss(z)=0.3283 | val_mse=204051.84 val_mae=356.17 | 0.3s
+epoch  50/60 | train_loss(z)=0.3282 | val_mse=212472.48 val_mae=361.62 | 0.3s
+epoch  51/60 | train_loss(z)=0.3273 | val_mse=201753.16 val_mae=353.58 | 0.3s
+epoch  52/60 | train_loss(z)=0.3260 | val_mse=206753.34 val_mae=357.06 | 0.2s
+epoch  53/60 | train_loss(z)=0.3246 | val_mse=201819.36 val_mae=353.70 | 0.2s
+epoch  54/60 | train_loss(z)=0.3244 | val_mse=201233.36 val_mae=352.70 | 0.2s
+epoch  55/60 | train_loss(z)=0.3232 | val_mse=199202.17 val_mae=351.15 | 0.2s
+epoch  56/60 | train_loss(z)=0.3233 | val_mse=205162.44 val_mae=355.91 | 0.3s
+epoch  57/60 | train_loss(z)=0.3240 | val_mse=204382.61 val_mae=355.12 | 0.2s
+epoch  58/60 | train_loss(z)=0.3229 | val_mse=207763.28 val_mae=357.80 | 0.3s
+epoch  59/60 | train_loss(z)=0.3234 | val_mse=205011.33 val_mae=355.91 | 0.2s
+epoch  60/60 | train_loss(z)=0.3222 | val_mse=204943.47 val_mae=355.99 | 0.3s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=25 | val_mse=146486.86 val_mae=307.34 | test_mse=147386.98 test_mae=284.52
+
+>>> 进度 12/30, 累计 2.2 分钟
+
+=== cnn_transformer | t_out=90 | seed=43 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,199,873
+epoch   1/60 | train_loss(z)=0.7389 | val_mse=152757.39 val_mae=304.63 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5812 | val_mse=161545.77 val_mae=308.48 | 0.3s
+epoch   3/60 | train_loss(z)=0.5511 | val_mse=150733.50 val_mae=304.76 | 0.3s *
+epoch   4/60 | train_loss(z)=0.5231 | val_mse=170934.00 val_mae=329.61 | 0.2s
+epoch   5/60 | train_loss(z)=0.5263 | val_mse=170411.16 val_mae=332.65 | 0.2s
+epoch   6/60 | train_loss(z)=0.5165 | val_mse=156066.92 val_mae=313.16 | 0.3s
+epoch   7/60 | train_loss(z)=0.5111 | val_mse=154882.45 val_mae=313.79 | 0.3s
+epoch   8/60 | train_loss(z)=0.4962 | val_mse=168210.34 val_mae=322.98 | 0.2s
+epoch   9/60 | train_loss(z)=0.4914 | val_mse=146973.78 val_mae=302.46 | 0.2s *
+epoch  10/60 | train_loss(z)=0.4812 | val_mse=162509.53 val_mae=319.02 | 0.3s
+epoch  11/60 | train_loss(z)=0.4821 | val_mse=149882.97 val_mae=299.35 | 0.3s
+epoch  12/60 | train_loss(z)=0.4732 | val_mse=168506.12 val_mae=321.99 | 0.3s
+epoch  13/60 | train_loss(z)=0.4646 | val_mse=156785.91 val_mae=315.28 | 0.3s
+epoch  14/60 | train_loss(z)=0.4628 | val_mse=152234.05 val_mae=310.50 | 0.3s
+epoch  15/60 | train_loss(z)=0.4535 | val_mse=161724.09 val_mae=316.99 | 0.3s
+epoch  16/60 | train_loss(z)=0.4468 | val_mse=154275.53 val_mae=304.74 | 0.2s
+epoch  17/60 | train_loss(z)=0.4393 | val_mse=154786.06 val_mae=304.47 | 0.3s
+epoch  18/60 | train_loss(z)=0.4382 | val_mse=162172.72 val_mae=313.73 | 0.3s
+epoch  19/60 | train_loss(z)=0.4286 | val_mse=153117.55 val_mae=299.17 | 0.3s
+epoch  20/60 | train_loss(z)=0.4187 | val_mse=168927.69 val_mae=316.66 | 0.2s
+epoch  21/60 | train_loss(z)=0.4179 | val_mse=159877.62 val_mae=309.75 | 0.2s
+epoch  22/60 | train_loss(z)=0.4170 | val_mse=163758.61 val_mae=316.66 | 0.3s
+epoch  23/60 | train_loss(z)=0.4105 | val_mse=157903.70 val_mae=310.69 | 0.2s
+epoch  24/60 | train_loss(z)=0.4020 | val_mse=172123.19 val_mae=313.98 | 0.2s
+epoch  25/60 | train_loss(z)=0.4061 | val_mse=170793.59 val_mae=315.87 | 0.3s
+epoch  26/60 | train_loss(z)=0.4059 | val_mse=170339.42 val_mae=315.67 | 0.3s
+epoch  27/60 | train_loss(z)=0.3898 | val_mse=153218.38 val_mae=305.90 | 0.2s
+epoch  28/60 | train_loss(z)=0.3847 | val_mse=161426.06 val_mae=309.25 | 0.3s
+epoch  29/60 | train_loss(z)=0.3921 | val_mse=158396.89 val_mae=303.82 | 0.2s
+epoch  30/60 | train_loss(z)=0.3858 | val_mse=166253.66 val_mae=316.07 | 0.3s
+epoch  31/60 | train_loss(z)=0.3820 | val_mse=161968.34 val_mae=311.03 | 0.3s
+epoch  32/60 | train_loss(z)=0.3804 | val_mse=162178.45 val_mae=313.51 | 0.2s
+epoch  33/60 | train_loss(z)=0.3783 | val_mse=164335.12 val_mae=314.23 | 0.2s
+epoch  34/60 | train_loss(z)=0.3752 | val_mse=163392.59 val_mae=312.99 | 0.3s
+epoch  35/60 | train_loss(z)=0.3726 | val_mse=164719.64 val_mae=315.02 | 0.3s
+epoch  36/60 | train_loss(z)=0.3750 | val_mse=167630.38 val_mae=319.33 | 0.3s
+epoch  37/60 | train_loss(z)=0.3790 | val_mse=161228.16 val_mae=310.63 | 0.2s
+epoch  38/60 | train_loss(z)=0.3749 | val_mse=162970.23 val_mae=314.38 | 0.2s
+epoch  39/60 | train_loss(z)=0.3672 | val_mse=162534.41 val_mae=310.85 | 0.3s
+epoch  40/60 | train_loss(z)=0.3646 | val_mse=162706.30 val_mae=313.02 | 0.2s
+epoch  41/60 | train_loss(z)=0.3644 | val_mse=159632.19 val_mae=312.33 | 0.2s
+epoch  42/60 | train_loss(z)=0.3642 | val_mse=168239.25 val_mae=318.86 | 0.3s
+epoch  43/60 | train_loss(z)=0.3656 | val_mse=162754.56 val_mae=312.34 | 0.3s
+epoch  44/60 | train_loss(z)=0.3631 | val_mse=165309.83 val_mae=315.37 | 0.3s
+epoch  45/60 | train_loss(z)=0.3606 | val_mse=166291.39 val_mae=316.23 | 0.3s
+epoch  46/60 | train_loss(z)=0.3616 | val_mse=168121.09 val_mae=317.03 | 0.2s
+epoch  47/60 | train_loss(z)=0.3583 | val_mse=170873.20 val_mae=320.44 | 0.3s
+epoch  48/60 | train_loss(z)=0.3581 | val_mse=166717.83 val_mae=316.65 | 0.3s
+epoch  49/60 | train_loss(z)=0.3564 | val_mse=167204.00 val_mae=317.98 | 0.2s
+epoch  50/60 | train_loss(z)=0.3564 | val_mse=167634.48 val_mae=318.15 | 0.3s
+epoch  51/60 | train_loss(z)=0.3554 | val_mse=170765.92 val_mae=319.57 | 0.3s
+epoch  52/60 | train_loss(z)=0.3563 | val_mse=170148.98 val_mae=319.11 | 0.3s
+epoch  53/60 | train_loss(z)=0.3552 | val_mse=169157.55 val_mae=319.00 | 0.3s
+epoch  54/60 | train_loss(z)=0.3546 | val_mse=172536.94 val_mae=321.72 | 0.3s
+epoch  55/60 | train_loss(z)=0.3549 | val_mse=170833.53 val_mae=320.57 | 0.2s
+epoch  56/60 | train_loss(z)=0.3549 | val_mse=170589.44 val_mae=320.77 | 0.3s
+epoch  57/60 | train_loss(z)=0.3539 | val_mse=169840.86 val_mae=319.53 | 0.2s
+epoch  58/60 | train_loss(z)=0.3533 | val_mse=171526.70 val_mae=321.20 | 0.3s
+epoch  59/60 | train_loss(z)=0.3541 | val_mse=170758.66 val_mae=320.60 | 0.3s
+epoch  60/60 | train_loss(z)=0.3527 | val_mse=170198.19 val_mae=320.64 | 0.3s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=9 | val_mse=146973.78 val_mae=302.46 | test_mse=141396.66 test_mae=279.00
+
+>>> 进度 13/30, 累计 2.5 分钟
+
+=== cnn_transformer | t_out=90 | seed=44 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,199,873
+epoch   1/60 | train_loss(z)=0.7803 | val_mse=158477.22 val_mae=305.82 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5762 | val_mse=142361.62 val_mae=296.46 | 0.3s *
+epoch   3/60 | train_loss(z)=0.5543 | val_mse=164460.75 val_mae=333.51 | 0.3s
+epoch   4/60 | train_loss(z)=0.5492 | val_mse=145303.80 val_mae=303.49 | 0.3s
+epoch   5/60 | train_loss(z)=0.5281 | val_mse=159843.94 val_mae=316.35 | 0.2s
+epoch   6/60 | train_loss(z)=0.5260 | val_mse=214551.52 val_mae=380.11 | 0.2s
+epoch   7/60 | train_loss(z)=0.5150 | val_mse=179158.41 val_mae=341.04 | 0.3s
+epoch   8/60 | train_loss(z)=0.5031 | val_mse=182161.41 val_mae=345.79 | 0.2s
+epoch   9/60 | train_loss(z)=0.5031 | val_mse=179307.91 val_mae=334.73 | 0.3s
+epoch  10/60 | train_loss(z)=0.4901 | val_mse=171261.41 val_mae=324.28 | 0.3s
+epoch  11/60 | train_loss(z)=0.4879 | val_mse=166902.91 val_mae=317.21 | 0.3s
+epoch  12/60 | train_loss(z)=0.4821 | val_mse=178081.92 val_mae=338.19 | 0.3s
+epoch  13/60 | train_loss(z)=0.4779 | val_mse=171595.86 val_mae=322.71 | 0.2s
+epoch  14/60 | train_loss(z)=0.4761 | val_mse=164114.67 val_mae=315.20 | 0.3s
+epoch  15/60 | train_loss(z)=0.4616 | val_mse=195911.42 val_mae=353.33 | 0.3s
+epoch  16/60 | train_loss(z)=0.4635 | val_mse=161039.61 val_mae=311.06 | 0.2s
+epoch  17/60 | train_loss(z)=0.4605 | val_mse=161938.11 val_mae=311.70 | 0.3s
+epoch  18/60 | train_loss(z)=0.4441 | val_mse=168954.72 val_mae=321.69 | 0.3s
+epoch  19/60 | train_loss(z)=0.4398 | val_mse=163455.61 val_mae=309.53 | 0.3s
+epoch  20/60 | train_loss(z)=0.4341 | val_mse=180462.89 val_mae=326.10 | 0.2s
+epoch  21/60 | train_loss(z)=0.4239 | val_mse=166761.77 val_mae=315.80 | 0.3s
+epoch  22/60 | train_loss(z)=0.4252 | val_mse=169743.78 val_mae=317.26 | 0.3s
+epoch  23/60 | train_loss(z)=0.4208 | val_mse=169327.27 val_mae=310.54 | 0.3s
+epoch  24/60 | train_loss(z)=0.4188 | val_mse=164854.14 val_mae=317.62 | 0.3s
+epoch  25/60 | train_loss(z)=0.4043 | val_mse=174552.89 val_mae=321.53 | 0.3s
+epoch  26/60 | train_loss(z)=0.4001 | val_mse=168628.84 val_mae=322.43 | 0.3s
+epoch  27/60 | train_loss(z)=0.4042 | val_mse=169431.31 val_mae=318.11 | 0.3s
+epoch  28/60 | train_loss(z)=0.3934 | val_mse=170200.78 val_mae=326.88 | 0.3s
+epoch  29/60 | train_loss(z)=0.3936 | val_mse=170528.72 val_mae=321.37 | 0.3s
+epoch  30/60 | train_loss(z)=0.3893 | val_mse=173074.08 val_mae=325.45 | 0.3s
+epoch  31/60 | train_loss(z)=0.3835 | val_mse=166543.59 val_mae=317.89 | 0.3s
+epoch  32/60 | train_loss(z)=0.3824 | val_mse=160095.27 val_mae=312.88 | 0.3s
+epoch  33/60 | train_loss(z)=0.3790 | val_mse=159355.52 val_mae=308.24 | 0.3s
+epoch  34/60 | train_loss(z)=0.3774 | val_mse=162528.66 val_mae=314.66 | 0.3s
+epoch  35/60 | train_loss(z)=0.3765 | val_mse=163458.06 val_mae=315.25 | 0.3s
+epoch  36/60 | train_loss(z)=0.3736 | val_mse=160970.52 val_mae=314.71 | 0.3s
+epoch  37/60 | train_loss(z)=0.3732 | val_mse=160658.05 val_mae=315.92 | 0.3s
+epoch  38/60 | train_loss(z)=0.3697 | val_mse=164429.92 val_mae=318.89 | 0.3s
+epoch  39/60 | train_loss(z)=0.3672 | val_mse=162474.73 val_mae=316.53 | 0.2s
+epoch  40/60 | train_loss(z)=0.3684 | val_mse=165565.50 val_mae=317.29 | 0.3s
+epoch  41/60 | train_loss(z)=0.3653 | val_mse=163080.94 val_mae=316.35 | 0.3s
+epoch  42/60 | train_loss(z)=0.3630 | val_mse=169826.44 val_mae=323.35 | 0.3s
+epoch  43/60 | train_loss(z)=0.3624 | val_mse=168305.83 val_mae=320.23 | 0.3s
+epoch  44/60 | train_loss(z)=0.3615 | val_mse=171294.92 val_mae=325.07 | 0.3s
+epoch  45/60 | train_loss(z)=0.3603 | val_mse=166754.58 val_mae=322.71 | 0.3s
+epoch  46/60 | train_loss(z)=0.3605 | val_mse=165995.08 val_mae=319.17 | 0.3s
+epoch  47/60 | train_loss(z)=0.3592 | val_mse=166607.72 val_mae=322.08 | 0.2s
+epoch  48/60 | train_loss(z)=0.3583 | val_mse=165858.58 val_mae=321.05 | 0.2s
+epoch  49/60 | train_loss(z)=0.3581 | val_mse=162689.70 val_mae=317.90 | 0.3s
+epoch  50/60 | train_loss(z)=0.3577 | val_mse=167787.95 val_mae=321.69 | 0.3s
+epoch  51/60 | train_loss(z)=0.3568 | val_mse=167840.16 val_mae=322.53 | 0.3s
+epoch  52/60 | train_loss(z)=0.3555 | val_mse=168867.88 val_mae=321.79 | 0.3s
+epoch  53/60 | train_loss(z)=0.3561 | val_mse=168761.28 val_mae=322.81 | 0.3s
+epoch  54/60 | train_loss(z)=0.3534 | val_mse=168175.20 val_mae=322.31 | 0.3s
+epoch  55/60 | train_loss(z)=0.3547 | val_mse=168886.05 val_mae=323.08 | 0.2s
+epoch  56/60 | train_loss(z)=0.3541 | val_mse=168614.97 val_mae=322.73 | 0.2s
+epoch  57/60 | train_loss(z)=0.3545 | val_mse=168502.19 val_mae=322.74 | 0.2s
+epoch  58/60 | train_loss(z)=0.3551 | val_mse=167761.33 val_mae=322.12 | 0.3s
+epoch  59/60 | train_loss(z)=0.3554 | val_mse=167693.92 val_mae=322.55 | 0.2s
+epoch  60/60 | train_loss(z)=0.3545 | val_mse=168262.78 val_mae=322.55 | 0.2s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=2 | val_mse=142361.62 val_mae=296.46 | test_mse=138939.19 test_mae=277.63
+
+>>> 进度 14/30, 累计 2.8 分钟
+
+=== cnn_transformer | t_out=90 | seed=45 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,199,873
+epoch   1/60 | train_loss(z)=0.7889 | val_mse=154699.77 val_mae=310.24 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5951 | val_mse=159929.62 val_mae=309.52 | 0.3s
+epoch   3/60 | train_loss(z)=0.5476 | val_mse=156461.14 val_mae=319.81 | 0.3s
+epoch   4/60 | train_loss(z)=0.5412 | val_mse=162165.14 val_mae=322.85 | 0.2s
+epoch   5/60 | train_loss(z)=0.5304 | val_mse=159669.03 val_mae=319.61 | 0.3s
+epoch   6/60 | train_loss(z)=0.5171 | val_mse=174101.61 val_mae=334.66 | 0.3s
+epoch   7/60 | train_loss(z)=0.5160 | val_mse=166859.72 val_mae=323.97 | 0.3s
+epoch   8/60 | train_loss(z)=0.5032 | val_mse=170841.03 val_mae=331.05 | 0.2s
+epoch   9/60 | train_loss(z)=0.4931 | val_mse=164692.70 val_mae=325.24 | 0.3s
+epoch  10/60 | train_loss(z)=0.5007 | val_mse=157710.50 val_mae=308.68 | 0.3s
+epoch  11/60 | train_loss(z)=0.4858 | val_mse=161118.23 val_mae=321.25 | 0.3s
+epoch  12/60 | train_loss(z)=0.4762 | val_mse=162278.92 val_mae=320.14 | 0.3s
+epoch  13/60 | train_loss(z)=0.4702 | val_mse=153859.75 val_mae=308.81 | 0.3s *
+epoch  14/60 | train_loss(z)=0.4657 | val_mse=178634.39 val_mae=340.76 | 0.3s
+epoch  15/60 | train_loss(z)=0.4649 | val_mse=164002.20 val_mae=326.47 | 0.2s
+epoch  16/60 | train_loss(z)=0.4529 | val_mse=159364.70 val_mae=316.10 | 0.2s
+epoch  17/60 | train_loss(z)=0.4480 | val_mse=155200.80 val_mae=316.07 | 0.3s
+epoch  18/60 | train_loss(z)=0.4396 | val_mse=154199.97 val_mae=307.58 | 0.3s
+epoch  19/60 | train_loss(z)=0.4301 | val_mse=155182.55 val_mae=309.12 | 0.3s
+epoch  20/60 | train_loss(z)=0.4284 | val_mse=157058.17 val_mae=315.86 | 0.2s
+epoch  21/60 | train_loss(z)=0.4230 | val_mse=166597.58 val_mae=327.88 | 0.3s
+epoch  22/60 | train_loss(z)=0.4186 | val_mse=146128.98 val_mae=298.80 | 0.3s *
+epoch  23/60 | train_loss(z)=0.4127 | val_mse=149607.11 val_mae=303.52 | 0.3s
+epoch  24/60 | train_loss(z)=0.4033 | val_mse=150333.05 val_mae=313.11 | 0.3s
+epoch  25/60 | train_loss(z)=0.3981 | val_mse=145732.81 val_mae=299.48 | 0.3s *
+epoch  26/60 | train_loss(z)=0.4013 | val_mse=149397.84 val_mae=308.88 | 0.2s
+epoch  27/60 | train_loss(z)=0.3988 | val_mse=146381.77 val_mae=300.87 | 0.3s
+epoch  28/60 | train_loss(z)=0.3939 | val_mse=143410.94 val_mae=300.13 | 0.2s *
+epoch  29/60 | train_loss(z)=0.3877 | val_mse=145601.41 val_mae=301.53 | 0.2s
+epoch  30/60 | train_loss(z)=0.3815 | val_mse=147760.59 val_mae=302.98 | 0.3s
+epoch  31/60 | train_loss(z)=0.3830 | val_mse=144463.81 val_mae=299.50 | 0.3s
+epoch  32/60 | train_loss(z)=0.3859 | val_mse=143920.27 val_mae=299.81 | 0.3s
+epoch  33/60 | train_loss(z)=0.3819 | val_mse=143902.41 val_mae=297.93 | 0.3s
+epoch  34/60 | train_loss(z)=0.3735 | val_mse=142940.86 val_mae=297.29 | 0.3s *
+epoch  35/60 | train_loss(z)=0.3720 | val_mse=141759.69 val_mae=295.71 | 0.2s *
+epoch  36/60 | train_loss(z)=0.3739 | val_mse=146499.34 val_mae=299.32 | 0.2s
+epoch  37/60 | train_loss(z)=0.3693 | val_mse=145816.69 val_mae=300.24 | 0.3s
+epoch  38/60 | train_loss(z)=0.3679 | val_mse=142107.00 val_mae=297.02 | 0.3s
+epoch  39/60 | train_loss(z)=0.3654 | val_mse=143081.64 val_mae=297.27 | 0.2s
+epoch  40/60 | train_loss(z)=0.3639 | val_mse=144169.69 val_mae=297.31 | 0.2s
+epoch  41/60 | train_loss(z)=0.3594 | val_mse=145221.53 val_mae=297.54 | 0.3s
+epoch  42/60 | train_loss(z)=0.3612 | val_mse=145811.73 val_mae=300.45 | 0.3s
+epoch  43/60 | train_loss(z)=0.3602 | val_mse=147002.92 val_mae=299.26 | 0.3s
+epoch  44/60 | train_loss(z)=0.3584 | val_mse=144537.72 val_mae=298.20 | 0.3s
+epoch  45/60 | train_loss(z)=0.3569 | val_mse=146282.14 val_mae=299.25 | 0.2s
+epoch  46/60 | train_loss(z)=0.3557 | val_mse=146696.45 val_mae=300.31 | 0.3s
+epoch  47/60 | train_loss(z)=0.3542 | val_mse=147297.45 val_mae=300.73 | 0.2s
+epoch  48/60 | train_loss(z)=0.3523 | val_mse=146038.27 val_mae=299.48 | 0.3s
+epoch  49/60 | train_loss(z)=0.3516 | val_mse=148708.91 val_mae=301.79 | 0.3s
+epoch  50/60 | train_loss(z)=0.3499 | val_mse=146287.33 val_mae=299.34 | 0.2s
+epoch  51/60 | train_loss(z)=0.3490 | val_mse=147154.05 val_mae=301.46 | 0.2s
+epoch  52/60 | train_loss(z)=0.3479 | val_mse=147041.95 val_mae=300.96 | 0.3s
+epoch  53/60 | train_loss(z)=0.3504 | val_mse=147123.12 val_mae=301.12 | 0.2s
+epoch  54/60 | train_loss(z)=0.3483 | val_mse=146860.31 val_mae=300.75 | 0.3s
+epoch  55/60 | train_loss(z)=0.3475 | val_mse=147256.06 val_mae=301.18 | 0.2s
+epoch  56/60 | train_loss(z)=0.3471 | val_mse=148490.16 val_mae=302.30 | 0.2s
+epoch  57/60 | train_loss(z)=0.3472 | val_mse=148178.11 val_mae=301.76 | 0.2s
+epoch  58/60 | train_loss(z)=0.3463 | val_mse=148425.58 val_mae=301.90 | 0.3s
+epoch  59/60 | train_loss(z)=0.3464 | val_mse=148422.17 val_mae=302.25 | 0.2s
+epoch  60/60 | train_loss(z)=0.3466 | val_mse=148215.95 val_mae=301.73 | 0.3s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=35 | val_mse=141759.69 val_mae=295.71 | test_mse=150041.09 test_mae=293.64
+
+>>> 进度 15/30, 累计 3.0 分钟
+
+=== cnn_transformer | t_out=90 | seed=46 | device=cuda ===
+[dataset] 总样本 1263 | train 858 | val 152 | test 253
+[dataset] 输入窗口 90 天, 输出窗口 90 天
+模型参数量: 1,199,873
+epoch   1/60 | train_loss(z)=0.7199 | val_mse=150716.33 val_mae=304.72 | 0.3s *
+epoch   2/60 | train_loss(z)=0.5781 | val_mse=144779.58 val_mae=298.26 | 0.3s *
+epoch   3/60 | train_loss(z)=0.5463 | val_mse=161118.58 val_mae=320.28 | 0.3s
+epoch   4/60 | train_loss(z)=0.5293 | val_mse=159902.73 val_mae=318.65 | 0.3s
+epoch   5/60 | train_loss(z)=0.5210 | val_mse=156124.16 val_mae=312.28 | 0.2s
+epoch   6/60 | train_loss(z)=0.5132 | val_mse=167222.19 val_mae=324.91 | 0.3s
+epoch   7/60 | train_loss(z)=0.4980 | val_mse=152528.20 val_mae=304.75 | 0.2s
+epoch   8/60 | train_loss(z)=0.4981 | val_mse=160749.41 val_mae=317.02 | 0.3s
+epoch   9/60 | train_loss(z)=0.4859 | val_mse=163823.73 val_mae=320.37 | 0.3s
+epoch  10/60 | train_loss(z)=0.4789 | val_mse=162307.33 val_mae=324.30 | 0.2s
+epoch  11/60 | train_loss(z)=0.4712 | val_mse=161861.88 val_mae=321.14 | 0.2s
+epoch  12/60 | train_loss(z)=0.4702 | val_mse=168835.16 val_mae=332.87 | 0.3s
+epoch  13/60 | train_loss(z)=0.4597 | val_mse=157522.19 val_mae=317.40 | 0.3s
+epoch  14/60 | train_loss(z)=0.4541 | val_mse=159383.98 val_mae=312.40 | 0.3s
+epoch  15/60 | train_loss(z)=0.4491 | val_mse=155729.95 val_mae=309.73 | 0.2s
+epoch  16/60 | train_loss(z)=0.4375 | val_mse=159795.42 val_mae=319.34 | 0.3s
+epoch  17/60 | train_loss(z)=0.4300 | val_mse=163023.69 val_mae=321.84 | 0.2s
+epoch  18/60 | train_loss(z)=0.4143 | val_mse=151795.53 val_mae=307.83 | 0.3s
+epoch  19/60 | train_loss(z)=0.4194 | val_mse=159519.66 val_mae=316.66 | 0.3s
+epoch  20/60 | train_loss(z)=0.4198 | val_mse=162340.00 val_mae=323.77 | 0.3s
+epoch  21/60 | train_loss(z)=0.4112 | val_mse=157035.56 val_mae=313.84 | 0.3s
+epoch  22/60 | train_loss(z)=0.4017 | val_mse=154660.33 val_mae=314.17 | 0.2s
+epoch  23/60 | train_loss(z)=0.4019 | val_mse=149270.81 val_mae=304.00 | 0.3s
+epoch  24/60 | train_loss(z)=0.4001 | val_mse=155269.16 val_mae=312.97 | 0.3s
+epoch  25/60 | train_loss(z)=0.3932 | val_mse=156438.89 val_mae=314.02 | 0.2s
+epoch  26/60 | train_loss(z)=0.3892 | val_mse=154625.61 val_mae=314.38 | 0.2s
+epoch  27/60 | train_loss(z)=0.3881 | val_mse=150781.86 val_mae=307.15 | 0.3s
+epoch  28/60 | train_loss(z)=0.3849 | val_mse=151022.41 val_mae=309.31 | 0.3s
+epoch  29/60 | train_loss(z)=0.3821 | val_mse=150087.73 val_mae=306.62 | 0.3s
+epoch  30/60 | train_loss(z)=0.3798 | val_mse=150907.80 val_mae=307.19 | 0.3s
+epoch  31/60 | train_loss(z)=0.3758 | val_mse=151083.08 val_mae=309.29 | 0.2s
+epoch  32/60 | train_loss(z)=0.3749 | val_mse=156538.98 val_mae=313.34 | 0.3s
+epoch  33/60 | train_loss(z)=0.3747 | val_mse=152880.44 val_mae=308.57 | 0.3s
+epoch  34/60 | train_loss(z)=0.3728 | val_mse=149203.97 val_mae=303.24 | 0.2s
+epoch  35/60 | train_loss(z)=0.3687 | val_mse=152034.84 val_mae=310.56 | 0.3s
+epoch  36/60 | train_loss(z)=0.3670 | val_mse=150884.64 val_mae=307.61 | 0.3s
+epoch  37/60 | train_loss(z)=0.3664 | val_mse=152064.64 val_mae=310.65 | 0.3s
+epoch  38/60 | train_loss(z)=0.3618 | val_mse=152747.73 val_mae=308.60 | 0.2s
+epoch  39/60 | train_loss(z)=0.3603 | val_mse=154261.17 val_mae=311.88 | 0.3s
+epoch  40/60 | train_loss(z)=0.3604 | val_mse=152407.11 val_mae=308.17 | 0.3s
+epoch  41/60 | train_loss(z)=0.3579 | val_mse=150798.92 val_mae=308.83 | 0.3s
+epoch  42/60 | train_loss(z)=0.3562 | val_mse=149203.80 val_mae=305.86 | 0.3s
+epoch  43/60 | train_loss(z)=0.3551 | val_mse=154422.22 val_mae=310.47 | 0.3s
+epoch  44/60 | train_loss(z)=0.3557 | val_mse=150775.95 val_mae=309.61 | 0.3s
+epoch  45/60 | train_loss(z)=0.3522 | val_mse=149195.72 val_mae=307.06 | 0.3s
+epoch  46/60 | train_loss(z)=0.3510 | val_mse=150647.67 val_mae=307.20 | 0.2s
+epoch  47/60 | train_loss(z)=0.3491 | val_mse=151918.61 val_mae=309.71 | 0.3s
+epoch  48/60 | train_loss(z)=0.3501 | val_mse=151351.95 val_mae=309.78 | 0.3s
+epoch  49/60 | train_loss(z)=0.3482 | val_mse=150306.09 val_mae=308.88 | 0.2s
+epoch  50/60 | train_loss(z)=0.3463 | val_mse=150731.58 val_mae=307.41 | 0.3s
+epoch  51/60 | train_loss(z)=0.3459 | val_mse=150029.45 val_mae=307.53 | 0.3s
+epoch  52/60 | train_loss(z)=0.3456 | val_mse=149922.62 val_mae=306.85 | 0.3s
+epoch  53/60 | train_loss(z)=0.3448 | val_mse=150778.36 val_mae=308.30 | 0.3s
+epoch  54/60 | train_loss(z)=0.3439 | val_mse=150432.86 val_mae=307.39 | 0.3s
+epoch  55/60 | train_loss(z)=0.3441 | val_mse=150000.83 val_mae=307.14 | 0.3s
+epoch  56/60 | train_loss(z)=0.3442 | val_mse=150738.66 val_mae=307.66 | 0.2s
+epoch  57/60 | train_loss(z)=0.3432 | val_mse=150628.38 val_mae=308.24 | 0.2s
+epoch  58/60 | train_loss(z)=0.3432 | val_mse=150658.50 val_mae=308.01 | 0.3s
+epoch  59/60 | train_loss(z)=0.3433 | val_mse=150477.50 val_mae=307.92 | 0.2s
+epoch  60/60 | train_loss(z)=0.3431 | val_mse=150966.89 val_mae=308.32 | 0.3s
+best epoch=2 | val_mse=144779.58 val_mae=298.26 | test_mse=143152.64 test_mae=277.97
+
+>>> 进度 16/30, 累计 3.3 分钟
+
+=== lstm | t_out=365 | seed=42 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 817,409
+epoch   1/60 | train_loss(z)=1.0475 | val_mse=226863.59 val_mae=378.87 | 0.3s *
+epoch   2/60 | train_loss(z)=0.6797 | val_mse=142904.42 val_mae=297.02 | 0.3s *
+epoch   3/60 | train_loss(z)=0.5881 | val_mse=136335.30 val_mae=288.59 | 0.3s *
+epoch   4/60 | train_loss(z)=0.5711 | val_mse=145959.09 val_mae=298.38 | 0.3s
+epoch   5/60 | train_loss(z)=0.5598 | val_mse=137128.44 val_mae=288.18 | 0.3s
+epoch   6/60 | train_loss(z)=0.5495 | val_mse=138896.95 val_mae=292.81 | 0.3s
+epoch   7/60 | train_loss(z)=0.5408 | val_mse=143485.95 val_mae=297.30 | 0.3s
+epoch   8/60 | train_loss(z)=0.5369 | val_mse=144310.97 val_mae=295.90 | 0.3s
+epoch   9/60 | train_loss(z)=0.5266 | val_mse=148964.16 val_mae=299.34 | 0.3s
+epoch  10/60 | train_loss(z)=0.5223 | val_mse=147192.42 val_mae=299.48 | 0.3s
+epoch  11/60 | train_loss(z)=0.5204 | val_mse=137595.97 val_mae=290.93 | 0.3s
+epoch  12/60 | train_loss(z)=0.5152 | val_mse=149634.92 val_mae=301.85 | 0.3s
+epoch  13/60 | train_loss(z)=0.5105 | val_mse=148007.23 val_mae=299.06 | 0.3s
+epoch  14/60 | train_loss(z)=0.5090 | val_mse=144684.11 val_mae=294.58 | 0.3s
+epoch  15/60 | train_loss(z)=0.5088 | val_mse=141005.94 val_mae=291.77 | 0.3s
+epoch  16/60 | train_loss(z)=0.5048 | val_mse=140890.73 val_mae=293.59 | 0.3s
+epoch  17/60 | train_loss(z)=0.5035 | val_mse=144520.17 val_mae=296.56 | 0.3s
+epoch  18/60 | train_loss(z)=0.4982 | val_mse=150308.30 val_mae=300.33 | 0.3s
+epoch  19/60 | train_loss(z)=0.5004 | val_mse=142816.00 val_mae=294.23 | 0.3s
+epoch  20/60 | train_loss(z)=0.5013 | val_mse=144696.39 val_mae=295.97 | 0.3s
+epoch  21/60 | train_loss(z)=0.4964 | val_mse=142495.98 val_mae=293.10 | 0.3s
+epoch  22/60 | train_loss(z)=0.4920 | val_mse=143994.12 val_mae=292.65 | 0.3s
+epoch  23/60 | train_loss(z)=0.4917 | val_mse=142831.23 val_mae=291.97 | 0.3s
+epoch  24/60 | train_loss(z)=0.4886 | val_mse=140181.19 val_mae=292.28 | 0.3s
+epoch  25/60 | train_loss(z)=0.4847 | val_mse=142614.14 val_mae=292.54 | 0.3s
+epoch  26/60 | train_loss(z)=0.4841 | val_mse=144378.50 val_mae=296.31 | 0.3s
+epoch  27/60 | train_loss(z)=0.4804 | val_mse=150702.89 val_mae=301.27 | 0.3s
+epoch  28/60 | train_loss(z)=0.4812 | val_mse=140420.98 val_mae=292.90 | 0.3s
+epoch  29/60 | train_loss(z)=0.4795 | val_mse=144330.58 val_mae=295.45 | 0.3s
+epoch  30/60 | train_loss(z)=0.4750 | val_mse=152762.73 val_mae=302.70 | 0.3s
+epoch  31/60 | train_loss(z)=0.4724 | val_mse=149525.95 val_mae=302.56 | 0.3s
+epoch  32/60 | train_loss(z)=0.4692 | val_mse=149543.45 val_mae=302.09 | 0.3s
+epoch  33/60 | train_loss(z)=0.4673 | val_mse=148837.64 val_mae=299.71 | 0.3s
+epoch  34/60 | train_loss(z)=0.4690 | val_mse=146707.59 val_mae=299.91 | 0.3s
+epoch  35/60 | train_loss(z)=0.4652 | val_mse=151100.06 val_mae=302.66 | 0.3s
+epoch  36/60 | train_loss(z)=0.4615 | val_mse=150862.52 val_mae=303.21 | 0.3s
+epoch  37/60 | train_loss(z)=0.4630 | val_mse=153448.45 val_mae=305.56 | 0.3s
+epoch  38/60 | train_loss(z)=0.4578 | val_mse=155225.80 val_mae=307.25 | 0.3s
+epoch  39/60 | train_loss(z)=0.4561 | val_mse=155102.91 val_mae=306.18 | 0.3s
+epoch  40/60 | train_loss(z)=0.4525 | val_mse=153339.97 val_mae=305.06 | 0.3s
+epoch  41/60 | train_loss(z)=0.4506 | val_mse=150956.39 val_mae=303.72 | 0.3s
+epoch  42/60 | train_loss(z)=0.4483 | val_mse=152298.33 val_mae=304.60 | 0.3s
+epoch  43/60 | train_loss(z)=0.4488 | val_mse=150325.27 val_mae=303.14 | 0.3s
+epoch  44/60 | train_loss(z)=0.4475 | val_mse=147866.83 val_mae=300.82 | 0.3s
+epoch  45/60 | train_loss(z)=0.4455 | val_mse=149353.38 val_mae=301.66 | 0.3s
+epoch  46/60 | train_loss(z)=0.4442 | val_mse=150539.36 val_mae=302.92 | 0.3s
+epoch  47/60 | train_loss(z)=0.4427 | val_mse=149553.38 val_mae=301.59 | 0.3s
+epoch  48/60 | train_loss(z)=0.4438 | val_mse=148470.22 val_mae=301.30 | 0.3s
+epoch  49/60 | train_loss(z)=0.4416 | val_mse=149734.73 val_mae=301.61 | 0.3s
+epoch  50/60 | train_loss(z)=0.4414 | val_mse=149373.23 val_mae=301.55 | 0.3s
+epoch  51/60 | train_loss(z)=0.4406 | val_mse=149023.58 val_mae=301.06 | 0.3s
+epoch  52/60 | train_loss(z)=0.4402 | val_mse=149680.84 val_mae=302.02 | 0.3s
+epoch  53/60 | train_loss(z)=0.4386 | val_mse=148861.62 val_mae=301.19 | 0.3s
+epoch  54/60 | train_loss(z)=0.4374 | val_mse=149024.42 val_mae=301.07 | 0.3s
+epoch  55/60 | train_loss(z)=0.4375 | val_mse=149125.52 val_mae=300.91 | 0.3s
+epoch  56/60 | train_loss(z)=0.4379 | val_mse=148458.33 val_mae=300.50 | 0.3s
+epoch  57/60 | train_loss(z)=0.4381 | val_mse=149679.69 val_mae=301.55 | 0.3s
+epoch  58/60 | train_loss(z)=0.4371 | val_mse=149365.81 val_mae=301.30 | 0.3s
+epoch  59/60 | train_loss(z)=0.4366 | val_mse=149444.70 val_mae=301.30 | 0.3s
+epoch  60/60 | train_loss(z)=0.4374 | val_mse=149168.16 val_mae=301.02 | 0.3s
+best epoch=3 | val_mse=136335.30 val_mae=288.59 | test_mse=144554.78 test_mae=292.79
+
+>>> 进度 17/30, 累计 3.6 分钟
+
+=== lstm | t_out=365 | seed=43 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 817,409
+epoch   1/60 | train_loss(z)=1.0706 | val_mse=230544.88 val_mae=380.26 | 0.3s *
+epoch   2/60 | train_loss(z)=0.7003 | val_mse=136396.67 val_mae=286.89 | 0.3s *
+epoch   3/60 | train_loss(z)=0.5899 | val_mse=151384.52 val_mae=306.89 | 0.3s
+epoch   4/60 | train_loss(z)=0.5690 | val_mse=149209.52 val_mae=302.06 | 0.3s
+epoch   5/60 | train_loss(z)=0.5534 | val_mse=161162.38 val_mae=316.48 | 0.3s
+epoch   6/60 | train_loss(z)=0.5464 | val_mse=146463.17 val_mae=300.77 | 0.3s
+epoch   7/60 | train_loss(z)=0.5397 | val_mse=144257.55 val_mae=298.05 | 0.3s
+epoch   8/60 | train_loss(z)=0.5325 | val_mse=147602.80 val_mae=301.19 | 0.3s
+epoch   9/60 | train_loss(z)=0.5290 | val_mse=149952.55 val_mae=300.92 | 0.3s
+epoch  10/60 | train_loss(z)=0.5289 | val_mse=156404.50 val_mae=308.79 | 0.3s
+epoch  11/60 | train_loss(z)=0.5272 | val_mse=154003.73 val_mae=306.17 | 0.3s
+epoch  12/60 | train_loss(z)=0.5167 | val_mse=155746.47 val_mae=308.78 | 0.3s
+epoch  13/60 | train_loss(z)=0.5123 | val_mse=150696.02 val_mae=302.73 | 0.3s
+epoch  14/60 | train_loss(z)=0.5074 | val_mse=156507.34 val_mae=308.13 | 0.3s
+epoch  15/60 | train_loss(z)=0.5056 | val_mse=162525.50 val_mae=314.62 | 0.3s
+epoch  16/60 | train_loss(z)=0.5052 | val_mse=156066.09 val_mae=307.95 | 0.3s
+epoch  17/60 | train_loss(z)=0.5045 | val_mse=155136.84 val_mae=308.91 | 0.3s
+epoch  18/60 | train_loss(z)=0.5078 | val_mse=163892.69 val_mae=318.42 | 0.3s
+epoch  19/60 | train_loss(z)=0.5071 | val_mse=160871.00 val_mae=314.33 | 0.3s
+epoch  20/60 | train_loss(z)=0.5009 | val_mse=148470.47 val_mae=299.04 | 0.3s
+epoch  21/60 | train_loss(z)=0.4992 | val_mse=145494.91 val_mae=295.13 | 0.3s
+epoch  22/60 | train_loss(z)=0.5004 | val_mse=137985.05 val_mae=287.52 | 0.3s
+epoch  23/60 | train_loss(z)=0.4980 | val_mse=143124.50 val_mae=294.38 | 0.3s
+epoch  24/60 | train_loss(z)=0.4928 | val_mse=147027.14 val_mae=298.24 | 0.3s
+epoch  25/60 | train_loss(z)=0.4907 | val_mse=148619.77 val_mae=297.16 | 0.3s
+epoch  26/60 | train_loss(z)=0.4884 | val_mse=149289.28 val_mae=298.71 | 0.3s
+epoch  27/60 | train_loss(z)=0.4854 | val_mse=144822.17 val_mae=296.31 | 0.3s
+epoch  28/60 | train_loss(z)=0.4837 | val_mse=153278.95 val_mae=309.05 | 0.3s
+epoch  29/60 | train_loss(z)=0.4840 | val_mse=146966.42 val_mae=299.45 | 0.3s
+epoch  30/60 | train_loss(z)=0.4780 | val_mse=152592.11 val_mae=306.45 | 0.3s
+epoch  31/60 | train_loss(z)=0.4772 | val_mse=147677.12 val_mae=300.30 | 0.3s
+epoch  32/60 | train_loss(z)=0.4752 | val_mse=153552.42 val_mae=304.09 | 0.3s
+epoch  33/60 | train_loss(z)=0.4710 | val_mse=154549.67 val_mae=304.79 | 0.3s
+epoch  34/60 | train_loss(z)=0.4687 | val_mse=158284.53 val_mae=308.85 | 0.3s
+epoch  35/60 | train_loss(z)=0.4651 | val_mse=154355.53 val_mae=304.49 | 0.3s
+epoch  36/60 | train_loss(z)=0.4624 | val_mse=161183.83 val_mae=311.31 | 0.3s
+epoch  37/60 | train_loss(z)=0.4616 | val_mse=156015.23 val_mae=306.32 | 0.3s
+epoch  38/60 | train_loss(z)=0.4573 | val_mse=154888.56 val_mae=306.03 | 0.3s
+epoch  39/60 | train_loss(z)=0.4535 | val_mse=157480.92 val_mae=309.90 | 0.3s
+epoch  40/60 | train_loss(z)=0.4530 | val_mse=154895.70 val_mae=305.89 | 0.3s
+epoch  41/60 | train_loss(z)=0.4500 | val_mse=155493.16 val_mae=307.15 | 0.3s
+epoch  42/60 | train_loss(z)=0.4496 | val_mse=154578.97 val_mae=306.15 | 0.3s
+epoch  43/60 | train_loss(z)=0.4480 | val_mse=155048.62 val_mae=305.67 | 0.3s
+epoch  44/60 | train_loss(z)=0.4456 | val_mse=157866.17 val_mae=310.19 | 0.3s
+epoch  45/60 | train_loss(z)=0.4441 | val_mse=153740.34 val_mae=305.60 | 0.3s
+epoch  46/60 | train_loss(z)=0.4437 | val_mse=155712.55 val_mae=307.57 | 0.3s
+epoch  47/60 | train_loss(z)=0.4418 | val_mse=153893.89 val_mae=305.92 | 0.3s
+epoch  48/60 | train_loss(z)=0.4422 | val_mse=154528.34 val_mae=306.98 | 0.3s
+epoch  49/60 | train_loss(z)=0.4402 | val_mse=154508.64 val_mae=306.06 | 0.3s
+epoch  50/60 | train_loss(z)=0.4403 | val_mse=154422.77 val_mae=306.47 | 0.3s
+epoch  51/60 | train_loss(z)=0.4396 | val_mse=154226.06 val_mae=307.11 | 0.3s
+epoch  52/60 | train_loss(z)=0.4386 | val_mse=155496.58 val_mae=307.57 | 0.3s
+epoch  53/60 | train_loss(z)=0.4380 | val_mse=154293.78 val_mae=306.12 | 0.3s
+epoch  54/60 | train_loss(z)=0.4367 | val_mse=155226.59 val_mae=307.27 | 0.3s
+epoch  55/60 | train_loss(z)=0.4362 | val_mse=155313.34 val_mae=307.39 | 0.3s
+epoch  56/60 | train_loss(z)=0.4363 | val_mse=154664.89 val_mae=307.40 | 0.3s
+epoch  57/60 | train_loss(z)=0.4358 | val_mse=154731.14 val_mae=306.99 | 0.3s
+epoch  58/60 | train_loss(z)=0.4352 | val_mse=155254.95 val_mae=307.45 | 0.3s
+epoch  59/60 | train_loss(z)=0.4348 | val_mse=155376.14 val_mae=307.52 | 0.3s
+epoch  60/60 | train_loss(z)=0.4355 | val_mse=155721.55 val_mae=308.06 | 0.3s
+best epoch=2 | val_mse=136396.67 val_mae=286.89 | test_mse=140403.70 test_mae=288.74
+
+>>> 进度 18/30, 累计 4.0 分钟
+
+=== lstm | t_out=365 | seed=44 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 817,409
+epoch   1/60 | train_loss(z)=1.0626 | val_mse=250368.77 val_mae=397.64 | 0.3s *
+epoch   2/60 | train_loss(z)=0.7378 | val_mse=139753.41 val_mae=293.62 | 0.3s *
+epoch   3/60 | train_loss(z)=0.5982 | val_mse=158737.67 val_mae=313.83 | 0.3s
+epoch   4/60 | train_loss(z)=0.5732 | val_mse=147255.58 val_mae=302.21 | 0.3s
+epoch   5/60 | train_loss(z)=0.5584 | val_mse=144611.62 val_mae=297.99 | 0.3s
+epoch   6/60 | train_loss(z)=0.5502 | val_mse=147417.78 val_mae=300.74 | 0.3s
+epoch   7/60 | train_loss(z)=0.5427 | val_mse=143060.02 val_mae=295.39 | 0.3s
+epoch   8/60 | train_loss(z)=0.5436 | val_mse=147185.02 val_mae=299.87 | 0.3s
+epoch   9/60 | train_loss(z)=0.5318 | val_mse=153788.67 val_mae=308.85 | 0.3s
+epoch  10/60 | train_loss(z)=0.5232 | val_mse=153630.25 val_mae=303.56 | 0.3s
+epoch  11/60 | train_loss(z)=0.5192 | val_mse=145737.11 val_mae=299.41 | 0.3s
+epoch  12/60 | train_loss(z)=0.5151 | val_mse=162247.92 val_mae=312.27 | 0.3s
+epoch  13/60 | train_loss(z)=0.5128 | val_mse=153561.72 val_mae=305.92 | 0.3s
+epoch  14/60 | train_loss(z)=0.5101 | val_mse=154003.09 val_mae=307.84 | 0.3s
+epoch  15/60 | train_loss(z)=0.5111 | val_mse=146708.83 val_mae=300.14 | 0.3s
+epoch  16/60 | train_loss(z)=0.5034 | val_mse=146871.64 val_mae=299.27 | 0.3s
+epoch  17/60 | train_loss(z)=0.5011 | val_mse=150788.34 val_mae=303.76 | 0.3s
+epoch  18/60 | train_loss(z)=0.5090 | val_mse=152769.89 val_mae=304.74 | 0.3s
+epoch  19/60 | train_loss(z)=0.5049 | val_mse=151095.52 val_mae=304.79 | 0.3s
+epoch  20/60 | train_loss(z)=0.4970 | val_mse=149121.39 val_mae=302.25 | 0.3s
+epoch  21/60 | train_loss(z)=0.4903 | val_mse=157522.89 val_mae=307.37 | 0.3s
+epoch  22/60 | train_loss(z)=0.4870 | val_mse=154509.02 val_mae=306.97 | 0.3s
+epoch  23/60 | train_loss(z)=0.4842 | val_mse=156356.67 val_mae=309.41 | 0.3s
+epoch  24/60 | train_loss(z)=0.4829 | val_mse=152006.77 val_mae=306.42 | 0.3s
+epoch  25/60 | train_loss(z)=0.4803 | val_mse=153589.00 val_mae=306.46 | 0.3s
+epoch  26/60 | train_loss(z)=0.4779 | val_mse=150838.67 val_mae=305.81 | 0.3s
+epoch  27/60 | train_loss(z)=0.4825 | val_mse=153996.30 val_mae=308.05 | 0.3s
+epoch  28/60 | train_loss(z)=0.4754 | val_mse=156474.42 val_mae=312.45 | 0.3s
+epoch  29/60 | train_loss(z)=0.4685 | val_mse=160984.86 val_mae=315.12 | 0.3s
+epoch  30/60 | train_loss(z)=0.4696 | val_mse=153721.20 val_mae=308.53 | 0.3s
+epoch  31/60 | train_loss(z)=0.4681 | val_mse=150267.92 val_mae=304.67 | 0.3s
+epoch  32/60 | train_loss(z)=0.4632 | val_mse=149938.88 val_mae=305.05 | 0.3s
+epoch  33/60 | train_loss(z)=0.4579 | val_mse=157832.48 val_mae=312.75 | 0.3s
+epoch  34/60 | train_loss(z)=0.4549 | val_mse=156396.17 val_mae=309.72 | 0.3s
+epoch  35/60 | train_loss(z)=0.4557 | val_mse=152082.09 val_mae=306.85 | 0.3s
+epoch  36/60 | train_loss(z)=0.4516 | val_mse=151701.69 val_mae=303.63 | 0.3s
+epoch  37/60 | train_loss(z)=0.4484 | val_mse=154850.39 val_mae=306.69 | 0.3s
+epoch  38/60 | train_loss(z)=0.4457 | val_mse=159380.41 val_mae=311.07 | 0.3s
+epoch  39/60 | train_loss(z)=0.4446 | val_mse=154739.17 val_mae=308.24 | 0.3s
+epoch  40/60 | train_loss(z)=0.4439 | val_mse=158626.42 val_mae=310.34 | 0.3s
+epoch  41/60 | train_loss(z)=0.4396 | val_mse=161801.56 val_mae=313.81 | 0.3s
+epoch  42/60 | train_loss(z)=0.4377 | val_mse=164369.45 val_mae=314.85 | 0.3s
+epoch  43/60 | train_loss(z)=0.4362 | val_mse=160440.42 val_mae=311.97 | 0.3s
+epoch  44/60 | train_loss(z)=0.4353 | val_mse=159163.00 val_mae=310.84 | 0.3s
+epoch  45/60 | train_loss(z)=0.4345 | val_mse=161560.16 val_mae=312.91 | 0.3s
+epoch  46/60 | train_loss(z)=0.4320 | val_mse=160192.44 val_mae=311.77 | 0.3s
+epoch  47/60 | train_loss(z)=0.4300 | val_mse=161021.27 val_mae=312.12 | 0.3s
+epoch  48/60 | train_loss(z)=0.4286 | val_mse=159716.84 val_mae=311.92 | 0.3s
+epoch  49/60 | train_loss(z)=0.4274 | val_mse=165973.02 val_mae=315.39 | 0.3s
+epoch  50/60 | train_loss(z)=0.4281 | val_mse=162868.45 val_mae=312.77 | 0.3s
+epoch  51/60 | train_loss(z)=0.4269 | val_mse=163599.34 val_mae=313.66 | 0.3s
+epoch  52/60 | train_loss(z)=0.4257 | val_mse=164191.94 val_mae=314.24 | 0.3s
+epoch  53/60 | train_loss(z)=0.4252 | val_mse=165469.42 val_mae=315.24 | 0.3s
+epoch  54/60 | train_loss(z)=0.4248 | val_mse=165996.92 val_mae=315.39 | 0.3s
+epoch  55/60 | train_loss(z)=0.4250 | val_mse=163222.47 val_mae=313.78 | 0.3s
+epoch  56/60 | train_loss(z)=0.4248 | val_mse=164666.39 val_mae=315.07 | 0.3s
+epoch  57/60 | train_loss(z)=0.4245 | val_mse=164553.34 val_mae=314.61 | 0.3s
+epoch  58/60 | train_loss(z)=0.4244 | val_mse=164120.62 val_mae=314.45 | 0.3s
+epoch  59/60 | train_loss(z)=0.4235 | val_mse=164790.33 val_mae=315.05 | 0.3s
+epoch  60/60 | train_loss(z)=0.4243 | val_mse=164671.38 val_mae=314.64 | 0.3s
+best epoch=2 | val_mse=139753.41 val_mae=293.62 | test_mse=146612.72 test_mae=294.69
+
+>>> 进度 19/30, 累计 4.3 分钟
+
+=== lstm | t_out=365 | seed=45 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 817,409
+epoch   1/60 | train_loss(z)=0.9762 | val_mse=205300.72 val_mae=352.26 | 0.3s *
+epoch   2/60 | train_loss(z)=0.7112 | val_mse=135923.83 val_mae=284.70 | 0.3s *
+epoch   3/60 | train_loss(z)=0.5977 | val_mse=136598.42 val_mae=289.18 | 0.3s
+epoch   4/60 | train_loss(z)=0.5722 | val_mse=142700.81 val_mae=298.02 | 0.3s
+epoch   5/60 | train_loss(z)=0.5599 | val_mse=147317.06 val_mae=299.00 | 0.3s
+epoch   6/60 | train_loss(z)=0.5579 | val_mse=145603.02 val_mae=297.18 | 0.3s
+epoch   7/60 | train_loss(z)=0.5452 | val_mse=148455.03 val_mae=299.69 | 0.3s
+epoch   8/60 | train_loss(z)=0.5369 | val_mse=151071.16 val_mae=303.79 | 0.3s
+epoch   9/60 | train_loss(z)=0.5248 | val_mse=144823.78 val_mae=295.71 | 0.3s
+epoch  10/60 | train_loss(z)=0.5202 | val_mse=142804.70 val_mae=291.35 | 0.3s
+epoch  11/60 | train_loss(z)=0.5164 | val_mse=142615.30 val_mae=294.33 | 0.3s
+epoch  12/60 | train_loss(z)=0.5116 | val_mse=144322.36 val_mae=291.60 | 0.3s
+epoch  13/60 | train_loss(z)=0.5100 | val_mse=144393.17 val_mae=292.63 | 0.3s
+epoch  14/60 | train_loss(z)=0.5117 | val_mse=133932.34 val_mae=283.10 | 0.3s *
+epoch  15/60 | train_loss(z)=0.5059 | val_mse=137839.03 val_mae=286.34 | 0.3s
+epoch  16/60 | train_loss(z)=0.5025 | val_mse=143402.31 val_mae=290.68 | 0.3s
+epoch  17/60 | train_loss(z)=0.5029 | val_mse=133941.06 val_mae=282.79 | 0.3s
+epoch  18/60 | train_loss(z)=0.4986 | val_mse=139127.17 val_mae=288.30 | 0.3s
+epoch  19/60 | train_loss(z)=0.4972 | val_mse=139081.62 val_mae=290.14 | 0.3s
+epoch  20/60 | train_loss(z)=0.4938 | val_mse=140673.94 val_mae=290.34 | 0.3s
+epoch  21/60 | train_loss(z)=0.4915 | val_mse=139527.16 val_mae=289.47 | 0.3s
+epoch  22/60 | train_loss(z)=0.4877 | val_mse=141510.34 val_mae=290.34 | 0.3s
+epoch  23/60 | train_loss(z)=0.4847 | val_mse=143692.56 val_mae=291.96 | 0.3s
+epoch  24/60 | train_loss(z)=0.4828 | val_mse=142576.59 val_mae=291.98 | 0.3s
+epoch  25/60 | train_loss(z)=0.4803 | val_mse=145689.34 val_mae=295.80 | 0.3s
+epoch  26/60 | train_loss(z)=0.4767 | val_mse=145000.81 val_mae=295.34 | 0.3s
+epoch  27/60 | train_loss(z)=0.4745 | val_mse=142530.12 val_mae=293.84 | 0.3s
+epoch  28/60 | train_loss(z)=0.4718 | val_mse=143821.30 val_mae=294.53 | 0.3s
+epoch  29/60 | train_loss(z)=0.4713 | val_mse=146386.39 val_mae=297.91 | 0.3s
+epoch  30/60 | train_loss(z)=0.4697 | val_mse=150179.80 val_mae=301.27 | 0.3s
+epoch  31/60 | train_loss(z)=0.4661 | val_mse=150663.66 val_mae=300.59 | 0.3s
+epoch  32/60 | train_loss(z)=0.4609 | val_mse=151395.47 val_mae=303.11 | 0.3s
+epoch  33/60 | train_loss(z)=0.4586 | val_mse=152168.70 val_mae=303.82 | 0.3s
+epoch  34/60 | train_loss(z)=0.4546 | val_mse=150057.23 val_mae=301.78 | 0.3s
+epoch  35/60 | train_loss(z)=0.4559 | val_mse=152499.89 val_mae=302.74 | 0.3s
+epoch  36/60 | train_loss(z)=0.4512 | val_mse=148541.25 val_mae=300.14 | 0.3s
+epoch  37/60 | train_loss(z)=0.4491 | val_mse=150898.61 val_mae=302.43 | 0.3s
+epoch  38/60 | train_loss(z)=0.4483 | val_mse=151980.58 val_mae=304.42 | 0.3s
+epoch  39/60 | train_loss(z)=0.4441 | val_mse=151624.92 val_mae=303.36 | 0.3s
+epoch  40/60 | train_loss(z)=0.4412 | val_mse=151336.61 val_mae=303.40 | 0.3s
+epoch  41/60 | train_loss(z)=0.4384 | val_mse=152123.64 val_mae=303.26 | 0.3s
+epoch  42/60 | train_loss(z)=0.4374 | val_mse=152931.58 val_mae=305.33 | 0.3s
+epoch  43/60 | train_loss(z)=0.4361 | val_mse=156017.03 val_mae=308.31 | 0.3s
+epoch  44/60 | train_loss(z)=0.4353 | val_mse=152431.11 val_mae=304.19 | 0.3s
+epoch  45/60 | train_loss(z)=0.4328 | val_mse=152897.47 val_mae=304.42 | 0.3s
+epoch  46/60 | train_loss(z)=0.4322 | val_mse=154073.86 val_mae=304.88 | 0.3s
+epoch  47/60 | train_loss(z)=0.4305 | val_mse=156762.17 val_mae=309.09 | 0.3s
+epoch  48/60 | train_loss(z)=0.4311 | val_mse=156239.12 val_mae=308.18 | 0.3s
+epoch  49/60 | train_loss(z)=0.4297 | val_mse=155280.64 val_mae=307.35 | 0.3s
+epoch  50/60 | train_loss(z)=0.4295 | val_mse=155856.09 val_mae=307.66 | 0.3s
+epoch  51/60 | train_loss(z)=0.4272 | val_mse=156196.44 val_mae=307.68 | 0.3s
+epoch  52/60 | train_loss(z)=0.4271 | val_mse=155843.69 val_mae=308.17 | 0.3s
+epoch  53/60 | train_loss(z)=0.4266 | val_mse=156531.52 val_mae=308.01 | 0.3s
+epoch  54/60 | train_loss(z)=0.4268 | val_mse=156001.25 val_mae=307.67 | 0.3s
+epoch  55/60 | train_loss(z)=0.4255 | val_mse=155372.41 val_mae=306.89 | 0.3s
+epoch  56/60 | train_loss(z)=0.4250 | val_mse=155896.48 val_mae=307.70 | 0.3s
+epoch  57/60 | train_loss(z)=0.4254 | val_mse=155860.53 val_mae=307.44 | 0.3s
+epoch  58/60 | train_loss(z)=0.4251 | val_mse=155538.20 val_mae=306.96 | 0.3s
+epoch  59/60 | train_loss(z)=0.4254 | val_mse=155742.20 val_mae=307.38 | 0.3s
+epoch  60/60 | train_loss(z)=0.4246 | val_mse=155280.64 val_mae=306.81 | 0.3s
+best epoch=14 | val_mse=133932.34 val_mae=283.10 | test_mse=141199.03 test_mae=286.26
+
+>>> 进度 20/30, 累计 4.6 分钟
+
+=== lstm | t_out=365 | seed=46 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 817,409
+epoch   1/60 | train_loss(z)=1.0805 | val_mse=214207.50 val_mae=364.60 | 0.3s *
+epoch   2/60 | train_loss(z)=0.7817 | val_mse=142859.47 val_mae=294.06 | 0.3s *
+epoch   3/60 | train_loss(z)=0.6091 | val_mse=138708.38 val_mae=292.44 | 0.3s *
+epoch   4/60 | train_loss(z)=0.5769 | val_mse=138852.62 val_mae=289.62 | 0.3s
+epoch   5/60 | train_loss(z)=0.5614 | val_mse=146515.31 val_mae=301.25 | 0.3s
+epoch   6/60 | train_loss(z)=0.5546 | val_mse=156526.89 val_mae=310.09 | 0.3s
+epoch   7/60 | train_loss(z)=0.5465 | val_mse=147447.09 val_mae=299.08 | 0.3s
+epoch   8/60 | train_loss(z)=0.5368 | val_mse=143028.55 val_mae=295.17 | 0.3s
+epoch   9/60 | train_loss(z)=0.5287 | val_mse=147565.41 val_mae=298.19 | 0.3s
+epoch  10/60 | train_loss(z)=0.5246 | val_mse=144780.20 val_mae=293.31 | 0.3s
+epoch  11/60 | train_loss(z)=0.5231 | val_mse=147375.00 val_mae=296.53 | 0.3s
+epoch  12/60 | train_loss(z)=0.5151 | val_mse=151557.33 val_mae=299.61 | 0.3s
+epoch  13/60 | train_loss(z)=0.5099 | val_mse=146503.58 val_mae=296.87 | 0.3s
+epoch  14/60 | train_loss(z)=0.5098 | val_mse=146343.19 val_mae=296.99 | 0.3s
+epoch  15/60 | train_loss(z)=0.5041 | val_mse=148219.20 val_mae=297.96 | 0.3s
+epoch  16/60 | train_loss(z)=0.5029 | val_mse=147405.69 val_mae=297.30 | 0.3s
+epoch  17/60 | train_loss(z)=0.5015 | val_mse=148499.08 val_mae=299.26 | 0.3s
+epoch  18/60 | train_loss(z)=0.5060 | val_mse=143308.44 val_mae=292.88 | 0.3s
+epoch  19/60 | train_loss(z)=0.5009 | val_mse=143390.80 val_mae=293.28 | 0.3s
+epoch  20/60 | train_loss(z)=0.4944 | val_mse=151648.64 val_mae=300.62 | 0.3s
+epoch  21/60 | train_loss(z)=0.4909 | val_mse=154710.23 val_mae=304.66 | 0.3s
+epoch  22/60 | train_loss(z)=0.4898 | val_mse=153267.48 val_mae=303.07 | 0.3s
+epoch  23/60 | train_loss(z)=0.4898 | val_mse=154483.25 val_mae=306.86 | 0.3s
+epoch  24/60 | train_loss(z)=0.4857 | val_mse=155302.23 val_mae=308.07 | 0.3s
+epoch  25/60 | train_loss(z)=0.4840 | val_mse=158790.67 val_mae=307.09 | 0.3s
+epoch  26/60 | train_loss(z)=0.4828 | val_mse=156212.00 val_mae=307.35 | 0.3s
+epoch  27/60 | train_loss(z)=0.4784 | val_mse=163456.86 val_mae=317.78 | 0.3s
+epoch  28/60 | train_loss(z)=0.4769 | val_mse=154804.95 val_mae=307.17 | 0.3s
+epoch  29/60 | train_loss(z)=0.4739 | val_mse=159615.50 val_mae=311.95 | 0.3s
+epoch  30/60 | train_loss(z)=0.4726 | val_mse=161281.70 val_mae=312.23 | 0.3s
+epoch  31/60 | train_loss(z)=0.4709 | val_mse=160479.50 val_mae=312.75 | 0.3s
+epoch  32/60 | train_loss(z)=0.4705 | val_mse=167146.69 val_mae=320.17 | 0.3s
+epoch  33/60 | train_loss(z)=0.4665 | val_mse=163606.94 val_mae=315.54 | 0.3s
+epoch  34/60 | train_loss(z)=0.4628 | val_mse=162140.20 val_mae=314.45 | 0.3s
+epoch  35/60 | train_loss(z)=0.4597 | val_mse=164279.88 val_mae=317.19 | 0.3s
+epoch  36/60 | train_loss(z)=0.4581 | val_mse=160557.59 val_mae=312.99 | 0.3s
+epoch  37/60 | train_loss(z)=0.4547 | val_mse=168548.12 val_mae=319.56 | 0.3s
+epoch  38/60 | train_loss(z)=0.4543 | val_mse=167959.83 val_mae=321.42 | 0.3s
+epoch  39/60 | train_loss(z)=0.4550 | val_mse=166131.52 val_mae=317.92 | 0.3s
+epoch  40/60 | train_loss(z)=0.4517 | val_mse=167237.42 val_mae=320.02 | 0.3s
+epoch  41/60 | train_loss(z)=0.4495 | val_mse=166108.22 val_mae=319.98 | 0.3s
+epoch  42/60 | train_loss(z)=0.4475 | val_mse=167865.61 val_mae=320.48 | 0.3s
+epoch  43/60 | train_loss(z)=0.4452 | val_mse=168954.52 val_mae=322.66 | 0.3s
+epoch  44/60 | train_loss(z)=0.4435 | val_mse=167731.91 val_mae=320.52 | 0.3s
+epoch  45/60 | train_loss(z)=0.4432 | val_mse=169712.62 val_mae=321.76 | 0.3s
+epoch  46/60 | train_loss(z)=0.4413 | val_mse=170833.14 val_mae=323.27 | 0.3s
+epoch  47/60 | train_loss(z)=0.4401 | val_mse=172024.38 val_mae=323.71 | 0.3s
+epoch  48/60 | train_loss(z)=0.4397 | val_mse=171172.52 val_mae=323.67 | 0.3s
+epoch  49/60 | train_loss(z)=0.4386 | val_mse=172383.89 val_mae=324.03 | 0.3s
+epoch  50/60 | train_loss(z)=0.4380 | val_mse=170884.27 val_mae=322.07 | 0.3s
+epoch  51/60 | train_loss(z)=0.4370 | val_mse=171108.39 val_mae=323.25 | 0.3s
+epoch  52/60 | train_loss(z)=0.4364 | val_mse=171864.41 val_mae=323.82 | 0.3s
+epoch  53/60 | train_loss(z)=0.4355 | val_mse=171777.78 val_mae=323.71 | 0.3s
+epoch  54/60 | train_loss(z)=0.4346 | val_mse=171825.78 val_mae=323.48 | 0.3s
+epoch  55/60 | train_loss(z)=0.4347 | val_mse=171717.67 val_mae=323.33 | 0.3s
+epoch  56/60 | train_loss(z)=0.4347 | val_mse=172275.12 val_mae=324.00 | 0.3s
+epoch  57/60 | train_loss(z)=0.4338 | val_mse=171513.28 val_mae=323.18 | 0.3s
+epoch  58/60 | train_loss(z)=0.4345 | val_mse=171880.31 val_mae=323.76 | 0.3s
+epoch  59/60 | train_loss(z)=0.4349 | val_mse=172041.69 val_mae=323.78 | 0.3s
+epoch  60/60 | train_loss(z)=0.4342 | val_mse=172009.12 val_mae=323.81 | 0.3s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=3 | val_mse=138708.38 val_mae=292.44 | test_mse=145753.58 test_mae=293.61
+
+>>> 进度 21/30, 累计 5.0 分钟
+
+=== transformer | t_out=365 | seed=42 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,190,273
+epoch   1/60 | train_loss(z)=0.8696 | val_mse=153310.20 val_mae=302.59 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6105 | val_mse=162405.45 val_mae=318.97 | 0.4s
+epoch   3/60 | train_loss(z)=0.5797 | val_mse=154264.03 val_mae=311.01 | 0.4s
+epoch   4/60 | train_loss(z)=0.5701 | val_mse=163919.66 val_mae=318.04 | 0.4s
+epoch   5/60 | train_loss(z)=0.5573 | val_mse=157187.27 val_mae=310.40 | 0.4s
+epoch   6/60 | train_loss(z)=0.5568 | val_mse=164600.75 val_mae=319.60 | 0.4s
+epoch   7/60 | train_loss(z)=0.5495 | val_mse=177998.00 val_mae=331.31 | 0.4s
+epoch   8/60 | train_loss(z)=0.5379 | val_mse=153151.97 val_mae=304.91 | 0.4s *
+epoch   9/60 | train_loss(z)=0.5366 | val_mse=184884.42 val_mae=335.09 | 0.4s
+epoch  10/60 | train_loss(z)=0.5232 | val_mse=163171.47 val_mae=316.09 | 0.4s
+epoch  11/60 | train_loss(z)=0.5199 | val_mse=161034.66 val_mae=312.56 | 0.4s
+epoch  12/60 | train_loss(z)=0.5186 | val_mse=154660.64 val_mae=308.88 | 0.4s
+epoch  13/60 | train_loss(z)=0.5187 | val_mse=162352.70 val_mae=313.77 | 0.4s
+epoch  14/60 | train_loss(z)=0.5147 | val_mse=162616.50 val_mae=314.89 | 0.4s
+epoch  15/60 | train_loss(z)=0.5075 | val_mse=181233.09 val_mae=330.95 | 0.4s
+epoch  16/60 | train_loss(z)=0.5038 | val_mse=166586.64 val_mae=318.03 | 0.4s
+epoch  17/60 | train_loss(z)=0.5096 | val_mse=185742.08 val_mae=335.56 | 0.4s
+epoch  18/60 | train_loss(z)=0.5018 | val_mse=172784.03 val_mae=320.00 | 0.4s
+epoch  19/60 | train_loss(z)=0.4943 | val_mse=162554.95 val_mae=311.84 | 0.4s
+epoch  20/60 | train_loss(z)=0.4927 | val_mse=173033.42 val_mae=321.15 | 0.4s
+epoch  21/60 | train_loss(z)=0.4860 | val_mse=185537.45 val_mae=333.37 | 0.4s
+epoch  22/60 | train_loss(z)=0.4909 | val_mse=176118.61 val_mae=326.30 | 0.4s
+epoch  23/60 | train_loss(z)=0.4799 | val_mse=170205.02 val_mae=317.94 | 0.4s
+epoch  24/60 | train_loss(z)=0.4758 | val_mse=183338.81 val_mae=328.30 | 0.4s
+epoch  25/60 | train_loss(z)=0.4797 | val_mse=182717.11 val_mae=334.10 | 0.4s
+epoch  26/60 | train_loss(z)=0.4760 | val_mse=176949.42 val_mae=323.12 | 0.4s
+epoch  27/60 | train_loss(z)=0.4673 | val_mse=184865.84 val_mae=334.67 | 0.4s
+epoch  28/60 | train_loss(z)=0.4652 | val_mse=186924.02 val_mae=335.41 | 0.4s
+epoch  29/60 | train_loss(z)=0.4622 | val_mse=182441.16 val_mae=330.51 | 0.4s
+epoch  30/60 | train_loss(z)=0.4607 | val_mse=183490.56 val_mae=333.93 | 0.4s
+epoch  31/60 | train_loss(z)=0.4511 | val_mse=175928.62 val_mae=324.92 | 0.4s
+epoch  32/60 | train_loss(z)=0.4482 | val_mse=184148.05 val_mae=336.21 | 0.4s
+epoch  33/60 | train_loss(z)=0.4499 | val_mse=192333.48 val_mae=339.77 | 0.4s
+epoch  34/60 | train_loss(z)=0.4470 | val_mse=184699.17 val_mae=334.20 | 0.4s
+epoch  35/60 | train_loss(z)=0.4407 | val_mse=178989.27 val_mae=329.23 | 0.4s
+epoch  36/60 | train_loss(z)=0.4372 | val_mse=180158.14 val_mae=329.57 | 0.4s
+epoch  37/60 | train_loss(z)=0.4344 | val_mse=180411.55 val_mae=329.76 | 0.4s
+epoch  38/60 | train_loss(z)=0.4317 | val_mse=178975.09 val_mae=329.12 | 0.4s
+epoch  39/60 | train_loss(z)=0.4312 | val_mse=177179.31 val_mae=326.09 | 0.4s
+epoch  40/60 | train_loss(z)=0.4292 | val_mse=186084.42 val_mae=334.81 | 0.4s
+epoch  41/60 | train_loss(z)=0.4274 | val_mse=181589.48 val_mae=330.41 | 0.4s
+epoch  42/60 | train_loss(z)=0.4256 | val_mse=182523.39 val_mae=331.91 | 0.4s
+epoch  43/60 | train_loss(z)=0.4239 | val_mse=176573.55 val_mae=325.86 | 0.4s
+epoch  44/60 | train_loss(z)=0.4243 | val_mse=179377.52 val_mae=328.23 | 0.4s
+epoch  45/60 | train_loss(z)=0.4213 | val_mse=178523.64 val_mae=327.85 | 0.4s
+epoch  46/60 | train_loss(z)=0.4204 | val_mse=179599.77 val_mae=328.34 | 0.4s
+epoch  47/60 | train_loss(z)=0.4186 | val_mse=179684.12 val_mae=329.11 | 0.4s
+epoch  48/60 | train_loss(z)=0.4183 | val_mse=177795.08 val_mae=326.86 | 0.4s
+epoch  49/60 | train_loss(z)=0.4168 | val_mse=177269.28 val_mae=326.59 | 0.4s
+epoch  50/60 | train_loss(z)=0.4170 | val_mse=176926.08 val_mae=326.61 | 0.4s
+epoch  51/60 | train_loss(z)=0.4157 | val_mse=178603.27 val_mae=327.94 | 0.4s
+epoch  52/60 | train_loss(z)=0.4149 | val_mse=178162.08 val_mae=327.27 | 0.4s
+epoch  53/60 | train_loss(z)=0.4146 | val_mse=179689.38 val_mae=329.06 | 0.4s
+epoch  54/60 | train_loss(z)=0.4147 | val_mse=178671.64 val_mae=328.04 | 0.4s
+epoch  55/60 | train_loss(z)=0.4137 | val_mse=178826.78 val_mae=327.69 | 0.4s
+epoch  56/60 | train_loss(z)=0.4143 | val_mse=178299.09 val_mae=327.16 | 0.4s
+epoch  57/60 | train_loss(z)=0.4134 | val_mse=177682.94 val_mae=326.75 | 0.4s
+epoch  58/60 | train_loss(z)=0.4133 | val_mse=178322.66 val_mae=327.17 | 0.4s
+epoch  59/60 | train_loss(z)=0.4133 | val_mse=178584.11 val_mae=327.58 | 0.4s
+epoch  60/60 | train_loss(z)=0.4130 | val_mse=178131.16 val_mae=327.09 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=8 | val_mse=153151.97 val_mae=304.91 | test_mse=144121.45 test_mae=293.36
+
+>>> 进度 22/30, 累计 5.4 分钟
+
+=== transformer | t_out=365 | seed=43 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,190,273
+epoch   1/60 | train_loss(z)=1.0251 | val_mse=151643.78 val_mae=298.79 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6317 | val_mse=145471.53 val_mae=299.42 | 0.4s *
+epoch   3/60 | train_loss(z)=0.5834 | val_mse=191131.78 val_mae=347.45 | 0.4s
+epoch   4/60 | train_loss(z)=0.5756 | val_mse=150165.92 val_mae=304.91 | 0.4s
+epoch   5/60 | train_loss(z)=0.5665 | val_mse=242747.78 val_mae=389.51 | 0.4s
+epoch   6/60 | train_loss(z)=0.5668 | val_mse=172154.64 val_mae=321.74 | 0.4s
+epoch   7/60 | train_loss(z)=0.5479 | val_mse=189375.56 val_mae=340.39 | 0.4s
+epoch   8/60 | train_loss(z)=0.5403 | val_mse=167134.31 val_mae=315.20 | 0.4s
+epoch   9/60 | train_loss(z)=0.5428 | val_mse=161672.84 val_mae=309.94 | 0.4s
+epoch  10/60 | train_loss(z)=0.5394 | val_mse=192805.11 val_mae=339.48 | 0.4s
+epoch  11/60 | train_loss(z)=0.5292 | val_mse=181116.31 val_mae=329.42 | 0.4s
+epoch  12/60 | train_loss(z)=0.5214 | val_mse=175772.97 val_mae=324.39 | 0.4s
+epoch  13/60 | train_loss(z)=0.5179 | val_mse=187820.66 val_mae=333.97 | 0.4s
+epoch  14/60 | train_loss(z)=0.5205 | val_mse=170509.45 val_mae=324.19 | 0.4s
+epoch  15/60 | train_loss(z)=0.5140 | val_mse=171338.02 val_mae=319.59 | 0.4s
+epoch  16/60 | train_loss(z)=0.5114 | val_mse=169869.50 val_mae=322.02 | 0.4s
+epoch  17/60 | train_loss(z)=0.5048 | val_mse=169826.23 val_mae=318.37 | 0.4s
+epoch  18/60 | train_loss(z)=0.5015 | val_mse=167950.17 val_mae=318.99 | 0.4s
+epoch  19/60 | train_loss(z)=0.5066 | val_mse=162647.19 val_mae=312.17 | 0.4s
+epoch  20/60 | train_loss(z)=0.4997 | val_mse=167933.62 val_mae=320.69 | 0.4s
+epoch  21/60 | train_loss(z)=0.4941 | val_mse=174039.66 val_mae=324.52 | 0.4s
+epoch  22/60 | train_loss(z)=0.4948 | val_mse=181759.73 val_mae=330.17 | 0.4s
+epoch  23/60 | train_loss(z)=0.4866 | val_mse=160151.73 val_mae=312.14 | 0.4s
+epoch  24/60 | train_loss(z)=0.4803 | val_mse=164278.25 val_mae=314.73 | 0.4s
+epoch  25/60 | train_loss(z)=0.4797 | val_mse=162212.97 val_mae=315.17 | 0.4s
+epoch  26/60 | train_loss(z)=0.4725 | val_mse=156613.67 val_mae=307.69 | 0.4s
+epoch  27/60 | train_loss(z)=0.4672 | val_mse=158006.45 val_mae=311.37 | 0.4s
+epoch  28/60 | train_loss(z)=0.4623 | val_mse=159201.02 val_mae=311.29 | 0.4s
+epoch  29/60 | train_loss(z)=0.4583 | val_mse=151813.45 val_mae=303.74 | 0.4s
+epoch  30/60 | train_loss(z)=0.4621 | val_mse=152122.55 val_mae=305.99 | 0.4s
+epoch  31/60 | train_loss(z)=0.4646 | val_mse=170991.75 val_mae=325.31 | 0.4s
+epoch  32/60 | train_loss(z)=0.4522 | val_mse=160783.84 val_mae=312.89 | 0.4s
+epoch  33/60 | train_loss(z)=0.4500 | val_mse=155937.12 val_mae=309.31 | 0.4s
+epoch  34/60 | train_loss(z)=0.4479 | val_mse=162049.56 val_mae=315.69 | 0.4s
+epoch  35/60 | train_loss(z)=0.4438 | val_mse=168809.19 val_mae=323.95 | 0.4s
+epoch  36/60 | train_loss(z)=0.4391 | val_mse=157110.34 val_mae=310.15 | 0.4s
+epoch  37/60 | train_loss(z)=0.4365 | val_mse=158844.78 val_mae=313.02 | 0.4s
+epoch  38/60 | train_loss(z)=0.4347 | val_mse=161379.59 val_mae=314.23 | 0.4s
+epoch  39/60 | train_loss(z)=0.4345 | val_mse=163446.78 val_mae=317.84 | 0.4s
+epoch  40/60 | train_loss(z)=0.4317 | val_mse=161531.70 val_mae=315.64 | 0.4s
+epoch  41/60 | train_loss(z)=0.4289 | val_mse=160655.41 val_mae=314.61 | 0.4s
+epoch  42/60 | train_loss(z)=0.4277 | val_mse=158816.31 val_mae=311.76 | 0.4s
+epoch  43/60 | train_loss(z)=0.4256 | val_mse=157442.27 val_mae=311.12 | 0.4s
+epoch  44/60 | train_loss(z)=0.4234 | val_mse=159782.89 val_mae=312.42 | 0.4s
+epoch  45/60 | train_loss(z)=0.4216 | val_mse=157604.30 val_mae=310.80 | 0.4s
+epoch  46/60 | train_loss(z)=0.4210 | val_mse=158362.67 val_mae=311.36 | 0.4s
+epoch  47/60 | train_loss(z)=0.4205 | val_mse=157974.98 val_mae=311.05 | 0.4s
+epoch  48/60 | train_loss(z)=0.4185 | val_mse=160072.58 val_mae=313.28 | 0.4s
+epoch  49/60 | train_loss(z)=0.4175 | val_mse=159672.47 val_mae=312.36 | 0.4s
+epoch  50/60 | train_loss(z)=0.4177 | val_mse=156942.03 val_mae=310.26 | 0.4s
+epoch  51/60 | train_loss(z)=0.4172 | val_mse=158174.11 val_mae=311.22 | 0.4s
+epoch  52/60 | train_loss(z)=0.4160 | val_mse=159213.69 val_mae=312.27 | 0.4s
+epoch  53/60 | train_loss(z)=0.4146 | val_mse=158070.45 val_mae=310.85 | 0.4s
+epoch  54/60 | train_loss(z)=0.4148 | val_mse=160016.53 val_mae=312.91 | 0.4s
+epoch  55/60 | train_loss(z)=0.4147 | val_mse=160172.72 val_mae=313.14 | 0.4s
+epoch  56/60 | train_loss(z)=0.4144 | val_mse=159008.89 val_mae=312.09 | 0.4s
+epoch  57/60 | train_loss(z)=0.4142 | val_mse=159230.05 val_mae=312.39 | 0.4s
+epoch  58/60 | train_loss(z)=0.4136 | val_mse=158593.62 val_mae=311.46 | 0.4s
+epoch  59/60 | train_loss(z)=0.4135 | val_mse=158617.28 val_mae=311.66 | 0.4s
+epoch  60/60 | train_loss(z)=0.4138 | val_mse=158582.06 val_mae=311.61 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=2 | val_mse=145471.53 val_mae=299.42 | test_mse=145713.23 test_mae=297.14
+
+>>> 进度 23/30, 累计 5.8 分钟
+
+=== transformer | t_out=365 | seed=44 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,190,273
+epoch   1/60 | train_loss(z)=0.8770 | val_mse=135126.80 val_mae=280.91 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6045 | val_mse=161040.66 val_mae=318.30 | 0.4s
+epoch   3/60 | train_loss(z)=0.5805 | val_mse=147556.48 val_mae=299.80 | 0.4s
+epoch   4/60 | train_loss(z)=0.5686 | val_mse=160281.61 val_mae=314.84 | 0.4s
+epoch   5/60 | train_loss(z)=0.5594 | val_mse=153194.55 val_mae=308.80 | 0.4s
+epoch   6/60 | train_loss(z)=0.5521 | val_mse=166230.48 val_mae=324.59 | 0.4s
+epoch   7/60 | train_loss(z)=0.5370 | val_mse=168262.88 val_mae=323.40 | 0.4s
+epoch   8/60 | train_loss(z)=0.5388 | val_mse=156103.39 val_mae=309.22 | 0.4s
+epoch   9/60 | train_loss(z)=0.5480 | val_mse=160457.30 val_mae=313.77 | 0.4s
+epoch  10/60 | train_loss(z)=0.5347 | val_mse=151263.83 val_mae=304.12 | 0.4s
+epoch  11/60 | train_loss(z)=0.5252 | val_mse=157398.64 val_mae=309.71 | 0.4s
+epoch  12/60 | train_loss(z)=0.5177 | val_mse=142162.70 val_mae=293.57 | 0.4s
+epoch  13/60 | train_loss(z)=0.5193 | val_mse=161135.41 val_mae=316.84 | 0.4s
+epoch  14/60 | train_loss(z)=0.5132 | val_mse=149317.89 val_mae=303.14 | 0.4s
+epoch  15/60 | train_loss(z)=0.5136 | val_mse=138564.84 val_mae=288.25 | 0.4s
+epoch  16/60 | train_loss(z)=0.5137 | val_mse=150516.03 val_mae=303.26 | 0.4s
+epoch  17/60 | train_loss(z)=0.5051 | val_mse=152857.05 val_mae=301.51 | 0.4s
+epoch  18/60 | train_loss(z)=0.5008 | val_mse=150860.30 val_mae=302.78 | 0.4s
+epoch  19/60 | train_loss(z)=0.5024 | val_mse=149759.95 val_mae=303.12 | 0.4s
+epoch  20/60 | train_loss(z)=0.4999 | val_mse=145401.98 val_mae=299.68 | 0.4s
+epoch  21/60 | train_loss(z)=0.4941 | val_mse=147409.64 val_mae=298.19 | 0.4s
+epoch  22/60 | train_loss(z)=0.4867 | val_mse=158561.58 val_mae=311.44 | 0.4s
+epoch  23/60 | train_loss(z)=0.4877 | val_mse=152558.12 val_mae=302.97 | 0.4s
+epoch  24/60 | train_loss(z)=0.4911 | val_mse=148459.86 val_mae=300.91 | 0.4s
+epoch  25/60 | train_loss(z)=0.4835 | val_mse=151374.14 val_mae=302.95 | 0.4s
+epoch  26/60 | train_loss(z)=0.4804 | val_mse=150813.02 val_mae=301.26 | 0.4s
+epoch  27/60 | train_loss(z)=0.4769 | val_mse=144885.75 val_mae=294.85 | 0.4s
+epoch  28/60 | train_loss(z)=0.4753 | val_mse=158080.28 val_mae=310.85 | 0.4s
+epoch  29/60 | train_loss(z)=0.4762 | val_mse=151400.88 val_mae=302.28 | 0.4s
+epoch  30/60 | train_loss(z)=0.4637 | val_mse=154920.73 val_mae=303.53 | 0.4s
+epoch  31/60 | train_loss(z)=0.4610 | val_mse=151480.88 val_mae=302.23 | 0.4s
+epoch  32/60 | train_loss(z)=0.4674 | val_mse=155388.88 val_mae=307.40 | 0.4s
+epoch  33/60 | train_loss(z)=0.4617 | val_mse=148678.38 val_mae=297.54 | 0.4s
+epoch  34/60 | train_loss(z)=0.4601 | val_mse=150727.69 val_mae=299.68 | 0.4s
+epoch  35/60 | train_loss(z)=0.4529 | val_mse=152516.27 val_mae=302.46 | 0.4s
+epoch  36/60 | train_loss(z)=0.4473 | val_mse=154140.44 val_mae=302.44 | 0.4s
+epoch  37/60 | train_loss(z)=0.4464 | val_mse=148492.44 val_mae=298.04 | 0.4s
+epoch  38/60 | train_loss(z)=0.4445 | val_mse=153701.98 val_mae=302.27 | 0.4s
+epoch  39/60 | train_loss(z)=0.4403 | val_mse=151549.88 val_mae=300.35 | 0.4s
+epoch  40/60 | train_loss(z)=0.4385 | val_mse=156592.08 val_mae=306.35 | 0.4s
+epoch  41/60 | train_loss(z)=0.4386 | val_mse=152094.22 val_mae=301.64 | 0.4s
+epoch  42/60 | train_loss(z)=0.4344 | val_mse=153536.23 val_mae=302.29 | 0.4s
+epoch  43/60 | train_loss(z)=0.4334 | val_mse=152471.39 val_mae=301.24 | 0.4s
+epoch  44/60 | train_loss(z)=0.4311 | val_mse=157245.69 val_mae=306.50 | 0.4s
+epoch  45/60 | train_loss(z)=0.4297 | val_mse=156620.56 val_mae=304.97 | 0.4s
+epoch  46/60 | train_loss(z)=0.4314 | val_mse=156194.09 val_mae=304.43 | 0.4s
+epoch  47/60 | train_loss(z)=0.4293 | val_mse=156028.31 val_mae=305.51 | 0.4s
+epoch  48/60 | train_loss(z)=0.4287 | val_mse=156733.53 val_mae=305.16 | 0.4s
+epoch  49/60 | train_loss(z)=0.4242 | val_mse=156791.36 val_mae=305.78 | 0.4s
+epoch  50/60 | train_loss(z)=0.4245 | val_mse=160235.09 val_mae=308.71 | 0.4s
+epoch  51/60 | train_loss(z)=0.4237 | val_mse=157075.73 val_mae=305.93 | 0.4s
+epoch  52/60 | train_loss(z)=0.4243 | val_mse=157316.42 val_mae=305.78 | 0.4s
+epoch  53/60 | train_loss(z)=0.4223 | val_mse=157934.81 val_mae=306.58 | 0.4s
+epoch  54/60 | train_loss(z)=0.4223 | val_mse=158157.53 val_mae=306.60 | 0.4s
+epoch  55/60 | train_loss(z)=0.4219 | val_mse=157837.17 val_mae=306.15 | 0.4s
+epoch  56/60 | train_loss(z)=0.4208 | val_mse=158152.41 val_mae=306.47 | 0.4s
+epoch  57/60 | train_loss(z)=0.4205 | val_mse=158744.12 val_mae=307.12 | 0.4s
+epoch  58/60 | train_loss(z)=0.4210 | val_mse=158250.50 val_mae=306.65 | 0.4s
+epoch  59/60 | train_loss(z)=0.4208 | val_mse=158279.84 val_mae=306.63 | 0.4s
+epoch  60/60 | train_loss(z)=0.4200 | val_mse=158190.00 val_mae=306.51 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=1 | val_mse=135126.80 val_mae=280.91 | test_mse=146810.86 test_mae=295.06
+
+>>> 进度 24/30, 累计 6.1 分钟
+
+=== transformer | t_out=365 | seed=45 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,190,273
+epoch   1/60 | train_loss(z)=0.8980 | val_mse=161337.14 val_mae=312.08 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6129 | val_mse=154543.84 val_mae=309.00 | 0.4s *
+epoch   3/60 | train_loss(z)=0.5814 | val_mse=163673.30 val_mae=320.63 | 0.4s
+epoch   4/60 | train_loss(z)=0.5689 | val_mse=150816.89 val_mae=304.79 | 0.4s *
+epoch   5/60 | train_loss(z)=0.5651 | val_mse=137730.03 val_mae=287.06 | 0.4s *
+epoch   6/60 | train_loss(z)=0.5579 | val_mse=144403.66 val_mae=298.20 | 0.4s
+epoch   7/60 | train_loss(z)=0.5431 | val_mse=158985.55 val_mae=313.57 | 0.4s
+epoch   8/60 | train_loss(z)=0.5421 | val_mse=147025.95 val_mae=299.79 | 0.4s
+epoch   9/60 | train_loss(z)=0.5333 | val_mse=162415.20 val_mae=318.46 | 0.4s
+epoch  10/60 | train_loss(z)=0.5277 | val_mse=161287.33 val_mae=315.35 | 0.4s
+epoch  11/60 | train_loss(z)=0.5302 | val_mse=139275.56 val_mae=291.39 | 0.4s
+epoch  12/60 | train_loss(z)=0.5173 | val_mse=147171.72 val_mae=301.00 | 0.4s
+epoch  13/60 | train_loss(z)=0.5103 | val_mse=141540.16 val_mae=295.37 | 0.4s
+epoch  14/60 | train_loss(z)=0.5114 | val_mse=139600.75 val_mae=290.81 | 0.4s
+epoch  15/60 | train_loss(z)=0.5067 | val_mse=139591.28 val_mae=291.66 | 0.4s
+epoch  16/60 | train_loss(z)=0.5033 | val_mse=136662.97 val_mae=287.43 | 0.4s *
+epoch  17/60 | train_loss(z)=0.5002 | val_mse=141106.78 val_mae=293.09 | 0.4s
+epoch  18/60 | train_loss(z)=0.4982 | val_mse=141173.88 val_mae=293.33 | 0.4s
+epoch  19/60 | train_loss(z)=0.4950 | val_mse=137592.38 val_mae=288.27 | 0.4s
+epoch  20/60 | train_loss(z)=0.4892 | val_mse=138698.14 val_mae=287.49 | 0.4s
+epoch  21/60 | train_loss(z)=0.4858 | val_mse=144673.11 val_mae=295.50 | 0.4s
+epoch  22/60 | train_loss(z)=0.4864 | val_mse=138211.61 val_mae=288.32 | 0.4s
+epoch  23/60 | train_loss(z)=0.4845 | val_mse=139492.14 val_mae=290.97 | 0.4s
+epoch  24/60 | train_loss(z)=0.4719 | val_mse=141096.12 val_mae=291.66 | 0.4s
+epoch  25/60 | train_loss(z)=0.4645 | val_mse=141240.94 val_mae=293.92 | 0.4s
+epoch  26/60 | train_loss(z)=0.4603 | val_mse=140849.06 val_mae=292.87 | 0.4s
+epoch  27/60 | train_loss(z)=0.4588 | val_mse=146859.78 val_mae=299.56 | 0.4s
+epoch  28/60 | train_loss(z)=0.4574 | val_mse=147921.06 val_mae=300.30 | 0.4s
+epoch  29/60 | train_loss(z)=0.4506 | val_mse=151954.59 val_mae=306.51 | 0.4s
+epoch  30/60 | train_loss(z)=0.4500 | val_mse=142760.59 val_mae=294.61 | 0.4s
+epoch  31/60 | train_loss(z)=0.4464 | val_mse=147830.30 val_mae=300.97 | 0.4s
+epoch  32/60 | train_loss(z)=0.4389 | val_mse=150269.97 val_mae=304.55 | 0.4s
+epoch  33/60 | train_loss(z)=0.4400 | val_mse=149284.02 val_mae=303.26 | 0.4s
+epoch  34/60 | train_loss(z)=0.4338 | val_mse=152211.28 val_mae=305.56 | 0.4s
+epoch  35/60 | train_loss(z)=0.4280 | val_mse=152321.25 val_mae=307.53 | 0.4s
+epoch  36/60 | train_loss(z)=0.4279 | val_mse=152378.81 val_mae=307.67 | 0.4s
+epoch  37/60 | train_loss(z)=0.4252 | val_mse=155588.42 val_mae=310.38 | 0.4s
+epoch  38/60 | train_loss(z)=0.4218 | val_mse=154465.41 val_mae=310.66 | 0.4s
+epoch  39/60 | train_loss(z)=0.4195 | val_mse=157414.84 val_mae=313.16 | 0.4s
+epoch  40/60 | train_loss(z)=0.4209 | val_mse=153706.25 val_mae=308.34 | 0.4s
+epoch  41/60 | train_loss(z)=0.4178 | val_mse=158042.47 val_mae=313.95 | 0.4s
+epoch  42/60 | train_loss(z)=0.4154 | val_mse=155397.16 val_mae=311.47 | 0.4s
+epoch  43/60 | train_loss(z)=0.4126 | val_mse=157739.41 val_mae=312.75 | 0.4s
+epoch  44/60 | train_loss(z)=0.4106 | val_mse=156821.47 val_mae=312.31 | 0.4s
+epoch  45/60 | train_loss(z)=0.4091 | val_mse=158749.89 val_mae=314.22 | 0.4s
+epoch  46/60 | train_loss(z)=0.4081 | val_mse=159041.50 val_mae=314.61 | 0.4s
+epoch  47/60 | train_loss(z)=0.4061 | val_mse=159543.98 val_mae=314.93 | 0.4s
+epoch  48/60 | train_loss(z)=0.4062 | val_mse=160821.28 val_mae=316.14 | 0.4s
+epoch  49/60 | train_loss(z)=0.4055 | val_mse=159458.28 val_mae=314.75 | 0.4s
+epoch  50/60 | train_loss(z)=0.4036 | val_mse=161195.36 val_mae=316.55 | 0.4s
+epoch  51/60 | train_loss(z)=0.4041 | val_mse=159792.94 val_mae=315.43 | 0.4s
+epoch  52/60 | train_loss(z)=0.4029 | val_mse=160499.69 val_mae=315.37 | 0.4s
+epoch  53/60 | train_loss(z)=0.4023 | val_mse=161585.72 val_mae=316.37 | 0.4s
+epoch  54/60 | train_loss(z)=0.4019 | val_mse=160852.69 val_mae=315.88 | 0.4s
+epoch  55/60 | train_loss(z)=0.4021 | val_mse=161842.23 val_mae=316.26 | 0.4s
+epoch  56/60 | train_loss(z)=0.4014 | val_mse=161091.77 val_mae=315.64 | 0.4s
+epoch  57/60 | train_loss(z)=0.4010 | val_mse=160826.44 val_mae=315.58 | 0.4s
+epoch  58/60 | train_loss(z)=0.4006 | val_mse=161439.44 val_mae=316.17 | 0.4s
+epoch  59/60 | train_loss(z)=0.4014 | val_mse=161327.20 val_mae=316.03 | 0.4s
+epoch  60/60 | train_loss(z)=0.4010 | val_mse=161493.72 val_mae=316.05 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\transformer.py:55: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=16 | val_mse=136662.97 val_mae=287.43 | test_mse=147753.36 test_mae=293.07
+
+>>> 进度 25/30, 累计 6.5 分钟
+
+=== transformer | t_out=365 | seed=46 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,190,273
+epoch   1/60 | train_loss(z)=0.9002 | val_mse=142415.75 val_mae=290.78 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6121 | val_mse=135124.72 val_mae=286.23 | 0.4s *
+epoch   3/60 | train_loss(z)=0.5775 | val_mse=166574.33 val_mae=321.87 | 0.4s
+epoch   4/60 | train_loss(z)=0.5694 | val_mse=140885.17 val_mae=293.12 | 0.4s
+epoch   5/60 | train_loss(z)=0.5631 | val_mse=160939.02 val_mae=315.33 | 0.4s
+epoch   6/60 | train_loss(z)=0.5487 | val_mse=160635.70 val_mae=312.59 | 0.4s
+epoch   7/60 | train_loss(z)=0.5402 | val_mse=156353.12 val_mae=309.07 | 0.4s
+epoch   8/60 | train_loss(z)=0.5348 | val_mse=148721.53 val_mae=301.98 | 0.4s
+epoch   9/60 | train_loss(z)=0.5286 | val_mse=153210.81 val_mae=304.88 | 0.4s
+epoch  10/60 | train_loss(z)=0.5372 | val_mse=167715.42 val_mae=317.60 | 0.4s
+epoch  11/60 | train_loss(z)=0.5282 | val_mse=160284.70 val_mae=312.35 | 0.4s
+epoch  12/60 | train_loss(z)=0.5185 | val_mse=162497.00 val_mae=317.72 | 0.4s
+epoch  13/60 | train_loss(z)=0.5132 | val_mse=160784.81 val_mae=314.86 | 0.4s
+epoch  14/60 | train_loss(z)=0.5128 | val_mse=173358.20 val_mae=323.13 | 0.4s
+epoch  15/60 | train_loss(z)=0.5101 | val_mse=178619.70 val_mae=330.12 | 0.4s
+epoch  16/60 | train_loss(z)=0.5088 | val_mse=170725.67 val_mae=323.84 | 0.4s
+epoch  17/60 | train_loss(z)=0.5053 | val_mse=166742.02 val_mae=320.37 | 0.4s
+epoch  18/60 | train_loss(z)=0.5031 | val_mse=157907.94 val_mae=311.49 | 0.4s
+epoch  19/60 | train_loss(z)=0.5026 | val_mse=161271.62 val_mae=314.33 | 0.4s
+epoch  20/60 | train_loss(z)=0.4998 | val_mse=167719.75 val_mae=317.84 | 0.4s
+epoch  21/60 | train_loss(z)=0.4924 | val_mse=173882.36 val_mae=325.17 | 0.4s
+epoch  22/60 | train_loss(z)=0.4905 | val_mse=170218.81 val_mae=323.09 | 0.4s
+epoch  23/60 | train_loss(z)=0.4873 | val_mse=162700.11 val_mae=314.82 | 0.4s
+epoch  24/60 | train_loss(z)=0.4787 | val_mse=165769.27 val_mae=318.15 | 0.4s
+epoch  25/60 | train_loss(z)=0.4759 | val_mse=179302.98 val_mae=328.41 | 0.4s
+epoch  26/60 | train_loss(z)=0.4787 | val_mse=183328.09 val_mae=332.99 | 0.4s
+epoch  27/60 | train_loss(z)=0.4734 | val_mse=165482.86 val_mae=317.77 | 0.4s
+epoch  28/60 | train_loss(z)=0.4658 | val_mse=168691.67 val_mae=319.55 | 0.4s
+epoch  29/60 | train_loss(z)=0.4583 | val_mse=173815.22 val_mae=324.27 | 0.4s
+epoch  30/60 | train_loss(z)=0.4551 | val_mse=155484.97 val_mae=309.19 | 0.4s
+epoch  31/60 | train_loss(z)=0.4620 | val_mse=177670.55 val_mae=332.61 | 0.4s
+epoch  32/60 | train_loss(z)=0.4573 | val_mse=171901.23 val_mae=323.73 | 0.4s
+epoch  33/60 | train_loss(z)=0.4475 | val_mse=169474.91 val_mae=321.73 | 0.4s
+epoch  34/60 | train_loss(z)=0.4435 | val_mse=171337.44 val_mae=322.72 | 0.4s
+epoch  35/60 | train_loss(z)=0.4410 | val_mse=176608.36 val_mae=327.84 | 0.4s
+epoch  36/60 | train_loss(z)=0.4385 | val_mse=175422.97 val_mae=324.11 | 0.4s
+epoch  37/60 | train_loss(z)=0.4351 | val_mse=173055.30 val_mae=324.35 | 0.4s
+epoch  38/60 | train_loss(z)=0.4340 | val_mse=171465.38 val_mae=323.25 | 0.4s
+epoch  39/60 | train_loss(z)=0.4296 | val_mse=172709.66 val_mae=323.81 | 0.4s
+epoch  40/60 | train_loss(z)=0.4274 | val_mse=173507.98 val_mae=325.09 | 0.4s
+epoch  41/60 | train_loss(z)=0.4249 | val_mse=174019.58 val_mae=324.86 | 0.4s
+epoch  42/60 | train_loss(z)=0.4255 | val_mse=176945.42 val_mae=324.67 | 0.4s
+epoch  43/60 | train_loss(z)=0.4238 | val_mse=174749.59 val_mae=326.37 | 0.4s
+epoch  44/60 | train_loss(z)=0.4201 | val_mse=176320.88 val_mae=327.32 | 0.4s
+epoch  45/60 | train_loss(z)=0.4195 | val_mse=176534.25 val_mae=327.03 | 0.4s
+epoch  46/60 | train_loss(z)=0.4197 | val_mse=175232.11 val_mae=326.27 | 0.4s
+epoch  47/60 | train_loss(z)=0.4199 | val_mse=177836.67 val_mae=327.83 | 0.4s
+epoch  48/60 | train_loss(z)=0.4193 | val_mse=181871.67 val_mae=331.15 | 0.4s
+epoch  49/60 | train_loss(z)=0.4170 | val_mse=174668.11 val_mae=325.51 | 0.4s
+epoch  50/60 | train_loss(z)=0.4159 | val_mse=176773.97 val_mae=326.90 | 0.4s
+epoch  51/60 | train_loss(z)=0.4161 | val_mse=176456.09 val_mae=326.30 | 0.4s
+epoch  52/60 | train_loss(z)=0.4150 | val_mse=177626.69 val_mae=327.35 | 0.4s
+epoch  53/60 | train_loss(z)=0.4147 | val_mse=175476.66 val_mae=325.97 | 0.4s
+epoch  54/60 | train_loss(z)=0.4137 | val_mse=177098.55 val_mae=326.91 | 0.4s
+epoch  55/60 | train_loss(z)=0.4139 | val_mse=177965.62 val_mae=327.69 | 0.4s
+epoch  56/60 | train_loss(z)=0.4133 | val_mse=176116.56 val_mae=326.42 | 0.4s
+epoch  57/60 | train_loss(z)=0.4130 | val_mse=177877.69 val_mae=328.05 | 0.4s
+epoch  58/60 | train_loss(z)=0.4129 | val_mse=177964.95 val_mae=327.89 | 0.4s
+epoch  59/60 | train_loss(z)=0.4129 | val_mse=177134.95 val_mae=327.15 | 0.4s
+epoch  60/60 | train_loss(z)=0.4131 | val_mse=177099.80 val_mae=326.98 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=2 | val_mse=135124.72 val_mae=286.23 | test_mse=143986.23 test_mae=292.72
+
+>>> 进度 26/30, 累计 6.9 分钟
+
+=== cnn_transformer | t_out=365 | seed=42 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,235,073
+epoch   1/60 | train_loss(z)=0.9097 | val_mse=179569.09 val_mae=333.26 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6360 | val_mse=138569.92 val_mae=289.27 | 0.4s *
+epoch   3/60 | train_loss(z)=0.5947 | val_mse=144689.67 val_mae=300.44 | 0.4s
+epoch   4/60 | train_loss(z)=0.5810 | val_mse=150414.53 val_mae=307.87 | 0.4s
+epoch   5/60 | train_loss(z)=0.5743 | val_mse=145608.11 val_mae=301.04 | 0.4s
+epoch   6/60 | train_loss(z)=0.5636 | val_mse=146389.53 val_mae=298.45 | 0.4s
+epoch   7/60 | train_loss(z)=0.5653 | val_mse=133470.73 val_mae=283.48 | 0.4s *
+epoch   8/60 | train_loss(z)=0.5526 | val_mse=148079.91 val_mae=298.66 | 0.4s
+epoch   9/60 | train_loss(z)=0.5384 | val_mse=159086.19 val_mae=310.27 | 0.4s
+epoch  10/60 | train_loss(z)=0.5307 | val_mse=145826.19 val_mae=296.35 | 0.4s
+epoch  11/60 | train_loss(z)=0.5253 | val_mse=151747.08 val_mae=300.83 | 0.4s
+epoch  12/60 | train_loss(z)=0.5243 | val_mse=135269.61 val_mae=285.43 | 0.4s
+epoch  13/60 | train_loss(z)=0.5236 | val_mse=146557.33 val_mae=297.78 | 0.4s
+epoch  14/60 | train_loss(z)=0.5210 | val_mse=143577.22 val_mae=296.60 | 0.4s
+epoch  15/60 | train_loss(z)=0.5140 | val_mse=143803.39 val_mae=294.75 | 0.4s
+epoch  16/60 | train_loss(z)=0.5134 | val_mse=141434.59 val_mae=290.99 | 0.4s
+epoch  17/60 | train_loss(z)=0.5107 | val_mse=133285.22 val_mae=282.31 | 0.4s *
+epoch  18/60 | train_loss(z)=0.5083 | val_mse=132478.02 val_mae=282.71 | 0.4s *
+epoch  19/60 | train_loss(z)=0.5091 | val_mse=144445.03 val_mae=295.06 | 0.4s
+epoch  20/60 | train_loss(z)=0.5040 | val_mse=145856.52 val_mae=297.49 | 0.4s
+epoch  21/60 | train_loss(z)=0.5014 | val_mse=137546.34 val_mae=290.07 | 0.4s
+epoch  22/60 | train_loss(z)=0.5003 | val_mse=146703.75 val_mae=298.79 | 0.4s
+epoch  23/60 | train_loss(z)=0.4923 | val_mse=134922.59 val_mae=285.93 | 0.4s
+epoch  24/60 | train_loss(z)=0.4866 | val_mse=139384.64 val_mae=291.50 | 0.4s
+epoch  25/60 | train_loss(z)=0.4866 | val_mse=138547.78 val_mae=290.52 | 0.4s
+epoch  26/60 | train_loss(z)=0.4821 | val_mse=140837.14 val_mae=293.05 | 0.4s
+epoch  27/60 | train_loss(z)=0.4752 | val_mse=149916.28 val_mae=302.93 | 0.4s
+epoch  28/60 | train_loss(z)=0.4704 | val_mse=146543.72 val_mae=300.15 | 0.4s
+epoch  29/60 | train_loss(z)=0.4652 | val_mse=145936.86 val_mae=300.98 | 0.4s
+epoch  30/60 | train_loss(z)=0.4604 | val_mse=150584.62 val_mae=302.79 | 0.4s
+epoch  31/60 | train_loss(z)=0.4573 | val_mse=150370.23 val_mae=305.05 | 0.4s
+epoch  32/60 | train_loss(z)=0.4555 | val_mse=149986.28 val_mae=304.92 | 0.4s
+epoch  33/60 | train_loss(z)=0.4494 | val_mse=150456.27 val_mae=304.05 | 0.4s
+epoch  34/60 | train_loss(z)=0.4464 | val_mse=151653.16 val_mae=305.23 | 0.4s
+epoch  35/60 | train_loss(z)=0.4452 | val_mse=154698.78 val_mae=307.67 | 0.4s
+epoch  36/60 | train_loss(z)=0.4397 | val_mse=154832.48 val_mae=309.13 | 0.4s
+epoch  37/60 | train_loss(z)=0.4357 | val_mse=156583.31 val_mae=310.74 | 0.4s
+epoch  38/60 | train_loss(z)=0.4338 | val_mse=158369.25 val_mae=311.23 | 0.4s
+epoch  39/60 | train_loss(z)=0.4296 | val_mse=157967.89 val_mae=311.67 | 0.4s
+epoch  40/60 | train_loss(z)=0.4277 | val_mse=158250.23 val_mae=312.50 | 0.4s
+epoch  41/60 | train_loss(z)=0.4258 | val_mse=158778.09 val_mae=312.69 | 0.4s
+epoch  42/60 | train_loss(z)=0.4238 | val_mse=160192.92 val_mae=313.19 | 0.4s
+epoch  43/60 | train_loss(z)=0.4228 | val_mse=160579.42 val_mae=313.30 | 0.4s
+epoch  44/60 | train_loss(z)=0.4211 | val_mse=162055.31 val_mae=315.45 | 0.4s
+epoch  45/60 | train_loss(z)=0.4193 | val_mse=160778.05 val_mae=315.07 | 0.4s
+epoch  46/60 | train_loss(z)=0.4174 | val_mse=161866.17 val_mae=315.46 | 0.4s
+epoch  47/60 | train_loss(z)=0.4155 | val_mse=160639.39 val_mae=313.90 | 0.4s
+epoch  48/60 | train_loss(z)=0.4150 | val_mse=162725.83 val_mae=316.03 | 0.4s
+epoch  49/60 | train_loss(z)=0.4133 | val_mse=161180.09 val_mae=314.64 | 0.4s
+epoch  50/60 | train_loss(z)=0.4128 | val_mse=162084.95 val_mae=315.00 | 0.4s
+epoch  51/60 | train_loss(z)=0.4118 | val_mse=163017.56 val_mae=315.80 | 0.4s
+epoch  52/60 | train_loss(z)=0.4119 | val_mse=162241.25 val_mae=315.45 | 0.4s
+epoch  53/60 | train_loss(z)=0.4107 | val_mse=162113.81 val_mae=315.33 | 0.4s
+epoch  54/60 | train_loss(z)=0.4099 | val_mse=162534.67 val_mae=315.68 | 0.4s
+epoch  55/60 | train_loss(z)=0.4097 | val_mse=162708.27 val_mae=315.36 | 0.4s
+epoch  56/60 | train_loss(z)=0.4098 | val_mse=163051.12 val_mae=315.92 | 0.4s
+epoch  57/60 | train_loss(z)=0.4087 | val_mse=163695.86 val_mae=316.47 | 0.4s
+epoch  58/60 | train_loss(z)=0.4093 | val_mse=162592.06 val_mae=315.63 | 0.4s
+epoch  59/60 | train_loss(z)=0.4083 | val_mse=163012.17 val_mae=315.89 | 0.4s
+epoch  60/60 | train_loss(z)=0.4091 | val_mse=162942.03 val_mae=315.73 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=18 | val_mse=132478.02 val_mae=282.71 | test_mse=146274.36 test_mae=289.76
+
+>>> 进度 27/30, 累计 7.3 分钟
+
+=== cnn_transformer | t_out=365 | seed=43 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,235,073
+epoch   1/60 | train_loss(z)=0.9855 | val_mse=178566.67 val_mae=331.57 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6604 | val_mse=153525.58 val_mae=307.25 | 0.4s *
+epoch   3/60 | train_loss(z)=0.5953 | val_mse=150194.64 val_mae=309.42 | 0.4s *
+epoch   4/60 | train_loss(z)=0.5941 | val_mse=146250.78 val_mae=302.44 | 0.4s *
+epoch   5/60 | train_loss(z)=0.5804 | val_mse=157053.66 val_mae=314.67 | 0.4s
+epoch   6/60 | train_loss(z)=0.5669 | val_mse=152083.25 val_mae=307.48 | 0.4s
+epoch   7/60 | train_loss(z)=0.5620 | val_mse=142772.97 val_mae=294.45 | 0.4s *
+epoch   8/60 | train_loss(z)=0.5523 | val_mse=148869.44 val_mae=301.55 | 0.4s
+epoch   9/60 | train_loss(z)=0.5543 | val_mse=143188.23 val_mae=294.81 | 0.4s
+epoch  10/60 | train_loss(z)=0.5379 | val_mse=163154.08 val_mae=317.88 | 0.4s
+epoch  11/60 | train_loss(z)=0.5370 | val_mse=148644.98 val_mae=299.93 | 0.4s
+epoch  12/60 | train_loss(z)=0.5273 | val_mse=137942.89 val_mae=289.79 | 0.4s *
+epoch  13/60 | train_loss(z)=0.5331 | val_mse=151847.41 val_mae=305.30 | 0.4s
+epoch  14/60 | train_loss(z)=0.5257 | val_mse=152827.69 val_mae=302.21 | 0.4s
+epoch  15/60 | train_loss(z)=0.5186 | val_mse=152989.34 val_mae=303.24 | 0.4s
+epoch  16/60 | train_loss(z)=0.5203 | val_mse=140273.22 val_mae=292.59 | 0.4s
+epoch  17/60 | train_loss(z)=0.5133 | val_mse=151795.52 val_mae=305.59 | 0.4s
+epoch  18/60 | train_loss(z)=0.5093 | val_mse=142823.94 val_mae=292.91 | 0.4s
+epoch  19/60 | train_loss(z)=0.5101 | val_mse=139422.36 val_mae=290.59 | 0.4s
+epoch  20/60 | train_loss(z)=0.5066 | val_mse=142479.22 val_mae=293.97 | 0.4s
+epoch  21/60 | train_loss(z)=0.5022 | val_mse=144064.70 val_mae=295.33 | 0.4s
+epoch  22/60 | train_loss(z)=0.4976 | val_mse=152988.59 val_mae=304.98 | 0.4s
+epoch  23/60 | train_loss(z)=0.4964 | val_mse=150353.41 val_mae=302.93 | 0.4s
+epoch  24/60 | train_loss(z)=0.4922 | val_mse=146808.92 val_mae=297.86 | 0.4s
+epoch  25/60 | train_loss(z)=0.4922 | val_mse=146678.64 val_mae=298.37 | 0.4s
+epoch  26/60 | train_loss(z)=0.4867 | val_mse=146129.55 val_mae=297.14 | 0.4s
+epoch  27/60 | train_loss(z)=0.4861 | val_mse=139757.91 val_mae=292.30 | 0.4s
+epoch  28/60 | train_loss(z)=0.4775 | val_mse=147067.70 val_mae=299.13 | 0.4s
+epoch  29/60 | train_loss(z)=0.4815 | val_mse=140424.73 val_mae=291.83 | 0.4s
+epoch  30/60 | train_loss(z)=0.4752 | val_mse=158210.52 val_mae=308.49 | 0.4s
+epoch  31/60 | train_loss(z)=0.4679 | val_mse=147260.39 val_mae=300.84 | 0.4s
+epoch  32/60 | train_loss(z)=0.4616 | val_mse=147183.80 val_mae=300.29 | 0.4s
+epoch  33/60 | train_loss(z)=0.4576 | val_mse=152152.80 val_mae=305.33 | 0.4s
+epoch  34/60 | train_loss(z)=0.4557 | val_mse=147620.42 val_mae=300.96 | 0.4s
+epoch  35/60 | train_loss(z)=0.4537 | val_mse=153405.86 val_mae=305.24 | 0.4s
+epoch  36/60 | train_loss(z)=0.4509 | val_mse=150931.41 val_mae=302.69 | 0.4s
+epoch  37/60 | train_loss(z)=0.4477 | val_mse=154075.05 val_mae=304.63 | 0.4s
+epoch  38/60 | train_loss(z)=0.4422 | val_mse=151640.03 val_mae=303.40 | 0.4s
+epoch  39/60 | train_loss(z)=0.4432 | val_mse=150292.55 val_mae=301.77 | 0.4s
+epoch  40/60 | train_loss(z)=0.4398 | val_mse=154228.88 val_mae=307.74 | 0.4s
+epoch  41/60 | train_loss(z)=0.4373 | val_mse=155274.16 val_mae=307.21 | 0.4s
+epoch  42/60 | train_loss(z)=0.4341 | val_mse=151929.83 val_mae=303.82 | 0.4s
+epoch  43/60 | train_loss(z)=0.4312 | val_mse=155811.58 val_mae=307.74 | 0.4s
+epoch  44/60 | train_loss(z)=0.4282 | val_mse=154607.75 val_mae=306.75 | 0.4s
+epoch  45/60 | train_loss(z)=0.4263 | val_mse=156425.00 val_mae=309.01 | 0.4s
+epoch  46/60 | train_loss(z)=0.4252 | val_mse=156258.19 val_mae=308.13 | 0.4s
+epoch  47/60 | train_loss(z)=0.4241 | val_mse=156621.73 val_mae=308.48 | 0.4s
+epoch  48/60 | train_loss(z)=0.4234 | val_mse=155941.78 val_mae=307.46 | 0.4s
+epoch  49/60 | train_loss(z)=0.4230 | val_mse=155690.94 val_mae=307.35 | 0.4s
+epoch  50/60 | train_loss(z)=0.4220 | val_mse=154622.48 val_mae=306.46 | 0.4s
+epoch  51/60 | train_loss(z)=0.4212 | val_mse=157374.88 val_mae=309.73 | 0.4s
+epoch  52/60 | train_loss(z)=0.4208 | val_mse=156348.73 val_mae=308.76 | 0.4s
+epoch  53/60 | train_loss(z)=0.4195 | val_mse=155689.95 val_mae=307.37 | 0.4s
+epoch  54/60 | train_loss(z)=0.4194 | val_mse=156955.33 val_mae=308.95 | 0.4s
+epoch  55/60 | train_loss(z)=0.4187 | val_mse=155863.33 val_mae=307.53 | 0.4s
+epoch  56/60 | train_loss(z)=0.4181 | val_mse=156988.30 val_mae=309.21 | 0.4s
+epoch  57/60 | train_loss(z)=0.4180 | val_mse=156507.83 val_mae=308.07 | 0.4s
+epoch  58/60 | train_loss(z)=0.4174 | val_mse=156671.20 val_mae=308.60 | 0.4s
+epoch  59/60 | train_loss(z)=0.4174 | val_mse=156641.56 val_mae=308.48 | 0.4s
+epoch  60/60 | train_loss(z)=0.4176 | val_mse=156534.36 val_mae=308.48 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=12 | val_mse=137942.89 val_mae=289.79 | test_mse=148287.47 test_mae=294.63
+
+>>> 进度 28/30, 累计 7.7 分钟
+
+=== cnn_transformer | t_out=365 | seed=44 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,235,073
+epoch   1/60 | train_loss(z)=1.0398 | val_mse=208757.56 val_mae=363.03 | 0.4s *
+epoch   2/60 | train_loss(z)=0.7021 | val_mse=146477.52 val_mae=298.63 | 0.4s *
+epoch   3/60 | train_loss(z)=0.6077 | val_mse=138804.84 val_mae=291.96 | 0.4s *
+epoch   4/60 | train_loss(z)=0.5898 | val_mse=146182.14 val_mae=300.91 | 0.4s
+epoch   5/60 | train_loss(z)=0.5797 | val_mse=155576.45 val_mae=311.78 | 0.4s
+epoch   6/60 | train_loss(z)=0.5670 | val_mse=169382.36 val_mae=322.21 | 0.4s
+epoch   7/60 | train_loss(z)=0.5557 | val_mse=143811.75 val_mae=297.91 | 0.4s
+epoch   8/60 | train_loss(z)=0.5463 | val_mse=168004.86 val_mae=318.42 | 0.4s
+epoch   9/60 | train_loss(z)=0.5451 | val_mse=167106.69 val_mae=314.74 | 0.4s
+epoch  10/60 | train_loss(z)=0.5495 | val_mse=159159.55 val_mae=306.84 | 0.4s
+epoch  11/60 | train_loss(z)=0.5353 | val_mse=165134.17 val_mae=316.77 | 0.4s
+epoch  12/60 | train_loss(z)=0.5291 | val_mse=165424.17 val_mae=316.23 | 0.4s
+epoch  13/60 | train_loss(z)=0.5289 | val_mse=154874.98 val_mae=302.22 | 0.4s
+epoch  14/60 | train_loss(z)=0.5255 | val_mse=157215.30 val_mae=312.49 | 0.4s
+epoch  15/60 | train_loss(z)=0.5195 | val_mse=160480.58 val_mae=308.75 | 0.4s
+epoch  16/60 | train_loss(z)=0.5162 | val_mse=175992.56 val_mae=328.06 | 0.4s
+epoch  17/60 | train_loss(z)=0.5179 | val_mse=155779.81 val_mae=306.32 | 0.4s
+epoch  18/60 | train_loss(z)=0.5147 | val_mse=169951.89 val_mae=315.91 | 0.4s
+epoch  19/60 | train_loss(z)=0.5131 | val_mse=160394.52 val_mae=310.11 | 0.4s
+epoch  20/60 | train_loss(z)=0.5060 | val_mse=161761.42 val_mae=307.07 | 0.4s
+epoch  21/60 | train_loss(z)=0.5058 | val_mse=151133.22 val_mae=300.72 | 0.4s
+epoch  22/60 | train_loss(z)=0.5050 | val_mse=156821.53 val_mae=303.39 | 0.4s
+epoch  23/60 | train_loss(z)=0.5029 | val_mse=159269.70 val_mae=305.63 | 0.4s
+epoch  24/60 | train_loss(z)=0.5014 | val_mse=160902.47 val_mae=305.38 | 0.4s
+epoch  25/60 | train_loss(z)=0.4995 | val_mse=167209.70 val_mae=314.04 | 0.4s
+epoch  26/60 | train_loss(z)=0.4974 | val_mse=154910.50 val_mae=302.94 | 0.4s
+epoch  27/60 | train_loss(z)=0.4953 | val_mse=159700.42 val_mae=306.15 | 0.4s
+epoch  28/60 | train_loss(z)=0.4909 | val_mse=158392.30 val_mae=305.28 | 0.4s
+epoch  29/60 | train_loss(z)=0.4882 | val_mse=164105.02 val_mae=310.34 | 0.4s
+epoch  30/60 | train_loss(z)=0.4857 | val_mse=153327.69 val_mae=303.61 | 0.4s
+epoch  31/60 | train_loss(z)=0.4845 | val_mse=164975.59 val_mae=311.64 | 0.4s
+epoch  32/60 | train_loss(z)=0.4814 | val_mse=157373.33 val_mae=306.86 | 0.4s
+epoch  33/60 | train_loss(z)=0.4751 | val_mse=154217.17 val_mae=302.59 | 0.4s
+epoch  34/60 | train_loss(z)=0.4743 | val_mse=158544.95 val_mae=308.27 | 0.4s
+epoch  35/60 | train_loss(z)=0.4736 | val_mse=156143.48 val_mae=304.46 | 0.4s
+epoch  36/60 | train_loss(z)=0.4699 | val_mse=168630.08 val_mae=319.25 | 0.4s
+epoch  37/60 | train_loss(z)=0.4650 | val_mse=155770.52 val_mae=306.68 | 0.4s
+epoch  38/60 | train_loss(z)=0.4600 | val_mse=160157.23 val_mae=309.87 | 0.4s
+epoch  39/60 | train_loss(z)=0.4604 | val_mse=157503.06 val_mae=307.37 | 0.4s
+epoch  40/60 | train_loss(z)=0.4561 | val_mse=164722.92 val_mae=313.02 | 0.4s
+epoch  41/60 | train_loss(z)=0.4518 | val_mse=160131.77 val_mae=311.12 | 0.4s
+epoch  42/60 | train_loss(z)=0.4492 | val_mse=165478.14 val_mae=315.47 | 0.4s
+epoch  43/60 | train_loss(z)=0.4472 | val_mse=166807.58 val_mae=316.69 | 0.4s
+epoch  44/60 | train_loss(z)=0.4465 | val_mse=167923.53 val_mae=318.73 | 0.4s
+epoch  45/60 | train_loss(z)=0.4444 | val_mse=163352.69 val_mae=313.82 | 0.4s
+epoch  46/60 | train_loss(z)=0.4417 | val_mse=165745.22 val_mae=316.12 | 0.4s
+epoch  47/60 | train_loss(z)=0.4402 | val_mse=165963.52 val_mae=316.43 | 0.4s
+epoch  48/60 | train_loss(z)=0.4392 | val_mse=165949.41 val_mae=317.00 | 0.4s
+epoch  49/60 | train_loss(z)=0.4377 | val_mse=166667.02 val_mae=317.62 | 0.4s
+epoch  50/60 | train_loss(z)=0.4360 | val_mse=167849.25 val_mae=318.89 | 0.4s
+epoch  51/60 | train_loss(z)=0.4360 | val_mse=168086.77 val_mae=319.06 | 0.4s
+epoch  52/60 | train_loss(z)=0.4344 | val_mse=168900.30 val_mae=319.38 | 0.4s
+epoch  53/60 | train_loss(z)=0.4343 | val_mse=167883.36 val_mae=318.43 | 0.4s
+epoch  54/60 | train_loss(z)=0.4329 | val_mse=166367.23 val_mae=317.10 | 0.4s
+epoch  55/60 | train_loss(z)=0.4328 | val_mse=169208.94 val_mae=320.12 | 0.4s
+epoch  56/60 | train_loss(z)=0.4330 | val_mse=168472.42 val_mae=319.42 | 0.4s
+epoch  57/60 | train_loss(z)=0.4317 | val_mse=169159.19 val_mae=319.75 | 0.4s
+epoch  58/60 | train_loss(z)=0.4315 | val_mse=168005.20 val_mae=318.65 | 0.4s
+epoch  59/60 | train_loss(z)=0.4322 | val_mse=169238.36 val_mae=319.94 | 0.4s
+epoch  60/60 | train_loss(z)=0.4306 | val_mse=169523.70 val_mae=320.31 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=3 | val_mse=138804.84 val_mae=291.96 | test_mse=141137.47 test_mae=288.82
+
+>>> 进度 29/30, 累计 8.1 分钟
+
+=== cnn_transformer | t_out=365 | seed=45 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,235,073
+epoch   1/60 | train_loss(z)=1.0716 | val_mse=268526.00 val_mae=414.93 | 0.4s *
+epoch   2/60 | train_loss(z)=0.8663 | val_mse=154341.23 val_mae=307.32 | 0.4s *
+epoch   3/60 | train_loss(z)=0.6349 | val_mse=147223.23 val_mae=300.05 | 0.4s *
+epoch   4/60 | train_loss(z)=0.6011 | val_mse=132053.41 val_mae=283.24 | 0.4s *
+epoch   5/60 | train_loss(z)=0.5838 | val_mse=144149.22 val_mae=299.47 | 0.4s
+epoch   6/60 | train_loss(z)=0.5753 | val_mse=156042.22 val_mae=313.44 | 0.4s
+epoch   7/60 | train_loss(z)=0.5673 | val_mse=148059.12 val_mae=302.17 | 0.4s
+epoch   8/60 | train_loss(z)=0.5549 | val_mse=162576.83 val_mae=313.77 | 0.4s
+epoch   9/60 | train_loss(z)=0.5580 | val_mse=143018.30 val_mae=295.89 | 0.4s
+epoch  10/60 | train_loss(z)=0.5505 | val_mse=140071.69 val_mae=291.78 | 0.4s
+epoch  11/60 | train_loss(z)=0.5425 | val_mse=156403.78 val_mae=307.29 | 0.4s
+epoch  12/60 | train_loss(z)=0.5354 | val_mse=135537.25 val_mae=287.45 | 0.4s
+epoch  13/60 | train_loss(z)=0.5422 | val_mse=146792.34 val_mae=298.28 | 0.4s
+epoch  14/60 | train_loss(z)=0.5328 | val_mse=144204.67 val_mae=297.60 | 0.4s
+epoch  15/60 | train_loss(z)=0.5289 | val_mse=142597.27 val_mae=294.36 | 0.4s
+epoch  16/60 | train_loss(z)=0.5236 | val_mse=149270.11 val_mae=300.42 | 0.4s
+epoch  17/60 | train_loss(z)=0.5253 | val_mse=142660.20 val_mae=295.10 | 0.4s
+epoch  18/60 | train_loss(z)=0.5143 | val_mse=147952.56 val_mae=299.15 | 0.4s
+epoch  19/60 | train_loss(z)=0.5122 | val_mse=136209.42 val_mae=287.88 | 0.4s
+epoch  20/60 | train_loss(z)=0.5109 | val_mse=150712.00 val_mae=301.08 | 0.4s
+epoch  21/60 | train_loss(z)=0.5120 | val_mse=138278.41 val_mae=289.04 | 0.4s
+epoch  22/60 | train_loss(z)=0.5069 | val_mse=144237.67 val_mae=294.57 | 0.4s
+epoch  23/60 | train_loss(z)=0.5057 | val_mse=139653.44 val_mae=290.04 | 0.4s
+epoch  24/60 | train_loss(z)=0.5074 | val_mse=140721.55 val_mae=292.02 | 0.4s
+epoch  25/60 | train_loss(z)=0.5025 | val_mse=139025.16 val_mae=290.23 | 0.4s
+epoch  26/60 | train_loss(z)=0.4984 | val_mse=135738.30 val_mae=286.87 | 0.4s
+epoch  27/60 | train_loss(z)=0.4968 | val_mse=135871.25 val_mae=286.75 | 0.4s
+epoch  28/60 | train_loss(z)=0.4962 | val_mse=140586.56 val_mae=291.41 | 0.4s
+epoch  29/60 | train_loss(z)=0.4971 | val_mse=137272.91 val_mae=289.05 | 0.4s
+epoch  30/60 | train_loss(z)=0.4900 | val_mse=140524.36 val_mae=292.08 | 0.4s
+epoch  31/60 | train_loss(z)=0.4857 | val_mse=141789.06 val_mae=293.00 | 0.4s
+epoch  32/60 | train_loss(z)=0.4824 | val_mse=134351.86 val_mae=285.68 | 0.4s
+epoch  33/60 | train_loss(z)=0.4796 | val_mse=143799.56 val_mae=296.80 | 0.4s
+epoch  34/60 | train_loss(z)=0.4787 | val_mse=143127.36 val_mae=294.76 | 0.4s
+epoch  35/60 | train_loss(z)=0.4724 | val_mse=136575.62 val_mae=286.90 | 0.4s
+epoch  36/60 | train_loss(z)=0.4703 | val_mse=137009.50 val_mae=287.90 | 0.4s
+epoch  37/60 | train_loss(z)=0.4675 | val_mse=140104.86 val_mae=292.41 | 0.4s
+epoch  38/60 | train_loss(z)=0.4658 | val_mse=138414.73 val_mae=290.44 | 0.4s
+epoch  39/60 | train_loss(z)=0.4623 | val_mse=140746.42 val_mae=292.81 | 0.4s
+epoch  40/60 | train_loss(z)=0.4591 | val_mse=142416.44 val_mae=295.70 | 0.4s
+epoch  41/60 | train_loss(z)=0.4570 | val_mse=137191.66 val_mae=289.17 | 0.4s
+epoch  42/60 | train_loss(z)=0.4556 | val_mse=139382.75 val_mae=289.01 | 0.4s
+epoch  43/60 | train_loss(z)=0.4534 | val_mse=140350.52 val_mae=291.08 | 0.4s
+epoch  44/60 | train_loss(z)=0.4498 | val_mse=139771.41 val_mae=292.11 | 0.4s
+epoch  45/60 | train_loss(z)=0.4496 | val_mse=137883.25 val_mae=289.92 | 0.4s
+epoch  46/60 | train_loss(z)=0.4476 | val_mse=139402.44 val_mae=292.11 | 0.4s
+epoch  47/60 | train_loss(z)=0.4467 | val_mse=141043.86 val_mae=293.54 | 0.4s
+epoch  48/60 | train_loss(z)=0.4444 | val_mse=141313.95 val_mae=293.12 | 0.4s
+epoch  49/60 | train_loss(z)=0.4424 | val_mse=139724.52 val_mae=291.99 | 0.4s
+epoch  50/60 | train_loss(z)=0.4429 | val_mse=140305.61 val_mae=292.70 | 0.4s
+epoch  51/60 | train_loss(z)=0.4399 | val_mse=141716.36 val_mae=293.89 | 0.4s
+epoch  52/60 | train_loss(z)=0.4392 | val_mse=141060.11 val_mae=292.56 | 0.4s
+epoch  53/60 | train_loss(z)=0.4395 | val_mse=141693.97 val_mae=293.28 | 0.4s
+epoch  54/60 | train_loss(z)=0.4370 | val_mse=141914.19 val_mae=293.53 | 0.4s
+epoch  55/60 | train_loss(z)=0.4376 | val_mse=142817.58 val_mae=294.64 | 0.4s
+epoch  56/60 | train_loss(z)=0.4364 | val_mse=143811.36 val_mae=295.45 | 0.4s
+epoch  57/60 | train_loss(z)=0.4373 | val_mse=142476.20 val_mae=294.30 | 0.4s
+epoch  58/60 | train_loss(z)=0.4369 | val_mse=143447.70 val_mae=295.41 | 0.4s
+epoch  59/60 | train_loss(z)=0.4371 | val_mse=142827.55 val_mae=294.65 | 0.4s
+epoch  60/60 | train_loss(z)=0.4372 | val_mse=142691.45 val_mae=294.29 | 0.4s
+E:\ClaudeProjects\power_forecasting\src\models\cnn_transformer.py:73: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+best epoch=4 | val_mse=132053.41 val_mae=283.24 | test_mse=148567.52 test_mae=298.58
+
+>>> 进度 30/30, 累计 8.5 分钟
+
+=== cnn_transformer | t_out=365 | seed=46 | device=cuda ===
+[dataset] 总样本 988 | train 671 | val 119 | test 198
+[dataset] 输入窗口 90 天, 输出窗口 365 天
+模型参数量: 1,235,073
+epoch   1/60 | train_loss(z)=0.9996 | val_mse=212381.11 val_mae=364.80 | 0.4s *
+epoch   2/60 | train_loss(z)=0.6762 | val_mse=144854.62 val_mae=295.20 | 0.4s *
+epoch   3/60 | train_loss(z)=0.5988 | val_mse=137346.34 val_mae=289.05 | 0.4s *
+epoch   4/60 | train_loss(z)=0.5861 | val_mse=133636.53 val_mae=282.87 | 0.4s *
+epoch   5/60 | train_loss(z)=0.5723 | val_mse=135394.75 val_mae=286.82 | 0.4s
+epoch   6/60 | train_loss(z)=0.5691 | val_mse=145633.78 val_mae=298.54 | 0.4s
+epoch   7/60 | train_loss(z)=0.5666 | val_mse=146275.47 val_mae=298.96 | 0.4s
+epoch   8/60 | train_loss(z)=0.5529 | val_mse=147086.97 val_mae=297.15 | 0.4s
+epoch   9/60 | train_loss(z)=0.5418 | val_mse=158909.38 val_mae=309.01 | 0.4s
+epoch  10/60 | train_loss(z)=0.5349 | val_mse=146720.22 val_mae=297.34 | 0.4s
+epoch  11/60 | train_loss(z)=0.5401 | val_mse=148053.09 val_mae=298.75 | 0.4s
+epoch  12/60 | train_loss(z)=0.5312 | val_mse=139900.06 val_mae=289.94 | 0.4s
+epoch  13/60 | train_loss(z)=0.5276 | val_mse=156201.08 val_mae=304.71 | 0.4s
+epoch  14/60 | train_loss(z)=0.5231 | val_mse=144470.47 val_mae=294.27 | 0.4s
+epoch  15/60 | train_loss(z)=0.5204 | val_mse=149870.58 val_mae=299.65 | 0.4s
+epoch  16/60 | train_loss(z)=0.5145 | val_mse=146738.44 val_mae=297.76 | 0.4s
+epoch  17/60 | train_loss(z)=0.5158 | val_mse=149505.80 val_mae=299.60 | 0.4s
+epoch  18/60 | train_loss(z)=0.5115 | val_mse=154691.06 val_mae=304.25 | 0.4s
+epoch  19/60 | train_loss(z)=0.5095 | val_mse=143126.75 val_mae=293.91 | 0.4s
+epoch  20/60 | train_loss(z)=0.5053 | val_mse=151309.22 val_mae=300.72 | 0.4s
+epoch  21/60 | train_loss(z)=0.5037 | val_mse=153419.31 val_mae=301.11 | 0.4s
+epoch  22/60 | train_loss(z)=0.5024 | val_mse=149649.81 val_mae=298.32 | 0.4s
+epoch  23/60 | train_loss(z)=0.5027 | val_mse=162333.97 val_mae=313.31 | 0.4s
+epoch  24/60 | train_loss(z)=0.5010 | val_mse=150558.56 val_mae=301.44 | 0.4s
+epoch  25/60 | train_loss(z)=0.4974 | val_mse=146788.53 val_mae=299.73 | 0.4s
+epoch  26/60 | train_loss(z)=0.4936 | val_mse=157186.67 val_mae=309.56 | 0.4s
+epoch  27/60 | train_loss(z)=0.4920 | val_mse=136814.98 val_mae=288.19 | 0.4s
+epoch  28/60 | train_loss(z)=0.4962 | val_mse=146465.58 val_mae=296.94 | 0.4s
+epoch  29/60 | train_loss(z)=0.4918 | val_mse=139257.61 val_mae=289.36 | 0.4s
+epoch  30/60 | train_loss(z)=0.4876 | val_mse=147351.19 val_mae=297.93 | 0.4s
+epoch  31/60 | train_loss(z)=0.4831 | val_mse=143097.34 val_mae=294.08 | 0.4s
+epoch  32/60 | train_loss(z)=0.4813 | val_mse=145826.62 val_mae=294.92 | 0.4s
+epoch  33/60 | train_loss(z)=0.4764 | val_mse=143001.28 val_mae=293.08 | 0.4s
+epoch  34/60 | train_loss(z)=0.4681 | val_mse=154655.28 val_mae=303.84 | 0.4s
+epoch  35/60 | train_loss(z)=0.4656 | val_mse=149837.62 val_mae=299.57 | 0.4s
+epoch  36/60 | train_loss(z)=0.4621 | val_mse=144788.66 val_mae=294.73 | 0.4s
+epoch  37/60 | train_loss(z)=0.4621 | val_mse=151669.64 val_mae=299.60 | 0.4s
+epoch  38/60 | train_loss(z)=0.4576 | val_mse=148279.58 val_mae=296.95 | 0.4s
+epoch  39/60 | train_loss(z)=0.4537 | val_mse=149093.81 val_mae=299.91 | 0.4s
+epoch  40/60 | train_loss(z)=0.4522 | val_mse=151463.61 val_mae=300.06 | 0.4s
+epoch  41/60 | train_loss(z)=0.4522 | val_mse=151646.88 val_mae=298.68 | 0.4s
+epoch  42/60 | train_loss(z)=0.4466 | val_mse=149117.12 val_mae=297.12 | 0.4s
+epoch  43/60 | train_loss(z)=0.4437 | val_mse=149539.94 val_mae=298.04 | 0.4s
+epoch  44/60 | train_loss(z)=0.4424 | val_mse=153170.55 val_mae=301.01 | 0.4s
+epoch  45/60 | train_loss(z)=0.4408 | val_mse=152983.91 val_mae=302.36 | 0.4s
+epoch  46/60 | train_loss(z)=0.4438 | val_mse=152478.48 val_mae=299.44 | 0.4s
+epoch  47/60 | train_loss(z)=0.4390 | val_mse=150039.73 val_mae=298.26 | 0.4s
+epoch  48/60 | train_loss(z)=0.4375 | val_mse=153475.66 val_mae=300.98 | 0.4s
+epoch  49/60 | train_loss(z)=0.4372 | val_mse=153970.34 val_mae=301.80 | 0.4s
+epoch  50/60 | train_loss(z)=0.4350 | val_mse=152321.62 val_mae=300.68 | 0.4s
+epoch  51/60 | train_loss(z)=0.4343 | val_mse=153747.34 val_mae=301.93 | 0.4s
+epoch  52/60 | train_loss(z)=0.4336 | val_mse=154019.05 val_mae=302.26 | 0.4s
+epoch  53/60 | train_loss(z)=0.4325 | val_mse=155098.45 val_mae=303.20 | 0.4s
+epoch  54/60 | train_loss(z)=0.4323 | val_mse=153899.69 val_mae=302.07 | 0.4s
+epoch  55/60 | train_loss(z)=0.4315 | val_mse=152819.64 val_mae=301.12 | 0.4s
+epoch  56/60 | train_loss(z)=0.4312 | val_mse=154155.05 val_mae=302.34 | 0.4s
+epoch  57/60 | train_loss(z)=0.4307 | val_mse=154699.52 val_mae=302.92 | 0.4s
+epoch  58/60 | train_loss(z)=0.4311 | val_mse=155057.78 val_mae=303.19 | 0.4s
+epoch  59/60 | train_loss(z)=0.4306 | val_mse=154622.62 val_mae=302.71 | 0.4s
+epoch  60/60 | train_loss(z)=0.4300 | val_mse=154794.48 val_mae=302.85 | 0.4s
+best epoch=4 | val_mse=133636.53 val_mae=282.87 | test_mse=148022.81 test_mae=291.39
+
+全部完成, 总耗时 8.9 分钟
